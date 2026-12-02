@@ -15,8 +15,13 @@ typography from Google Fonts (Fraunces + Inter). Hosted on GitHub Pages.
 - Email — rebecca860318@gmail.com
 - LinkedIn — [tingyun-wu](https://www.linkedin.com/in/tingyun-wu/)
 
-## Featured project
+## Featured projects
 
-**[Signal vs. Noise](https://github.com/Reby0318/music-market-intelligence)** —
-quantifying the discovery bottleneck in the streaming era, from 68 years of
-Billboard Hot 100 data.
+- **[Signal vs. Noise](https://github.com/Reby0318/music-market-intelligence)** —
+  the discovery bottleneck in the streaming era, from 68 years of Billboard Hot 100 data.
+- **[Global Repertoire Shift](https://github.com/Reby0318/global-repertoire-shift)** —
+  local repertoire share across 72 Spotify country charts, 2019–2026.
+- **[Turning Listeners into Profit](https://github.com/Reby0318/spotify-growth-strategy-capstone)** —
+  MBA capstone on Spotify's next growth lever, 2027–2031.
+- **[Music Strategy Kit](https://github.com/Reby0318/music-strategy-kit)** —
+  Claude Code plugin for music-business case studies.
