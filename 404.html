@@ -5,14 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Page not found</title>
 <script>
-// The map makers moved to roamfolio.github.io. Old links (including shared flight logs, whose data
+// The map makers moved to hopscotchedmaps.github.io. Old links (including shared flight logs, whose data
 // rides in ?a= or #a=) are sent to the same page at the new address.
 (function () {
   var moved = { "/flight-log-2026": "/flight-log-2026", "/us-travel-story": "/us-travel-story", "/world-food-map-site": "/world-food-map-site", "/roamfolio": "" };
   var p = location.pathname;
   for (var from in moved) {
     if (p === from || p.indexOf(from + "/") === 0) {
-      location.replace("https://roamfolio.github.io" + moved[from] + (p.slice(from.length) || "/") + location.search + location.hash);
+      location.replace("https://hopscotchedmaps.github.io" + moved[from] + (p.slice(from.length) || "/") + location.search + location.hash);
       return;
     }
   }
@@ -28,7 +28,7 @@
 <body>
 <main>
   <h1>Page not found</h1>
-  <p>Looking for the map makers? They're now at <a href="https://roamfolio.github.io/">roamfolio.github.io</a>.</p>
+  <p>Looking for the map makers? They're now at <a href="https://hopscotchedmaps.github.io/">hopscotchedmaps.github.io</a>.</p>
   <p><a href="/">Go to the home page</a></p>
 </main>
 </body>
