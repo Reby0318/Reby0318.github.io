@@ -6,7 +6,7 @@ Ting-Yun (Rebecca) Wu — classically trained musician, Master of Music, MBA can
 Information Technology and Business Analytics.
 Working at the intersection of music, business and data.
 
-Single HTML page. No framework or dependencies. Three case studies, each with a chart drawn
+Single HTML page. No framework or dependencies. Five case studies, each with a chart drawn
 from the project's own published results, plus a light/dark toggle. Hosted on GitHub Pages.
 
 ## Contact
@@ -22,5 +22,7 @@ from the project's own published results, plus a light/dark toggle. Hosted on Gi
   local repertoire share across 72 Spotify country charts, 2019–2026.
 - **[Turning Listeners into Profit](https://github.com/Reby0318/spotify-growth-strategy-capstone)** —
   MBA capstone on Spotify's next growth lever, 2027–2031.
+- **[Missing Song IDs and Who Gets Heard?](projects/)** —
+  a data-quality audit of song codes, and 180 years of one orchestra's programs.
 - **[Music Strategy Kit](https://github.com/Reby0318/music-strategy-kit)** —
   Claude Code plugin for music-business case studies.

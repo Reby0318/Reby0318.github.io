@@ -2,3 +2,6 @@
 Thumbs.db
 *.tmp
 ~$*
+projects/data/raw/
+projects/data/composers.csv
+__pycache__/
