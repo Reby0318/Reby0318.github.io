@@ -1,877 +1,195 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Rebecca Wu — Music · Business · Data</title>
-<meta name="description" content="Ting-Yun (Rebecca) Wu — classically trained musician, Master of Music, and MBA candidate in Information Technology and Business Analytics, working at the intersection of music, business and data.">
-<meta property="og:title" content="Rebecca Wu — Music · Business · Data">
-<meta property="og:description" content="Classically trained musician and MBA candidate working at the intersection of music, business strategy and data analytics.">
+<title>Rebecca Wu — Music data, tested</title>
+<meta name="description" content="Rebecca Wu is a trained musician and MBA candidate who tests what music data can and can't show. Three case studies with open data and code.">
+<meta property="og:title" content="Rebecca Wu — Music data, tested">
+<meta property="og:description" content="A trained musician and MBA candidate who tests what music data can and can't show.">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#100f0d" media="(prefers-color-scheme: dark)">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{
-  color-scheme: light;
-  --bg:#fbfaf7; --bg-2:#f4f1ea; --panel:#ffffff; --panel-2:#f7f5ef;
-  --line:#e6e1d5; --line-2:#d2ccbc;
-  --ink:#16150f; --ink-2:#514d43; --ink-3:#847f72;
-  --accent:#8a6224; --accent-2:#a97c33; --accent-soft:#f4ecdd;
-  --shadow:0 1px 2px rgba(30,26,16,.04), 0 8px 24px -12px rgba(30,26,16,.10);
-  --shadow-lift:0 2px 4px rgba(30,26,16,.05), 0 18px 40px -16px rgba(30,26,16,.18);
-  --serif:"Fraunces", ui-serif, "Iowan Old Style", Palatino, Georgia, serif;
-  --sans:"Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-  --maxw:1000px;
-}
-@media (prefers-color-scheme: dark){
-  :root:not([data-theme="light"]){
-    color-scheme: dark;
-    --bg:#100f0d; --bg-2:#171613; --panel:#1a1916; --panel-2:#221f1b;
-    --line:#302c26; --line-2:#464036;
-    --ink:#f8f6f0; --ink-2:#c5bfb1; --ink-3:#928c7d;
-    --accent:#d7ad63; --accent-2:#e6c078; --accent-soft:#2a2318;
-    --shadow:0 1px 2px rgba(0,0,0,.30), 0 8px 24px -12px rgba(0,0,0,.55);
-    --shadow-lift:0 2px 4px rgba(0,0,0,.35), 0 18px 40px -16px rgba(0,0,0,.7);
-  }
-}
-:root[data-theme="dark"]{
-  color-scheme: dark;
-  --bg:#100f0d; --bg-2:#171613; --panel:#1a1916; --panel-2:#221f1b;
-  --line:#302c26; --line-2:#464036;
-  --ink:#f8f6f0; --ink-2:#c5bfb1; --ink-3:#928c7d;
-  --accent:#d7ad63; --accent-2:#e6c078; --accent-soft:#2a2318;
-  --shadow:0 1px 2px rgba(0,0,0,.30), 0 8px 24px -12px rgba(0,0,0,.55);
-  --shadow-lift:0 2px 4px rgba(0,0,0,.35), 0 18px 40px -16px rgba(0,0,0,.7);
-}
-
-*{box-sizing:border-box}
-html{scroll-behavior:smooth; -webkit-text-size-adjust:100%}
-body{
-  margin:0; background:var(--bg); color:var(--ink); font-family:var(--sans);
-  font-size:17px; line-height:1.7; -webkit-font-smoothing:antialiased;
-  font-feature-settings:"kern","liga","calt";
-}
-.wrap{max-width:var(--maxw); margin:0 auto; padding:0 32px}
-a{color:var(--ink); text-decoration:none}
-p{margin:0 0 18px; max-width:68ch; color:var(--ink-2)}
-::selection{background:var(--accent-soft); color:var(--ink)}
-
-/* ---------- scroll reveal ---------- */
-[data-reveal]{opacity:0; transform:translateY(16px);
-  transition:opacity .7s cubic-bezier(.16,1,.3,1), transform .7s cubic-bezier(.16,1,.3,1)}
-[data-reveal].in{opacity:1; transform:none}
-@media (prefers-reduced-motion: reduce){
-  html{scroll-behavior:auto}
-  [data-reveal]{opacity:1 !important; transform:none !important; transition:none}
-}
-
-/* ---------- top bar ---------- */
-.topbar{position:sticky; top:0; z-index:40; border-bottom:1px solid transparent;
-  background:color-mix(in srgb, var(--bg) 82%, transparent);
-  backdrop-filter:saturate(1.8) blur(14px); -webkit-backdrop-filter:saturate(1.8) blur(14px);
-  transition:border-color .3s, background .3s}
-.topbar.stuck{border-bottom-color:var(--line)}
-.topbar .wrap{display:flex; align-items:center; justify-content:space-between; height:64px; gap:20px}
-.mark{font-family:var(--serif); font-size:20px; font-weight:600; letter-spacing:-.015em}
-.topbar nav{display:flex; gap:26px; font-size:14.5px; margin-left:auto; margin-right:20px}
-.topbar nav a{color:var(--ink-3); font-weight:500; position:relative; padding:4px 0; transition:color .2s}
-.topbar nav a::after{content:""; position:absolute; left:0; right:0; bottom:-2px; height:1.5px;
-  background:var(--accent); transform:scaleX(0); transform-origin:left; transition:transform .28s cubic-bezier(.16,1,.3,1)}
-.topbar nav a:hover{color:var(--ink)}
-.topbar nav a:hover::after, .topbar nav a.active::after{transform:scaleX(1)}
-.topbar nav a.active{color:var(--ink)}
-#themeToggle{display:grid; place-items:center; width:36px; height:36px; flex:none;
-  border:1px solid var(--line); border-radius:50%; background:transparent; cursor:pointer;
-  color:var(--ink-2); transition:all .2s}
-#themeToggle:hover{border-color:var(--accent); color:var(--accent); transform:rotate(-18deg)}
-#themeToggle svg{width:16px; height:16px}
-@media(max-width:760px){ .topbar nav{display:none} }
-
-/* ---------- hero ---------- */
-.hero{position:relative; padding:104px 0 84px}
-.hero::before{content:""; position:absolute; top:-120px; left:50%; width:100vw;
-  transform:translateX(-50%); height:620px; z-index:-1;
-  background:
-    radial-gradient(70% 55% at 18% 0%, var(--accent-soft) 0%, transparent 62%),
-    radial-gradient(50% 45% at 88% 8%, var(--bg-2) 0%, transparent 70%);
-  opacity:.85; pointer-events:none}
-.kicker{display:inline-flex; align-items:center; gap:9px; font-size:12px; letter-spacing:.18em;
-  text-transform:uppercase; color:var(--accent); font-weight:600; margin-bottom:26px;
-  padding:7px 15px 7px 12px; border:1px solid var(--line-2); border-radius:999px;
-  background:color-mix(in srgb, var(--panel) 70%, transparent)}
-.kicker::before{content:""; width:6px; height:6px; border-radius:50%; background:var(--accent);
-  box-shadow:0 0 0 3px color-mix(in srgb, var(--accent) 22%, transparent)}
-h1{font-family:var(--serif); font-size:clamp(44px,6.6vw,78px); line-height:1.02;
-  letter-spacing:-.035em; margin:0 0 26px; font-weight:600; color:var(--ink);
-  font-variation-settings:"opsz" 100, "SOFT" 0}
-.tagline{font-size:20.5px; line-height:1.62; color:var(--ink-2); max-width:62ch; margin:0 0 38px}
-.actions{display:flex; gap:11px; flex-wrap:wrap; margin-bottom:54px}
-.btn{display:inline-flex; align-items:center; gap:8px; padding:12px 22px; border-radius:999px;
-  border:1px solid var(--line-2); font-size:14.5px; font-weight:550; color:var(--ink);
-  background:color-mix(in srgb, var(--panel) 55%, transparent);
-  transition:transform .22s cubic-bezier(.16,1,.3,1), border-color .22s, color .22s, box-shadow .22s}
-.btn:hover{border-color:var(--accent); color:var(--accent); transform:translateY(-2px); box-shadow:var(--shadow)}
-.btn.solid{background:var(--ink); color:var(--bg); border-color:var(--ink)}
-.btn.solid:hover{background:var(--accent); border-color:var(--accent); color:#fff}
-.btn.pending{color:var(--ink-3); border-style:dashed; cursor:default; background:transparent}
-.btn.pending:hover{transform:none; border-color:var(--line-2); color:var(--ink-3); box-shadow:none}
-
-.pillars{display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:1px;
-  background:var(--line); border:1px solid var(--line); border-radius:16px; overflow:hidden;
-  box-shadow:var(--shadow)}
-.pillar{background:var(--panel); padding:26px 24px 28px; transition:background .25s}
-.pillar:hover{background:var(--panel-2)}
-.pillar .t{font-family:var(--serif); font-size:21px; font-weight:600; margin-bottom:9px;
-  letter-spacing:-.015em; color:var(--ink)}
-.pillar .d{font-size:14.5px; color:var(--ink-2); line-height:1.62}
-
-/* ---------- sections ---------- */
-section{padding:82px 0; border-top:1px solid var(--line)}
-.shead{display:flex; align-items:baseline; gap:18px; margin-bottom:12px}
-.snum{font-family:var(--serif); font-size:14px; font-weight:500; color:var(--accent);
-  font-variant-numeric:tabular-nums; letter-spacing:.06em}
-h2{font-family:var(--serif); font-size:clamp(30px,4.2vw,42px); letter-spacing:-.028em;
-  margin:0; font-weight:600; line-height:1.14; color:var(--ink)}
-.slede{color:var(--ink-2); font-size:18.5px; line-height:1.65; margin:16px 0 40px; max-width:64ch}
-h3{font-size:17px; font-weight:620; margin:0 0 10px; letter-spacing:-.008em; color:var(--ink)}
-
-/* ---------- work cards ---------- */
-.work{display:flex; flex-direction:column; gap:22px}
-.card{position:relative; background:var(--panel); border:1px solid var(--line); border-radius:18px;
-  padding:34px; box-shadow:var(--shadow); overflow:hidden;
-  transition:transform .3s cubic-bezier(.16,1,.3,1), box-shadow .3s, border-color .3s}
-.card::before{content:""; position:absolute; left:0; top:0; bottom:0; width:3px;
-  background:linear-gradient(180deg,var(--accent),var(--accent-2)); opacity:0; transition:opacity .3s}
-.card:hover{transform:translateY(-3px); box-shadow:var(--shadow-lift); border-color:var(--line-2)}
-.card:hover::before{opacity:1}
-.card .row{display:flex; align-items:flex-start; justify-content:space-between; gap:18px;
-  flex-wrap:wrap; margin-bottom:6px}
-.card h3{font-family:var(--serif); font-size:27px; font-weight:600; letter-spacing:-.022em; margin:0}
-.badge{font-size:11px; letter-spacing:.1em; text-transform:uppercase; font-weight:650;
-  padding:6px 13px; border-radius:999px; white-space:nowrap}
-.badge.live{background:var(--accent-soft); color:var(--accent); border:1px solid color-mix(in srgb,var(--accent) 26%,transparent)}
-.badge.plan{background:var(--panel-2); color:var(--ink-3); border:1px solid var(--line)}
-.card .sub{color:var(--accent); font-size:15px; font-weight:500; margin:4px 0 18px; max-width:none}
-.card p{font-size:16px; color:var(--ink-2); margin-bottom:18px; max-width:none}
-.card p strong{color:var(--ink); font-weight:600}
-
-.metrics{display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:1px;
-  background:var(--line); border:1px solid var(--line); border-radius:14px; overflow:hidden; margin:0 0 22px}
-.metric{background:var(--panel-2); padding:18px 18px 20px}
-.metric .v{font-family:var(--serif); font-size:29px; font-weight:600; letter-spacing:-.03em;
-  line-height:1.1; color:var(--accent); font-variant-numeric:tabular-nums}
-.metric .k{font-size:12.5px; color:var(--ink-3); margin-top:7px; line-height:1.45}
-
-.tags{display:flex; gap:7px; flex-wrap:wrap; margin-bottom:20px}
-.tag{font-size:12.5px; padding:5px 12px; border-radius:999px; background:var(--panel-2);
-  color:var(--ink-2); border:1px solid var(--line)}
-.links{display:flex; gap:20px; flex-wrap:wrap; font-size:14.5px; font-weight:550}
-.links a{color:var(--accent); display:inline-flex; align-items:center; gap:5px; transition:gap .2s}
-.links a:hover{gap:9px; color:var(--accent-2)}
-
-/* ---------- repo grid ---------- */
-.repos{display:grid; grid-template-columns:repeat(auto-fit,minmax(255px,1fr)); gap:18px; margin-top:8px}
-.repo{display:block; background:var(--panel); border:1px solid var(--line); border-radius:16px;
-  padding:24px; box-shadow:var(--shadow);
-  transition:transform .28s cubic-bezier(.16,1,.3,1), border-color .28s, box-shadow .28s}
-.repo:hover{transform:translateY(-3px); border-color:var(--accent); box-shadow:var(--shadow-lift)}
-.repo h4{font-family:var(--serif); font-size:19px; font-weight:600; margin:0 0 8px; letter-spacing:-.015em}
-.repo p{font-size:14.5px; color:var(--ink-2); margin:0 0 14px; line-height:1.55; max-width:none}
-.repo .rtags{display:flex; gap:6px; flex-wrap:wrap}
-.repo .rtag{font-size:11.5px; padding:3px 10px; border-radius:999px; background:var(--panel-2);
-  color:var(--ink-3); border:1px solid var(--line)}
-
-/* ---------- expertise ---------- */
-.grid3{display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:20px}
-.ex{background:var(--panel); border:1px solid var(--line); border-radius:16px; padding:30px;
-  box-shadow:var(--shadow); transition:transform .28s cubic-bezier(.16,1,.3,1), border-color .28s}
-.ex:hover{transform:translateY(-3px); border-color:var(--line-2)}
-.ex h3{font-family:var(--serif); font-size:21px; font-weight:600; margin-bottom:14px; letter-spacing:-.018em}
-.ex ul{margin:0; padding-left:18px}
-.ex li{font-size:15px; color:var(--ink-2); margin-bottom:10px; line-height:1.6; padding-left:3px}
-.ex li::marker{color:var(--accent)}
-
-/* ---------- background entries ---------- */
-.entry{display:grid; grid-template-columns:180px 1fr; gap:30px; padding:28px 0;
-  border-bottom:1px solid var(--line); position:relative}
-.entry:last-child{border-bottom:none}
-.entry .when{font-size:13.5px; color:var(--ink-3); font-variant-numeric:tabular-nums;
-  padding-top:4px; letter-spacing:.01em}
-.entry .what h3{margin-bottom:4px; font-size:18px}
-.entry .where{font-size:15px; color:var(--accent); margin-bottom:12px; font-weight:500}
-.entry .what p{font-size:15px; color:var(--ink-2); margin:0}
-.entry .what ul{margin:10px 0 0; padding-left:18px}
-.entry .what li{font-size:15px; color:var(--ink-2); margin-bottom:8px; line-height:1.6}
-.entry .what li::marker{color:var(--line-2)}
-.entry .what li strong{color:var(--ink); font-weight:600}
-@media(max-width:700px){ .entry{grid-template-columns:1fr; gap:8px} }
-
-/* ---------- skills ---------- */
-.skills{display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:30px}
-.skill h3{font-size:12px; letter-spacing:.14em; text-transform:uppercase; color:var(--accent);
-  font-weight:650; margin-bottom:16px}
-.skill ul{list-style:none; margin:0; padding:0}
-.skill li{font-size:15.5px; padding:11px 0; border-bottom:1px solid var(--line); color:var(--ink-2)}
-.skill li:last-child{border-bottom:none}
-.skill li b{font-weight:500; color:var(--ink)}
-
-/* ---------- contact ---------- */
-.contact{position:relative; background:var(--panel); border:1px solid var(--line);
-  border-radius:22px; padding:56px 40px; text-align:center; box-shadow:var(--shadow); overflow:hidden}
-.contact::before{content:""; position:absolute; inset:0; z-index:0;
-  background:radial-gradient(60% 100% at 50% 0%, var(--accent-soft) 0%, transparent 68%); opacity:.7}
-.contact > *{position:relative; z-index:1}
-.contact h2{margin-bottom:14px}
-.contact p{margin:0 auto 28px; color:var(--ink-2); max-width:50ch; font-size:17.5px}
-
-footer{padding:52px 0 72px; font-size:13.5px; color:var(--ink-3); text-align:center;
-  border-top:1px solid var(--line)}
-
-.note{background:var(--accent-soft); border:1px dashed var(--accent); border-radius:12px;
-  padding:16px 20px; font-size:14.5px; color:var(--ink-2); margin:22px 0}
-.note b{color:var(--accent)}
-
-@media(max-width:640px){
-  body{font-size:16px}
-  .wrap{padding:0 20px}
-  section{padding:60px 0}
-  .hero{padding:72px 0 60px}
-  .card{padding:24px}
-  .contact{padding:40px 24px}
-}
+:root{color-scheme:light;--bg:#fff;--soft:#f1f5f3;--ink:#14201c;--ink2:#43514c;--ink3:#64726d;--line:#d9e1dd;--acc:#0b6552;--acc-soft:#a9cfc4}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#0f1513;--soft:#18211e;--ink:#eef4f1;--ink2:#b9c6c1;--ink3:#93a19c;--line:#2b3733;--acc:#62c9b0;--acc-soft:#2f6256}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#0f1513;--soft:#18211e;--ink:#eef4f1;--ink2:#b9c6c1;--ink3:#93a19c;--line:#2b3733;--acc:#62c9b0;--acc-soft:#2f6256}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:76px;-webkit-text-size-adjust:100%}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Schibsted Grotesk",-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
+.w{max-width:1080px;margin:0 auto;padding:0 28px}
+a{color:var(--acc);text-underline-offset:3px}a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+p{margin:0 0 16px;color:var(--ink2);max-width:66ch}strong{color:var(--ink);font-weight:600}
+h1,h2,h3{margin:0;color:var(--ink);line-height:1.15;letter-spacing:-.02em;text-wrap:balance}
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+header .w{display:flex;align-items:center;gap:22px;min-height:60px}
+header b{white-space:nowrap;margin-right:auto;font-size:17px}header a{color:var(--ink2);text-decoration:none;font-size:15px}header a:hover{color:var(--acc)}
+#theme{border:1px solid var(--line);background:none;color:var(--ink2);border-radius:6px;font:inherit;font-size:14px;padding:5px 11px;cursor:pointer}
+.hero{padding:88px 0 72px}h1{font-size:clamp(36px,5.6vw,62px);font-weight:700;max-width:17ch;margin-bottom:24px}
+.hero p{font-size:20px;max-width:58ch}.act{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.b{display:inline-block;padding:11px 20px;border-radius:7px;border:1px solid var(--line);color:var(--ink);text-decoration:none;font-weight:500;font-size:16px}.b:hover{border-color:var(--acc);color:var(--acc)}
+.b.p{background:var(--acc);border-color:var(--acc);color:var(--bg)}.b.p:hover{color:var(--bg);opacity:.9}
+.case{padding:72px 0;border-top:1px solid var(--line)}
+.case .top{max-width:760px;margin-bottom:34px}.case .top span{display:block;color:var(--ink3);font-size:15px;margin-bottom:8px}
+h2{font-size:clamp(27px,3.7vw,40px);font-weight:700}
+.g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:52px;align-items:start}
+.g h3{font-size:16px;margin:24px 0 5px;letter-spacing:0}.g h3:first-child{margin-top:0}.g p{margin-bottom:0}
+figure{margin:0;background:var(--soft);border-radius:10px;padding:24px 24px 18px}figcaption b{display:block;font-size:17px;line-height:1.35}figcaption{color:var(--ink2);font-size:14.5px;margin-bottom:14px}
+.key{display:flex;gap:18px;font-size:14px;color:var(--ink2);margin-bottom:6px}.key i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:6px;background:var(--acc)}.key i.o{background:none;border:2px solid var(--acc)}
+svg{display:block;width:100%;height:auto;font-family:inherit}
+.grid{stroke:var(--line)}.ref{stroke:var(--ink3);stroke-dasharray:4 4}.ln{fill:none;stroke:var(--acc);stroke-width:2}.rng{stroke:var(--acc-soft);stroke-width:9;stroke-linecap:round}
+.dot{fill:var(--acc);stroke:var(--soft);stroke-width:2}.ring{fill:var(--soft);stroke:var(--acc);stroke-width:2}.hit{fill:transparent}
+.ax{fill:var(--ink3);font-size:13px}.lab{fill:var(--ink);font-size:14px}.val{fill:var(--ink);font-size:15px;font-weight:700}
+details{margin-top:12px;font-size:14.5px}summary{cursor:pointer;color:var(--acc)}table{border-collapse:collapse;width:100%;margin-top:8px;font-variant-numeric:tabular-nums}th,td{text-align:left;padding:6px 8px 6px 0;border-bottom:1px solid var(--line);color:var(--ink2);font-weight:400}th{color:var(--ink);font-weight:600}td:not(:first-child){white-space:nowrap}
+.lk{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:26px;font-weight:500}
+.sec{padding:72px 0;border-top:1px solid var(--line)}.sec>h2{margin-bottom:28px}
+.row{display:grid;grid-template-columns:230px minmax(0,1fr);gap:8px 36px;padding:20px 0;border-top:1px solid var(--line)}.row:first-of-type{border-top:0}
+.row h3{font-size:18px}.row .m{color:var(--ink3);font-size:15px}.row p{margin:6px 0 0}
+.sub{font-size:20px;margin:44px 0 6px}
+@media(max-width:820px){.g{grid-template-columns:1fr;gap:30px}.row{grid-template-columns:1fr}.hero{padding:56px 0 48px}.case,.sec{padding:52px 0}}
+@media(max-width:560px){.w{padding:0 18px}header .w{gap:11px}header b{font-size:15.5px}header a{font-size:13.5px}#theme{padding:4px 8px;font-size:13px}figure{padding:18px 12px 14px}.ax{font-size:16px}.lab{font-size:16px}.val{font-size:18px}.hero p{font-size:18px}}
+footer{padding:30px 0 50px;color:var(--ink3);font-size:14.5px;border-top:1px solid var(--line)}
 </style>
 </head>
 <body>
+<header><div class="w">
+  <b>Rebecca Wu</b>
+  <a href="#work">Work</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
+  <button id="theme" type="button">Dark</button>
+</div></header>
 
-<div class="topbar"><div class="wrap">
-  <span class="mark">Rebecca Wu</span>
-  <nav>
-    <a href="#work">Work</a>
-    <a href="#expertise">Expertise</a>
-    <a href="#background">Background</a>
-    <a href="#contact">Contact</a>
-  </nav>
-  <button id="themeToggle" type="button" aria-label="Switch between light and dark mode">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-         stroke-linecap="round" aria-hidden="true"><path class="ic-sun" d="M12 3v1.5M12 19.5V21M4.2 4.2l1.1 1.1M18.7 18.7l1.1 1.1M3 12h1.5M19.5 12H21M4.2 19.8l1.1-1.1M18.7 5.3l1.1-1.1"/><circle class="ic-sun" cx="12" cy="12" r="4"/><path class="ic-moon" d="M20 13.5A8 8 0 0 1 10.5 4a8 8 0 1 0 9.5 9.5Z"/></svg>
-  </button>
-</div></div>
-
-<div class="wrap">
-
-  <div class="hero">
-    <div class="kicker">Music · Business · Data</div>
-    <h1>Music, business, and<br>the data in between.</h1>
-    <p class="tagline">Ting-Yun (Rebecca) Wu — classically trained musician, Master of Music,
-      and MBA candidate in Information Technology and Business Analytics, based in the Bay Area.
-      I work on how music
-      finds its audience, and what the industry can actually measure about it.</p>
-    <div class="actions">
-      <a class="btn solid" href="#work">See my work</a>
-      <a class="btn" href="mailto:rebecca860318@gmail.com">Email</a>
-      <a class="btn" href="https://www.linkedin.com/in/tingyun-wu/">LinkedIn</a>
-      <a class="btn" href="https://github.com/Reby0318">GitHub</a>
-      <a class="btn" href="assets/Rebecca-Wu-Resume.pdf">Résumé</a>
-    </div>
-    <div class="pillars">
-      <div class="pillar"><div class="t">Music</div>
-        <div class="d">Conservatory-trained musician — horn and piano — with six years running live
-          music operations — recitals, festivals, competitions, and the logistics behind them.</div></div>
-      <div class="pillar"><div class="t">Business</div>
-        <div class="d">MBA in Information Technology and Business Analytics, applied to the
-          commercial problems streaming and AI have created for the industry.</div></div>
-      <div class="pillar"><div class="t">Data</div>
-        <div class="d">Advanced Excel, Tableau and Python for cleaning, modelling and
-          communicating findings that non-technical decision-makers can act on.</div></div>
-    </div>
+<main class="w">
+<div class="hero">
+  <h1>I test what music data can actually tell you.</h1>
+  <p>I'm Ting-Yun (Rebecca) Wu, a conservatory-trained pianist and horn player, MBA candidate and music operations coordinator in the Bay Area. I take questions the music business argues about, find open data, and check whether the usual answer holds up.</p>
+  <div class="act">
+    <a class="b p" href="#work">See the work</a>
+    <a class="b" href="assets/Rebecca-Wu-Resume.pdf">Résumé</a>
+    <a class="b" href="mailto:rebecca860318@gmail.com">Email</a>
+    <a class="b" href="https://www.linkedin.com/in/tingyun-wu/">LinkedIn</a>
+    <a class="b" href="https://github.com/Reby0318">GitHub</a>
   </div>
-
-  <section id="about">
-    <div class="shead"><span class="snum">01</span><h2>The through-line</h2></div>
-    <p>I trained as a classical musician, and spent six years running the operations around
-      music: scheduling recitals, coordinating guest artists and technical crews, tracking
-      enrollment, and working out what actually brought students and audiences back.</p>
-    <p>That operational side is what got me interested in the data. The MBA gave me the
-      commercial framing, and Excel, Tableau and Python gave me a way to test things rather
-      than guess at them.</p>
-    <p>What interests me now is the gap between what an organisation measures and what actually
-      drives its results. My recent work on streaming data started there — the industry's
-      standard measure of a successful release turned out to predict very little.</p>
-  </section>
-
-  <section id="work">
-    <div class="shead"><span class="snum">02</span><h2>Selected work</h2></div>
-    <p class="slede">Each project takes a real problem in music or digital entertainment,
-      answers it with data, and ships something a decision-maker can use.</p>
-
-    <div class="work">
-
-      <article class="card">
-        <div class="row">
-          <h3>Signal vs. Noise</h3>
-          <span class="badge live">Published</span>
-        </div>
-        <p class="sub">Quantifying the discovery bottleneck in the streaming era</p>
-        <p>The music industry's binding constraint has flipped from supply to verification:
-          106,000 tracks now arrive daily, more than half of Deezer's uploads are AI-generated,
-          and streaming fraud drains roughly $2bn a year. Nobody can cheaply tell durable demand
-          from manufactured attention.</p>
-        <p>I analysed <strong>68 years of Billboard Hot 100 data — 355,087 song-weeks</strong> —
-          to measure how far the industry's demand signal has degraded, then tested which early
-          metric actually predicts a hit's commercial life. The result runs against standard
-          practice: debut chart position predicts very little, while position at week eight
-          predicts durability about 3.5× better — early enough to still act on.</p>
-        <div class="metrics">
-          <div class="metric"><div class="v">72.7%</div><div class="k">of 2024 hits peaked in week one — up from 0.6% in 2000</div></div>
-          <div class="metric"><div class="v">20 → 7</div><div class="k">weeks: collapse in a hit's median chart life</div></div>
-          <div class="metric"><div class="v">2.8×</div><div class="k">separation in durability from the metric I propose</div></div>
-          <div class="metric"><div class="v">355k</div><div class="k">song-weeks cleaned and analysed</div></div>
-        </div>
-        <div class="tags">
-          <span class="tag">Python</span><span class="tag">Tableau</span><span class="tag">Excel</span>
-          <span class="tag">Market analysis</span><span class="tag">Data cleaning</span>
-          <span class="tag">Strategy recommendation</span>
-        </div>
-        <div class="links">
-          <a href="https://Reby0318.github.io/music-market-intelligence/">Project site →</a>
-          <a href="https://github.com/Reby0318/music-market-intelligence/blob/main/paper/Signal-vs-Noise-Paper.md">Full paper →</a>
-          <a href="https://github.com/Reby0318/music-market-intelligence">Code &amp; data →</a>
-        </div>
-      </article>
-
-      <article class="card" id="repertoire">
-        <div class="row">
-          <h3>Global Repertoire Shift</h3>
-          <span class="badge live">Published</span>
-        </div>
-        <p class="sub">Where local music is winning, and what that means for catalog strategy</p>
-        <p>Latin America grew 17.1% in 2025, MENA and Sub-Saharan Africa 15.2% each. But a
-          revenue growth rate cannot tell you whether a market still has room for catalog from
-          somewhere else — a chart that is 90% local and climbing is closed however fast the
-          market grows.</p>
-        <p>I built a <strong>seven-year panel of Spotify's daily charts — 886,825 chart slots
-          across 72 markets</strong> — reading them out of the Internet Archive, since Spotify
-          closed public chart downloads in 2021. Local repertoire share is rising in 55 of 72
-          markets. The sharper finding needs no assumptions at all: the share of streams going
-          to music that travels to 16+ markets has fallen in <em>every</em> region, including
-          the United States.</p>
-        <p>The method infers where a track comes from behaviourally, then <strong>tests that
-          inference against MusicBrainz</strong> — which agreed 83% of the time, and forced me
-          to withdraw one measure that did not hold up.</p>
-        <div class="metrics">
-          <div class="metric"><div class="v">34.7 → 68.3%</div><div class="k">local share of Latin America's charts since 2019</div></div>
-          <div class="metric"><div class="v">55 of 72</div><div class="k">markets where local repertoire is gaining</div></div>
-          <div class="metric"><div class="v">81.2%</div><div class="k">of charting tracks now appear in one country only</div></div>
-          <div class="metric"><div class="v">886k</div><div class="k">chart slots cleaned, validated and analysed</div></div>
-        </div>
-        <div class="tags">
-          <span class="tag">Python</span><span class="tag">Tableau</span><span class="tag">Excel</span>
-          <span class="tag">Market sizing</span><span class="tag">Geographic analysis</span>
-          <span class="tag">Catalog strategy</span>
-        </div>
-        <div class="links">
-          <a href="https://reby0318.github.io/global-repertoire-shift/">Project site →</a>
-          <a href="https://github.com/Reby0318/global-repertoire-shift/blob/main/paper/Global-Repertoire-Shift.md">Full paper →</a>
-          <a href="https://github.com/Reby0318/global-repertoire-shift">Code &amp; data →</a>
-        </div>
-      </article>
-
-      <article class="card" id="capstone">
-        <div class="row">
-          <h3>Turning Listeners into Profit</h3>
-          <span class="badge live">MBA capstone</span>
-        </div>
-        <p class="sub">Which growth lever Spotify should lead with, 2027–2031</p>
-        <p>Spotify became profitable in 2024 by raising prices and cutting costs, and both
-          levers are running out. My MBA capstone asks what it should lead with next, using
-          SEC filings and industry data, a five-year financial model and a 10,000-run
-          simulation.</p>
-        <p>I compared four options (price rises, a paid superfan add-on, advertising and new
-          verticals) and recommended the <strong>superfan add-on</strong>. Price rises look
-          slightly better on a five-year spreadsheet but lose an estimated 22 million
-          subscribers by 2029. The add-on breaks even at 18% of planned adoption.</p>
-        <div class="metrics">
-          <div class="metric"><div class="v">4.50 / 5</div><div class="k">decision score for the add-on, vs 2.83 for price rises</div></div>
-          <div class="metric"><div class="v">3.8×</div><div class="k">lifetime value of a superfan vs a standard subscriber</div></div>
-          <div class="metric"><div class="v">18%</div><div class="k">of planned adoption needed to break even</div></div>
-          <div class="metric"><div class="v">10,000</div><div class="k">simulation runs behind each option's value</div></div>
-        </div>
-        <div class="tags">
-          <span class="tag">Excel</span><span class="tag">Python</span>
-          <span class="tag">Financial modelling</span><span class="tag">Pricing strategy</span>
-          <span class="tag">Decision analysis</span>
-        </div>
-        <div class="links">
-          <a href="https://github.com/Reby0318/spotify-growth-strategy-capstone/blob/main/report/Spotify_Growth_Strategy_Capstone.pdf">Full report →</a>
-          <a href="https://github.com/Reby0318/spotify-growth-strategy-capstone">Model &amp; data →</a>
-        </div>
-      </article>
-
-      <article class="card">
-        <div class="row">
-          <h3>Spotify Music Analytics &amp; Emotion Intelligence</h3>
-          <span class="badge live">Completed</span>
-        </div>
-        <p class="sub">What emotional and audio signatures actually drive track performance</p>
-        <p>Processed and analysed <strong>551,000+ tracks across 3,000+ genres</strong> in Python
-          to extract trend insights for digital entertainment platforms, testing how emotional
-          signatures and audio properties relate to how a track performs.</p>
-        <p>Identified <strong>energy and danceability as key drivers of popularity</strong>, and
-          translated the modelling into practical recommendations for playlist curation,
-          storytelling and recommendation systems aimed at listener engagement and retention.</p>
-        <div class="metrics">
-          <div class="metric"><div class="v">551k+</div><div class="k">tracks processed and analysed</div></div>
-          <div class="metric"><div class="v">3,000+</div><div class="k">genres covered</div></div>
-          <div class="metric"><div class="v">2</div><div class="k">key drivers identified: energy and danceability</div></div>
-        </div>
-        <div class="tags">
-          <span class="tag">Python</span><span class="tag">Trend analysis</span>
-          <span class="tag">Audience insight</span><span class="tag">Playlist strategy</span>
-        </div>
-        <div class="links">
-          <a href="https://github.com/Reby0318/spotify-music-analytics">Code &amp; analysis →</a>
-        </div>
-      </article>
-
-      <article class="card">
-        <div class="row">
-          <h3>Constella — AI Wellness Music App</h3>
-          <span class="badge live">Product strategy</span>
-        </div>
-        <p class="sub">Personalised generative audio, and the business model behind it</p>
-        <p>Designed and prototyped an AI-powered digital wellness app that generates
-          personalised audio in real time from a user's mood, horoscope and biometrics —
-          <strong>eliminating licensing overhead entirely through original AI generation</strong>,
-          which is the core commercial insight of the product.</p>
-        <p>Authored a <strong>67-page product strategy book</strong> covering information
-          architecture, unit economics, market positioning and a 24-month phased roadmap.</p>
-        <div class="tags">
-          <span class="tag">Product strategy</span><span class="tag">Unit economics</span>
-          <span class="tag">Generative AI</span><span class="tag">Market positioning</span>
-          <span class="tag">Roadmapping</span>
-        </div>
-      </article>
-
-      <article class="card" id="mindshift">
-        <div class="row">
-          <h3>MindShift</h3>
-          <span class="badge live">Product strategy</span>
-        </div>
-        <p class="sub">Turning digital engagement into cognitive growth</p>
-        <p>Designed an ethical digital content platform built on a hybrid
-          <strong>70% AI curation / 30% human moderation</strong> model to raise engagement
-          quality and user retention. Architected a three-tier freemium monetisation strategy
-          (Free, $4.99 Pro, $9.99 Premium) to drive subscriber acquisition and long-term
-          customer value.</p>
-        <p>Developed an international expansion roadmap and dual-headquarters operational plan
-          (San Francisco / Singapore), leveraging government upskilling initiatives such as
-          SkillsFuture for scaling.</p>
-        <div class="tags">
-          <span class="tag">Monetisation strategy</span><span class="tag">Freemium pricing</span>
-          <span class="tag">Market expansion</span><span class="tag">Operating model</span>
-        </div>
-      </article>
-
-      <article class="card" id="strategy-kit">
-        <div class="row">
-          <h3>Music Strategy Kit</h3>
-          <span class="badge live">Open source</span>
-        </div>
-        <p class="sub">A repeatable method for music-business case studies</p>
-        <p>A Claude Code plugin that walks through a case study of an orchestra, music school,
-          venue or artist: a SWOT, audience segments, a revenue map, partnerships and KPIs.
-          Every fact has to be cited, and anything that cannot be found is marked unverified
-          rather than guessed.</p>
-        <p>I built it from the method I used on two earlier case studies of Bay Area music
-          organisations. The KPI step produces a tracker ready for Excel or Tableau.</p>
-        <div class="tags">
-          <span class="tag">Claude Code</span><span class="tag">Case study method</span>
-          <span class="tag">SWOT</span><span class="tag">KPI design</span>
-        </div>
-        <div class="links">
-          <a href="https://github.com/Reby0318/music-strategy-kit">Code &amp; install →</a>
-        </div>
-      </article>
-
-
-
-    </div>
-
-    <h3 style="margin-top:46px">More on GitHub</h3>
-    <p class="slede" style="margin-bottom:22px">Earlier analytics and machine-learning work —
-      each repo has its own write-up, methodology and results.</p>
-    <div class="repos">
-      <a class="repo" href="https://github.com/Reby0318/spotify-genre-classification">
-        <h4>Spotify Genre Classification</h4>
-        <p>Classifying 114,000 tracks across 114 genres from their audio characteristics —
-          testing how far a song's genre can be predicted from sound alone.</p>
-        <div class="rtags"><span class="rtag">Python</span><span class="rtag">Genre analysis</span></div>
-      </a>
-      <a class="repo" href="https://github.com/Reby0318/music-generation-lstm">
-        <h4>Classical Music Generation with AI</h4>
-        <p>An AI model trained on 292 classical piano scores from 19 composers, generating
-          original compositions — an experiment in what machine-made music can and cannot do.</p>
-        <div class="rtags"><span class="rtag">AI music generation</span><span class="rtag">Classical repertoire</span></div>
-      </a>
-      <a class="repo" href="https://github.com/Reby0318/marketing-campaign-analysis">
-        <h4>Marketing Campaign Performance</h4>
-        <p>Evaluation of 200,000 campaigns across six channels, five companies and five US
-          markets, testing what actually drives channel effectiveness.</p>
-        <div class="rtags"><span class="rtag">Python</span><span class="rtag">Marketing analytics</span></div>
-      </a>
-      <a class="repo" href="https://github.com/Reby0318/job-salary-prediction">
-        <h4>Salary Prediction &amp; Workforce Analytics</h4>
-        <p>Analysis of 250,000 job records to identify what actually drives compensation
-          across roles, industries and locations.</p>
-        <div class="rtags"><span class="rtag">Python</span><span class="rtag">Workforce analytics</span></div>
-      </a>
-    </div>
-
-    <h3 style="margin-top:46px">Side projects</h3>
-    <p class="slede" style="margin-bottom:22px">Small things I built for fun, all free to use.</p>
-    <div class="repos">
-      <a class="repo" href="https://roamfolio.github.io/">
-        <h4>Roamfolio</h4>
-        <p>Three web tools that turn your flights, the places you have visited and the cuisines
-          you have tried into maps and Instagram Stories. Installs like an app; no accounts,
-          and nothing leaves your browser.</p>
-        <div class="rtags"><span class="rtag">Web app</span><span class="rtag">Design</span></div>
-      </a>
-      <a class="repo" href="https://reby0318.github.io/passport-for-two/">
-        <h4>Passport for Two</h4>
-        <p>An anime-style travel comic: two characters visit country after country in
-          traditional dress. One HTML file, with every character and backdrop drawn in code.</p>
-        <div class="rtags"><span class="rtag">Illustration</span><span class="rtag">Web</span></div>
-      </a>
-    </div>
-  </section>
-
-  <section id="expertise">
-    <div class="shead"><span class="snum">03</span><h2>Areas of expertise</h2></div>
-    <p class="slede">Operations and communications background, built on a Master of Music and
-      an MBA in Information Technology and Business Analytics. Six years running music events,
-      enrollment and audience engagement — coordinating across professors, guest artists,
-      technical crews, parents and students.</p>
-    <div class="grid3">
-      <div class="ex">
-        <h3>Business intelligence &amp; analytics</h3>
-        <ul>
-          <li>Data structuring, cleaning and validation on large, messy real-world datasets</li>
-          <li>KPI design — defining the measure that answers the actual business question</li>
-          <li>Dashboard design in Tableau for non-technical decision-makers</li>
-          <li>Advanced Excel: pivot tables, metrics tracking, scenario models</li>
-          <li>Audience and engagement analysis, including Google Analytics</li>
-        </ul>
-      </div>
-      <div class="ex">
-        <h3>Operations &amp; program management</h3>
-        <ul>
-          <li>End-to-end event operations and stage logistics, at 45+ events per cycle</li>
-          <li>Scheduling, record keeping and process documentation</li>
-          <li>Cross-functional coordination across artists, faculty, crew and families</li>
-          <li>Enrollment trend analysis and targeted outreach strategy</li>
-          <li>Budget management and university-department collaboration</li>
-        </ul>
-      </div>
-      <div class="ex">
-        <h3>Music industry &amp; communications</h3>
-        <ul>
-          <li>Classical performance training and repertoire knowledge</li>
-          <li>Streaming economics, royalty models and rights fundamentals</li>
-          <li>Multi-platform social strategy — Instagram, Facebook, LinkedIn, web</li>
-          <li>Storytelling and public engagement — translating data into narrative</li>
-          <li>Bilingual communication across English and Mandarin markets</li>
-        </ul>
-      </div>
-    </div>
-  </section>
-
-  <section id="background">
-    <div class="shead"><span class="snum">04</span><h2>Background</h2></div>
-
-    <h3 style="font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3);margin:34px 0 4px">Experience</h3>
-
-    <div class="entry">
-      <div class="when">Sep 2025 – present</div>
-      <div class="what">
-        <h3>Senior Instructor &amp; Operations Coordinator</h3>
-        <div class="where">New Mozart School of Music · Palo Alto, CA</div>
-        <ul>
-          <li>Analyse student enrollment trends and design targeted outreach strategies for
-            parents and Bay Area families, driving sustained program participation.</li>
-          <li>Manage end-to-end operational workflows and event logistics across instructors,
-            staff and parents, ensuring 100% adherence to scheduling and performance milestones.</li>
-          <li>Support brand presence through consistent messaging across students, parents and
-            community partners.</li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="entry">
-      <div class="when">Aug 2025 – present</div>
-      <div class="what">
-        <h3>Lead Social Media Manager &amp; Board Member</h3>
-        <div class="where">Chamber Music Society of Utica · Utica, NY (remote)</div>
-        <ul>
-          <li>Lead social strategy across Instagram, Facebook, LinkedIn and web, enhancing
-            visibility for a community of <strong>260+ recurring attendees</strong>.</li>
-          <li>Revitalised awareness for an <strong>85-year-old organisation</strong> by
-            introducing modern content formats and a consistent social presence.</li>
-          <li>Monitor audience feedback, track engagement trends and adjust content strategy
-            accordingly.</li>
-          <li>Work cross-functionally with artists, administrators and production teams to tell
-            compelling performer and community stories.</li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="entry">
-      <div class="when">Sep 2024 – Jul 2025</div>
-      <div class="what">
-        <h3>Staff Pianist</h3>
-        <div class="where">Colgate University · Hamilton, NY</div>
-        <ul>
-          <li>Coached and coordinated <strong>22 voice students</strong> for recitals and
-            university events, for audiences of 50–150.</li>
-          <li>Acted as primary operational liaison between students, professors and technical
-            stage crews, aligning equipment logistics, scheduling and risk mitigation for
-            seamless live productions.</li>
-          <li>Performed in a two-hour artist-in-residence recital with Grammy-winning and
-            faculty artists.</li>
-          <li>Directed rehearsals for a <strong>45-member university choir</strong>, supporting
-            repertoire preparation, vocal technique, pronunciation and lyric translation.</li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="entry">
-      <div class="when">Aug 2022 – May 2024</div>
-      <div class="what">
-        <h3>Graduate Piano Assistant &amp; Event and Communications Support</h3>
-        <div class="where">Northern Illinois University, School of Music · DeKalb, IL</div>
-        <ul>
-          <li>Managed concurrent operational workflows for <strong>45+ high-volume music
-            events</strong>, using Excel to track production schedules, performer requirements
-            and audience logistics.</li>
-          <li>Coordinated cross-functionally with professors, visiting guest artists and
-            technical crews to resolve production bottlenecks.</li>
-          <li>Delivered clear event communications to audiences in fast-paced, high-volume
-            environments.</li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="entry">
-      <div class="when">Jul 2021 – May 2024</div>
-      <div class="what">
-        <h3>President &amp; Student Engagement Coordinator</h3>
-        <div class="where">NIU Taiwanese Student Association · DeKalb, IL</div>
-        <ul>
-          <li>Grew the organisation <strong>5×</strong> through social promotion, targeted
-            outreach and community-driven content, reaching 100+ active members.</li>
-          <li>Gathered and analysed quantitative audience feedback via survey tools and Excel to
-            identify growth opportunities.</li>
-          <li>Organised <strong>12+ cultural events annually</strong>, managing budgets,
-            logistics and collaborations with university departments.</li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="entry">
-      <div class="when">2021 – 2025</div>
-      <div class="what">
-        <h3>Piano Instructor</h3>
-        <div class="where">Multiple institutions · NY, IL, Taiwan</div>
-        <ul>
-          <li>Managed communication, performance goals and scheduling for <strong>200+
-            students</strong> and their parents, tracking learning progression across
-            17+ recitals.</li>
-          <li>Coordinated 17+ recitals, handling logistics, marketing flyers and audience
-            communications.</li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="entry">
-      <div class="when">Jan 2017 – Dec 2020</div>
-      <div class="what">
-        <h3>Event Coordinator</h3>
-        <div class="where">Excellence International Music Competition · Taipei, Taiwan</div>
-        <ul>
-          <li>Created marketing materials and campaigns that increased participation
-            <strong>40%</strong>.</li>
-          <li>Managed logistics for <strong>800+ annual participants</strong>, including
-            communication, scheduling and venue coordination.</li>
-          <li>Built partnerships with schools and community organisations to expand reach.</li>
-        </ul>
-      </div>
-    </div>
-
-    <h3 style="font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3);margin:44px 0 4px">Education</h3>
-
-    <div class="entry">
-      <div class="when">Expected May 2028</div>
-      <div class="what">
-        <h3>Master of Business Administration, Information Technology and Business Analytics</h3>
-        <div class="where">University of the Cumberlands</div>
-      </div>
-    </div>
-    <div class="entry">
-      <div class="when">May 2024</div>
-      <div class="what">
-        <h3>Master of Music, Piano and Horn Performance</h3>
-        <div class="where">Northern Illinois University · DeKalb, IL</div>
-      </div>
-    </div>
-    <div class="entry">
-      <div class="when">June 2019</div>
-      <div class="what">
-        <h3>Bachelor of Music, Horn Performance</h3>
-        <div class="where">National Taipei University of Education · Taipei, Taiwan</div>
-      </div>
-    </div>
-
-    <h3 style="font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3);margin:44px 0 4px">Certifications</h3>
-    <div class="entry">
-      <div class="when">Google AR &amp; VR</div>
-      <div class="what"><h3>Introduction to Augmented Reality and ARCore</h3></div>
-    </div>
-    <div class="entry">
-      <div class="when">Berklee Online</div>
-      <div class="what"><h3>Developing Your Musicianship</h3></div>
-    </div>
-    <div class="entry">
-      <div class="when">Berklee Online</div>
-      <div class="what"><h3>Teaching Popular Music in the Classroom</h3></div>
-    </div>
-  </section>
-
-  <section id="skills">
-    <div class="shead"><span class="snum">05</span><h2>Skills &amp; tools</h2></div>
-    <div class="skills">
-      <div class="skill">
-        <h3>Data &amp; technical</h3>
-        <ul>
-          <li><b>Microsoft Excel</b></li>
-          <li><b>Tableau</b></li>
-          <li><b>Google Analytics</b></li>
-          <li><b>Python</b></li>
-          <li><b>Data cleaning &amp; validation</b></li>
-        </ul>
-      </div>
-      <div class="skill">
-        <h3>Business</h3>
-        <ul>
-          <li><b>KPI &amp; metric design</b></li>
-          <li><b>Market &amp; competitive analysis</b></li>
-          <li><b>Operations management</b></li>
-          <li><b>Scenario &amp; pricing modelling</b></li>
-          <li><b>Executive reporting</b></li>
-        </ul>
-      </div>
-      <div class="skill">
-        <h3>AI &amp; project tools</h3>
-        <ul>
-          <li><b>Claude</b> — AI-assisted analysis</li>
-          <li><b>GitHub &amp; GitHub Pages</b></li>
-          <li><b>Overleaf / LaTeX</b></li>
-          <li><b>Word &amp; PowerPoint</b></li>
-          <li><b>Reproducible pipelines</b></li>
-        </ul>
-      </div>
-      <div class="skill">
-        <h3>Communication</h3>
-        <ul>
-          <li><b>English</b></li>
-          <li><b>Mandarin</b></li>
-          <li><b>Data storytelling</b></li>
-          <li><b>Social content &amp; engagement</b></li>
-          <li><b>Cross-functional coordination</b></li>
-        </ul>
-      </div>
-    </div>
-  </section>
-
-  <section id="contact">
-    <div class="contact">
-      <h2>Let's talk</h2>
-      <p>I'm looking for roles in business intelligence, music industry strategy and AI music
-        strategy — anywhere the work sits between music, business and data. Based in San Jose, CA.</p>
-      <div class="actions" style="justify-content:center;margin-bottom:0">
-        <a class="btn solid" href="mailto:rebecca860318@gmail.com">Email me</a>
-        <a class="btn" href="https://www.linkedin.com/in/tingyun-wu/">LinkedIn</a>
-        <a class="btn" href="assets/Rebecca-Wu-Resume.pdf">Download résumé</a>
-      </div>
-    </div>
-  </section>
-
 </div>
 
-<footer><div class="wrap">© 2026 Ting-Yun (Rebecca) Wu · Built and hosted free on GitHub Pages</div></footer>
+<div id="work">
+<article class="case" id="signal">
+  <div class="top"><span>Signal vs. Noise · Billboard Hot 100, 1958–2026</span>
+    <h2>A big debut doesn't tell you which songs will last. Week eight does better.</h2></div>
+  <div class="g">
+    <div>
+      <h3>The question</h3>
+      <p>Labels and playlist teams judge a release in its first week. Does that week say anything about whether the song will last?</p>
+      <h3>What I did</h3>
+      <p>Cleaned 355,087 weekly chart entries, then followed the 947 Top 40 hits from 2018–2024 that lasted at least eight weeks.</p>
+      <h3>What I found</h3>
+      <p>Debut rank is no better than a coin flip at picking songs that reach 26 weeks. Rank at week eight is clearly better. Meanwhile, <strong>72.7% of 2024 hits peaked in their first week, up from 5.1% in 1995.</strong></p>
+      <h3>What to do with it</h3>
+      <p>Hold the big spending decision until week eight.</p>
+      <h3>What it can't show</h3>
+      <p>These are US chart ranks, not streams. The result hasn't yet been tested on later songs.</p>
+    </div>
+    <figure>
+      <figcaption><b>How well chart rank picks out songs that reach 26 weeks</b>AUC score: 0.5 is a coin flip, 1.0 is perfect</figcaption>
+      <svg viewBox="0 0 560 300" role="img" aria-label="How well chart rank picks out songs that reach 26 weeks: 0.47 at debut, rising to 0.70 at week 8. A coin flip scores 0.50."><line class="grid" x1="44" x2="536" y1="260.0" y2="260.0"/><text class="ax" x="36" y="264.0" text-anchor="end">0.4</text><line class="ref" x1="44" x2="536" y1="202.5" y2="202.5"/><text class="ax" x="36" y="206.5" text-anchor="end">0.5</text><line class="grid" x1="44" x2="536" y1="145.0" y2="145.0"/><text class="ax" x="36" y="149.0" text-anchor="end">0.6</text><line class="grid" x1="44" x2="536" y1="87.5" y2="87.5"/><text class="ax" x="36" y="91.5" text-anchor="end">0.7</text><line class="grid" x1="44" x2="536" y1="30.0" y2="30.0"/><text class="ax" x="36" y="34.0" text-anchor="end">0.8</text><text class="ax" x="536" y="219.5" text-anchor="end">Coin flip</text><polyline class="ln" points="50.0,219.8 117.4,196.8 252.3,150.8 387.1,110.5 522.0,87.5"/><g><title>Week 1: 0.47</title><circle class="hit" cx="50.0" cy="219.8" r="16"/><circle class="dot" cx="50.0" cy="219.8" r="5"/></g><text class="ax" x="50.0" y="286" text-anchor="middle">Debut</text><g><title>Week 2: 0.51</title><circle class="hit" cx="117.4" cy="196.8" r="16"/><circle class="dot" cx="117.4" cy="196.8" r="5"/></g><text class="ax" x="117.4" y="286" text-anchor="middle">Week 2</text><g><title>Week 4: 0.59</title><circle class="hit" cx="252.3" cy="150.8" r="16"/><circle class="dot" cx="252.3" cy="150.8" r="5"/></g><text class="ax" x="252.3" y="286" text-anchor="middle">Week 4</text><g><title>Week 6: 0.66</title><circle class="hit" cx="387.1" cy="110.5" r="16"/><circle class="dot" cx="387.1" cy="110.5" r="5"/></g><text class="ax" x="387.1" y="286" text-anchor="middle">Week 6</text><g><title>Week 8: 0.70</title><circle class="hit" cx="522.0" cy="87.5" r="16"/><circle class="dot" cx="522.0" cy="87.5" r="5"/></g><text class="ax" x="522.0" y="286" text-anchor="middle">Week 8</text><text class="val" x="50.0" y="243.8" text-anchor="middle">0.47</text><text class="val" x="522.0" y="74.5" text-anchor="middle">0.70</text></svg><details><summary>Show the numbers</summary><table><thead><tr><th>Chart week</th><th>AUC</th></tr></thead><tbody><tr><td>Debut</td><td>0.47</td></tr><tr><td>2</td><td>0.51</td></tr><tr><td>4</td><td>0.59</td></tr><tr><td>6</td><td>0.66</td></tr><tr><td>8</td><td>0.70</td></tr></tbody></table></details>
+    </figure>
+  </div>
+  <div class="lk"><a href="https://reby0318.github.io/music-market-intelligence/">Project site</a><a href="https://github.com/Reby0318/music-market-intelligence/blob/main/paper/Signal-vs-Noise-Paper.md">Full paper</a><a href="https://github.com/Reby0318/music-market-intelligence">Code and data</a></div>
+</article>
 
-</body>
+<article class="case" id="repertoire">
+  <div class="top"><span>Global Repertoire Shift · Spotify charts in 72 markets, 2019–2026</span>
+    <h2>Global hits are losing ground to local music in every region I could test.</h2></div>
+  <div class="g">
+    <div>
+      <h3>The question</h3>
+      <p>The fastest-growing music markets are outside the US and Europe. Is there still room there for imported catalog?</p>
+      <h3>What I did</h3>
+      <p>Rebuilt seven years of daily charts from the Internet Archive: 886,825 chart positions. I inferred each song's home market from where it charts, then checked that against MusicBrainz.</p>
+      <h3>What I found</h3>
+      <p>Local music's share is rising in <strong>55 of 72 markets</strong>. In Latin America it went from 34.7% to 68.3% of charted streams.</p>
+      <h3>What to do with it</h3>
+      <p>Price the trend, not just today's share, and check whether one country already supplies most of a market's imports.</p>
+      <h3>What it can't show</h3>
+      <p>Charts cover only the top 200 songs. The home-market method matched MusicBrainz for 83% of the artists it could place, and for 61% of all artists checked.</p>
+    </div>
+    <figure>
+      <figcaption><b>Songs that travel widely are taking a smaller share</b>Share of charted streams going to songs that reached 16 or more markets that year, across 60 markets</figcaption>
+      <div class="key"><span><i class="o"></i>2019</span><span><i></i>2026</span></div>
+      <svg viewBox="0 0 560 310" role="img" aria-label="Share of charted streams going to songs that reached 16 or more markets fell in all six regions between 2019 and 2026."><line class="grid" x1="184.0" x2="184.0" y1="14" y2="276"/><text class="ax" x="184.0" y="296" text-anchor="middle">0%</text><line class="grid" x1="272.0" x2="272.0" y1="14" y2="276"/><text class="ax" x="272.0" y="296" text-anchor="middle">20%</text><line class="grid" x1="360.0" x2="360.0" y1="14" y2="276"/><text class="ax" x="360.0" y="296" text-anchor="middle">40%</text><line class="grid" x1="448.0" x2="448.0" y1="14" y2="276"/><text class="ax" x="448.0" y="296" text-anchor="middle">60%</text><line class="grid" x1="536.0" x2="536.0" y1="14" y2="276"/><text class="ax" x="536.0" y="296" text-anchor="middle">80%</text><g><title>Australasia: 71.3% in 2019, 54.1% in 2026</title><rect class="hit" x="0" y="16" width="560" height="40"/><text class="lab" x="170" y="40" text-anchor="end">Australasia</text><line class="ln" x1="428.0" x2="491.7" y1="36" y2="36"/><circle class="ring" cx="497.7" cy="36" r="5"/><circle class="dot" cx="422.0" cy="36" r="5.5"/></g><g><title>USA &amp; Canada: 60.1% in 2019, 47.4% in 2026</title><rect class="hit" x="0" y="58" width="560" height="40"/><text class="lab" x="170" y="82" text-anchor="end">USA &amp; Canada</text><line class="ln" x1="398.6" x2="442.4" y1="78" y2="78"/><circle class="ring" cx="448.4" cy="78" r="5"/><circle class="dot" cx="392.6" cy="78" r="5.5"/></g><g><title>Mid. East &amp; N. Africa: 47.7% in 2019, 15.3% in 2026</title><rect class="hit" x="0" y="100" width="560" height="40"/><text class="lab" x="170" y="124" text-anchor="end">Mid. East &amp; N. Africa</text><line class="ln" x1="257.3" x2="387.9" y1="120" y2="120"/><circle class="ring" cx="393.9" cy="120" r="5"/><circle class="dot" cx="251.3" cy="120" r="5.5"/></g><g><title>Latin America: 46.1% in 2019, 18.5% in 2026</title><rect class="hit" x="0" y="142" width="560" height="40"/><text class="lab" x="170" y="166" text-anchor="end">Latin America</text><line class="ln" x1="271.4" x2="380.8" y1="162" y2="162"/><circle class="ring" cx="386.8" cy="162" r="5"/><circle class="dot" cx="265.4" cy="162" r="5.5"/></g><g><title>Europe: 38.8% in 2019, 28.3% in 2026</title><rect class="hit" x="0" y="184" width="560" height="40"/><text class="lab" x="170" y="208" text-anchor="end">Europe</text><line class="ln" x1="314.5" x2="348.7" y1="204" y2="204"/><circle class="ring" cx="354.7" cy="204" r="5"/><circle class="dot" cx="308.5" cy="204" r="5.5"/></g><g><title>Asia: 35.5% in 2019, 7.7% in 2026</title><rect class="hit" x="0" y="226" width="560" height="40"/><text class="lab" x="170" y="250" text-anchor="end">Asia</text><line class="ln" x1="223.9" x2="334.2" y1="246" y2="246"/><circle class="ring" cx="340.2" cy="246" r="5"/><circle class="dot" cx="217.9" cy="246" r="5.5"/></g></svg><details><summary>Show the numbers</summary><table><thead><tr><th>Region</th><th>2019</th><th>2026</th></tr></thead><tbody><tr><td>Australasia</td><td>71.3%</td><td>54.1%</td></tr><tr><td>USA &amp; Canada</td><td>60.1%</td><td>47.4%</td></tr><tr><td>Mid. East &amp; N. Africa</td><td>47.7%</td><td>15.3%</td></tr><tr><td>Latin America</td><td>46.1%</td><td>18.5%</td></tr><tr><td>Europe</td><td>38.8%</td><td>28.3%</td></tr><tr><td>Asia</td><td>35.5%</td><td>7.7%</td></tr></tbody></table></details>
+    </figure>
+  </div>
+  <div class="lk"><a href="https://reby0318.github.io/global-repertoire-shift/">Project site</a><a href="https://github.com/Reby0318/global-repertoire-shift/blob/main/paper/Global-Repertoire-Shift.md">Full paper</a><a href="https://github.com/Reby0318/global-repertoire-shift">Code and data</a></div>
+</article>
 
+<article class="case" id="capstone">
+  <div class="top"><span>Turning Listeners into Profit · MBA capstone</span>
+    <h2>Spotify's next growth lever: a paid add‑on for superfans.</h2></div>
+  <div class="g">
+    <div>
+      <h3>The question</h3>
+      <p>Spotify became profitable by raising prices and cutting costs. What should it lead with from 2027 to 2031?</p>
+      <h3>What I did</h3>
+      <p>Built a five-year financial model from SEC filings and industry reports, and ran 10,000 simulations for each of four options.</p>
+      <h3>What I found</h3>
+      <p>On money alone, price rises and a superfan add-on nearly tie. I recommend the add-on because it scores better on listener trust, artist relationships and fit. It ranks first in <strong>97% of 20,000 random weightings</strong> of the criteria.</p>
+      <h3>What to do with it</h3>
+      <p>Pilot the add-on in the US and UK. It breaks even at 18% of planned adoption.</p>
+      <h3>What it can't show</h3>
+      <p>Adoption is an assumption, and the non-financial scores are my judgment. That's why the first step is a pilot.</p>
+    </div>
+    <figure>
+      <figcaption><b>Value added over five years, by option</b>Dot: average result. Bar: 90% of simulations</figcaption>
+      <svg viewBox="0 0 560 250" role="img" aria-label="Simulated five-year value of four options. Price rises average 1.47 billion euros and the superfan add-on 1.50 billion, with overlapping ranges."><line class="ref" x1="216.0" x2="216.0" y1="14" y2="216"/><text class="ax" x="216.0" y="236" text-anchor="middle">€0B</text><line class="grid" x1="280.0" x2="280.0" y1="14" y2="216"/><text class="ax" x="280.0" y="236" text-anchor="middle">€0.5B</text><line class="grid" x1="344.0" x2="344.0" y1="14" y2="216"/><text class="ax" x="344.0" y="236" text-anchor="middle">€1B</text><line class="grid" x1="408.0" x2="408.0" y1="14" y2="216"/><text class="ax" x="408.0" y="236" text-anchor="middle">€1.5B</text><line class="grid" x1="472.0" x2="472.0" y1="14" y2="216"/><text class="ax" x="472.0" y="236" text-anchor="middle">€2B</text><line class="grid" x1="536.0" x2="536.0" y1="14" y2="216"/><text class="ax" x="536.0" y="236" text-anchor="middle">€2.5B</text><g><title>Price rises: mean €1.47B, 90% of runs between €0.78B and €2.10B</title><rect class="hit" x="0" y="22" width="560" height="44"/><text class="lab" x="138" y="48" text-anchor="end">Price rises</text><line class="rng" x1="316.1" x2="484.2" y1="44" y2="44"/><circle class="dot" cx="403.9" cy="44" r="6"/></g><text class="val" x="403.9" y="31" text-anchor="middle">€1.47B</text><g><title>Superfan add-on: mean €1.50B, 90% of runs between €0.66B and €2.38B</title><rect class="hit" x="0" y="66" width="560" height="44"/><text class="lab" x="138" y="92" text-anchor="end">Superfan add-on</text><line class="rng" x1="300.6" x2="520.5" y1="88" y2="88"/><circle class="dot" cx="407.5" cy="88" r="6"/></g><text class="val" x="407.5" y="75" text-anchor="middle">€1.50B</text><g><title>New verticals: mean €0.07B, 90% of runs between €-0.21B and €0.40B</title><rect class="hit" x="0" y="110" width="560" height="44"/><text class="lab" x="138" y="136" text-anchor="end">New verticals</text><line class="rng" x1="189.4" x2="267.5" y1="132" y2="132"/><circle class="dot" cx="225.6" cy="132" r="6"/></g><g><title>Advertising: mean €-0.17B, 90% of runs between €-0.40B and €0.05B</title><rect class="hit" x="0" y="154" width="560" height="44"/><text class="lab" x="138" y="180" text-anchor="end">Advertising</text><line class="rng" x1="165.2" x2="222.9" y1="176" y2="176"/><circle class="dot" cx="194.2" cy="176" r="6"/></g></svg><details><summary>Show the numbers</summary><table><thead><tr><th>Option</th><th>Low (5%)</th><th>Mean</th><th>High (95%)</th></tr></thead><tbody><tr><td>Price rises</td><td>€0.78B</td><td>€1.47B</td><td>€2.10B</td></tr><tr><td>Superfan add-on</td><td>€0.66B</td><td>€1.50B</td><td>€2.38B</td></tr><tr><td>New verticals</td><td>−€0.21B</td><td>€0.07B</td><td>€0.40B</td></tr><tr><td>Advertising</td><td>−€0.40B</td><td>−€0.17B</td><td>€0.05B</td></tr></tbody></table></details>
+    </figure>
+  </div>
+  <div class="lk"><a href="https://github.com/Reby0318/spotify-growth-strategy-capstone/blob/master/report/Spotify_Growth_Strategy_Capstone.pdf">Full report</a><a href="https://github.com/Reby0318/spotify-growth-strategy-capstone">Model and data</a></div>
+</article>
+</div>
+
+<section class="sec">
+  <h2>Other work</h2>
+  <div class="row"><h3><a href="https://github.com/Reby0318/music-strategy-kit">Music Strategy Kit</a></h3><p>An open-source Claude Code plugin for case studies of orchestras, schools and artists. Every fact needs a source, and anything it can't find is marked unverified.</p></div>
+  <div class="row"><h3>Constella</h3><p>A 67-page product strategy for an AI wellness music app: positioning, unit economics and a 24-month roadmap.</p></div>
+  <div class="row"><h3>MindShift</h3><p>A group project: pricing tiers, moderation model and expansion plan for a digital learning platform.</p></div>
+  <div class="row"><h3><a href="https://roamfolio.github.io/">Roamfolio</a></h3><p>Free web tools that turn your flights, places and meals into maps. Made for fun, as was <a href="https://reby0318.github.io/passport-for-two/">Passport for Two</a>, an illustrated travel comic.</p></div>
+</section>
+
+<section class="sec" id="experience">
+  <h2>Experience</h2>
+  <div class="row"><div class="m">Sep 2025 – present<br>Palo Alto, CA</div><div><h3>Senior Instructor and Operations Coordinator, New Mozart School of Music</h3><p>Analyze enrollment trends, plan outreach to Bay Area families, and run scheduling and events across instructors, staff and parents.</p></div></div>
+  <div class="row"><div class="m">Aug 2025 – present<br>Remote</div><div><h3>Lead Social Media Manager and Board Member, Chamber Music Society of Utica</h3><p>Lead social strategy for an 85-year-old organization with 260+ recurring attendees, and adjust it using engagement trends.</p></div></div>
+  <div class="row"><div class="m">Sep 2024 – Jul 2025<br>Hamilton, NY</div><div><h3>Staff Pianist, Colgate University</h3><p>Coached 22 voice students, led rehearsals for a 45-member choir, and coordinated students, faculty and stage crews.</p></div></div>
+  <div class="row"><div class="m">Aug 2022 – May 2024<br>DeKalb, IL</div><div><h3>Graduate Piano Assistant and Event Support, Northern Illinois University</h3><p>Managed schedules, performer needs and audience logistics for 45+ events, tracked in Excel.</p></div></div>
+  <div class="row"><div class="m">Jul 2021 – May 2024<br>DeKalb, IL</div><div><h3>President, NIU Taiwanese Student Association</h3><p>Grew the organization fivefold to 100+ active members, using survey feedback to choose what to run. Organized 12+ events a year.</p></div></div>
+  <div class="row"><div class="m">2021 – 2025<br>NY, IL and Taiwan</div><div><h3>Piano Instructor</h3><p>Taught 200+ students and coordinated 17+ recitals.</p></div></div>
+  <div class="row"><div class="m">Jan 2017 – Dec 2020<br>Taipei, Taiwan</div><div><h3>Event Coordinator, Excellence International Music Competition</h3><p>Ran logistics for 800+ participants a year. Marketing campaigns raised participation by 40%.</p></div></div>
+
+  <h3 class="sub">Education</h3>
+  <div class="row"><div class="m">Expected May 2028</div><div><h3>MBA, Information Technology and Business Analytics</h3><p>University of the Cumberlands</p></div></div>
+  <div class="row"><div class="m">May 2024</div><div><h3>Master of Music, Piano and Horn Performance</h3><p>Northern Illinois University</p></div></div>
+  <div class="row"><div class="m">June 2019</div><div><h3>Bachelor of Music, Horn Performance</h3><p>National Taipei University of Education</p></div></div>
+
+  <h3 class="sub">Tools and languages</h3>
+  <p>Excel, Python, Tableau, Google Analytics, GitHub and Claude. English and Mandarin.</p>
+</section>
+
+<section class="sec" id="contact">
+  <h2>Hiring for music insights, catalog, search quality or strategy?</h2>
+  <p>I'm based in San Jose, CA, and I'd like to hear what you're trying to find out.</p>
+  <div class="act"><a class="b p" href="mailto:rebecca860318@gmail.com">Email me</a><a class="b" href="https://www.linkedin.com/in/tingyun-wu/">LinkedIn</a><a class="b" href="assets/Rebecca-Wu-Resume.pdf">Résumé</a></div>
+</section>
+</main>
+<footer><div class="w">© 2026 Ting-Yun (Rebecca) Wu</div></footer>
 <script>
-(function () {
-  // ---- theme toggle: remembers the visitor's choice, falls back to OS setting ----
-  var root = document.documentElement, btn = document.getElementById("themeToggle");
-  function osDark() {
-    return window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
-  }
-  function paint() {
-    var dark = root.getAttribute("data-theme") === "dark" ||
-               (!root.hasAttribute("data-theme") && osDark());
-    // show the icon for the mode you would switch TO
-    root.querySelectorAll(".ic-sun").forEach(function (e) { e.style.display = dark ? "" : "none"; });
-    root.querySelectorAll(".ic-moon").forEach(function (e) { e.style.display = dark ? "none" : ""; });
-  }
-  try {
-    var saved = localStorage.getItem("theme");
-    if (saved === "dark" || saved === "light") root.setAttribute("data-theme", saved);
-  } catch (e) { /* private mode or blocked storage - fall through to OS setting */ }
+(function(){
+  var r=document.documentElement,b=document.getElementById("theme"),m=window.matchMedia("(prefers-color-scheme: dark)");
+  function dark(){var t=r.getAttribute("data-theme");return t?t==="dark":m.matches}
+  function paint(){b.textContent=dark()?"Light":"Dark";b.setAttribute("aria-label","Switch to "+(dark()?"light":"dark")+" mode")}
+  try{var s=localStorage.getItem("theme");if(s==="dark"||s==="light")r.setAttribute("data-theme",s)}catch(e){}
   paint();
-  if (btn) btn.addEventListener("click", function () {
-    var next = (root.getAttribute("data-theme") === "dark" ||
-                (!root.hasAttribute("data-theme") && osDark())) ? "light" : "dark";
-    root.setAttribute("data-theme", next);
-    try { localStorage.setItem("theme", next); } catch (e) {}
-    paint();
-  });
-
-  // ---- reveal on scroll (skipped entirely if the visitor prefers reduced motion) ----
-  var still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  if (!still && "IntersectionObserver" in window) {
-    var targets = document.querySelectorAll(
-      ".hero > *, .shead, .slede, section > .wrap > p, .card, .repo, .ex, .entry, .skill, .contact, .repos, .pillars");
-    targets.forEach(function (el, i) {
-      el.setAttribute("data-reveal", "");
-      el.style.transitionDelay = Math.min(i % 6, 5) * 45 + "ms";
-    });
-    var io = new IntersectionObserver(function (rows) {
-      rows.forEach(function (r) {
-        if (r.isIntersecting) { r.target.classList.add("in"); io.unobserve(r.target); }
-      });
-    }, { rootMargin: "0px 0px -8% 0px", threshold: 0.06 });
-    targets.forEach(function (el) { io.observe(el); });
-  }
-
-  // ---- top bar border once scrolled, and active nav link ----
-  var bar = document.querySelector(".topbar");
-  var links = Array.prototype.slice.call(document.querySelectorAll(".topbar nav a"));
-  var sections = links.map(function (a) { return document.querySelector(a.getAttribute("href")); });
-  function onScroll() {
-    if (bar) bar.classList.toggle("stuck", window.scrollY > 8);
-    var idx = -1;
-    sections.forEach(function (s, i) {
-      if (s && s.getBoundingClientRect().top <= 140) idx = i;
-    });
-    links.forEach(function (a, i) { a.classList.toggle("active", i === idx); });
-  }
-  window.addEventListener("scroll", onScroll, { passive: true });
-  onScroll();
+  b.addEventListener("click",function(){var n=dark()?"light":"dark";r.setAttribute("data-theme",n);try{localStorage.setItem("theme",n)}catch(e){}paint()});
 })();
 </script>
+</body>
 </html>

@@ -6,9 +6,8 @@ Ting-Yun (Rebecca) Wu — classically trained musician, Master of Music, MBA can
 Information Technology and Business Analytics.
 Working at the intersection of music, business and data.
 
-Single HTML page. No framework, no build step, no dependencies. Light/dark theme with a
-manual toggle, scroll-reveal animation that respects reduced-motion settings, and
-typography from Google Fonts (Fraunces + Inter). Hosted on GitHub Pages.
+Single HTML page. No framework or dependencies. Three case studies, each with a chart drawn
+from the project's own published results, plus a light/dark toggle. Hosted on GitHub Pages.
 
 ## Contact
 
