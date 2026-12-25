@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Music School Toolkit</title>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#121417);--soft:light-dark(#f3f5f8,#1b1f24);--ink:light-dark(#14181d,#f1f3f5);--dim:light-dark(#55606c,#a9b2bc);--line:light-dark(#d9dfe6,#333a42);--main:light-dark(#234e9c,#8db2f5);--rest:light-dark(#dde4ee,#2c343e);--hot:light-dark(#a83a12,#ff9d73)}
+*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 -apple-system,"Segoe UI",sans-serif}main,header>div{max-width:1080px;margin:auto;padding:0 20px}
+header{border-bottom:1px solid var(--line);padding-top:24px}h1{font-size:24px;margin:0}header p{margin:4px 0 14px;color:var(--dim)}nav{display:flex;flex-wrap:wrap;gap:0 4px}
+nav button{font:inherit;background:none;border:0;border-bottom:3px solid transparent;color:var(--dim);padding:10px 12px;cursor:pointer}nav button[aria-selected=true]{color:var(--ink);font-weight:600;border-color:var(--main)}
+main{padding-block:28px 60px}h2{font-size:28px;line-height:1.2;margin:0 0 6px;letter-spacing:-.01em;max-width:30ch}h3{font-size:18px;margin:34px 0 10px}p{max-width:72ch;margin:0 0 12px;color:var(--dim)}b,strong{color:var(--ink)}
+.k{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:14px;margin:22px 0}.k button{font:inherit;color:inherit;text-align:left;background:var(--soft);border:0;border-radius:10px;padding:18px;cursor:pointer}.k strong{display:block;font-size:34px;line-height:1.1}.k span{color:var(--dim)}.k button:hover{outline:2px solid var(--main)}
+.r{display:grid;grid-template-columns:minmax(0,220px) 1fr 74px;gap:14px;align-items:center;padding:6px 0}.r i{height:14px;border-radius:4px;background:var(--rest);overflow:hidden}.r u{display:block;height:100%;background:var(--main);border-radius:4px}.r b{text-align:right}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%}th,td{text-align:left;padding:10px 14px 10px 0;border-bottom:1px solid var(--line);vertical-align:top}th{font-size:14px;color:var(--dim);font-weight:500}.hot{color:var(--hot);font-weight:600}
+.files{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px}.files section{background:var(--soft);border-radius:10px;padding:18px}.files code{font-size:13px;overflow-wrap:anywhere;color:var(--dim)}.files input{max-width:100%;margin-top:8px}
+.b{font:inherit;background:none;border:1px solid var(--dim);border-radius:7px;color:var(--ink);padding:8px 14px;cursor:pointer;margin:8px 8px 0 0}:focus-visible{outline:2px solid var(--main);outline-offset:2px}
+@media(max-width:600px){.r{grid-template-columns:minmax(0,120px) 1fr 58px;gap:9px}.stack thead{display:none}.stack tr{display:block;border-bottom:1px solid var(--line);padding:10px 0}.stack td{display:block;border:0;padding:2px 0}.stack td[data-l]:before{content:attr(data-l) ": ";color:var(--dim)}}
+@media print{nav,.b,.noprint{display:none}}
+</style></head><body>
+<header><div><h1>Music School Toolkit</h1><p id="state"></p><nav role="tablist" id="nav"></nav></div></header><main id="main"></main>
+<script src="tools.js"></script><script src="sample.js"></script>
+<script>
+{
+const T = Tools, $ = id => document.getElementById(id), esc = v => String(v ?? "").replace(/[&<>"']/g, c => "&#" + c.charCodeAt(0) + ";"), pc = v => v == null ? "–" : Math.round(v) + "%";
+const nice = d => d ? new Date(d + "T12:00").toLocaleDateString("en-US", { month: "short", day: "numeric" }) : "–", clock = t => { const [h, m] = t.split(":"); return (h % 12 || 12) + ":" + m + (h < 12 ? " AM" : " PM"); }, times = (n, w) => n + " " + w + (n === 1 ? "" : "s");
+const FILES = { students: ["Students", "id,instrument,teacher,started,ended,monthly_fee"], lessons: ["Lessons", "student,date,status,made_up"], trials: ["Trial lessons", "id,inquired,source,instrument,trial_date,came,enrolled"], slots: ["Trial times offered", "day,time,opened,booked"], requests: ["Times families asked for but couldn't get", "day,time"], needs: ["Make-ups needed", "student,instrument,teacher,expires,used,can"], openings: ["Open lesson times", "teacher,instrument,date,time"] };
+const NEEDS = { today: [], keep: ["students", "lessons"], trials: ["trials"], times: ["slots", "requests"], makeups: ["needs", "openings"], files: [] };
+let data = Sample(), own = {}, tab = "today";
+const rowsOf = k => Object.keys(own).length ? own[k] || [] : data[k];
+const today = () => Object.keys(own).length ? T.num(new Date().toLocaleDateString("en-CA")) : T.num(data.today);
+const bar = (name, v, shown, tip) => `<div class="r" title="${esc(tip || name)}"><span>${esc(name)}</span><i><u style="width:${Math.max(0, Math.min(100, v))}%"></u></i><b>${shown}</b></div>`;
+const table = (head, rows) => rows.length ? `<table class="stack"><thead><tr>${head.map(h => `<th>${h}</th>`).join("")}</tr></thead><tbody>${rows.map(r => `<tr>${r.map((c, i) => `<td${i ? ` data-l="${head[i]}"` : ""}>${c}</td>`).join("")}</tr>`).join("")}</tbody></table>` : "<p>Nothing here right now.</p>";
+const risk = () => T.atRisk(rowsOf("students"), rowsOf("lessons"), today());
+const views = {
+  today() {
+    const r = risk(), f = T.followUps(rowsOf("trials"), today()), m = T.matchMakeups(rowsOf("needs"), rowsOf("openings"), today()), b = T.bestTimes(rowsOf("slots"), rowsOf("requests"), today()).filter(x => x.advice === "Open more");
+    const fee = r.reduce((a, s) => a + (+s.monthly_fee || 0), 0), box = (go, n, words) => `<button data-go="${go}"><strong>${n}</strong><span>${words}</span></button>`;
+    return `<h2>What needs attention today</h2><p>Four lists the office can act on. Choose one to see who and why.</p>
+    <div class="k">${box("keep", r.length, `${r.length === 1 ? "student" : "students"} to check in with. They pay $${fee.toLocaleString()} a month.`)}${box("trials", f.length, `${f.length === 1 ? "family" : "families"} to call after a trial lesson`)}${box("makeups", m.matches.length, `${m.matches.length === 1 ? "make-up" : "make-ups"} that can be booked now`)}${box("times", b.length, `${b.length === 1 ? "time" : "times"} families want more of`)}</div>
+    <h3>Call first</h3>${table(["Who", "Why", "What to do"], [...f.filter(t => t.held).map(t => [`<b>${esc(t.id)}</b>`, `Trial ${t.days === 0 ? "today" : times(t.days, "day") + " ago"}. The time is still held.`, "Call before the 48-hour hold ends"]), ...r.slice(0, 5).map(s => [`<b>${esc(s.id)}</b>, ${esc(s.instrument)}`, esc(s.why.join(". ")), "Ask the teacher, then call the family"])])}
+    <button class="b" onclick="print()">Print this page</button>`;
+  },
+  keep() {
+    const r = risk(), b = T.lookBack(rowsOf("students"), rowsOf("lessons"), today()), k = T.stay(rowsOf("students"), today());
+    return `<h2>${times(r.length, "student")} may be about to leave</h2><p>Families must give notice by the 7th, so a call before then has the best chance to help. This list is a reason to be kind and curious, never a judgment of a student or teacher.</p>
+    ${table(["Student", "Warning signs", "Last came", "Monthly fee"], r.map(s => [`<b>${esc(s.id)}</b>, ${esc(s.instrument)}`, esc(s.why.join(". ")), nice(s.last), "$" + esc(s.monthly_fee)]))}
+    <h3>Can you trust this list?</h3><p>The page goes back month by month, uses only what was known then, and checks who left within 60 days.</p>
+    ${bar("Students on the list who left", b.rateFlagged, pc(b.rateFlagged))}${bar("Other students who left", b.rateQuiet, pc(b.rateQuiet))}${bar("Leavers the list caught", b.caught, pc(b.caught))}
+    <p>The rest gave no warning in their attendance, so keep listening to teachers too.</p>
+    <h3>How long students stay</h3>${k.map(x => bar(`After ${x.months} months`, x.share, pc(x.share))).join("")}`;
+  },
+  trials() {
+    const f = T.funnel(rowsOf("trials"), today()), u = T.followUps(rowsOf("trials"), today());
+    return `<h2>Most families are lost before they ${esc(f.worst.label)}</h2><p>Out of ${f.inquiries} inquiries at least 30 days old, ${f.enrolled} enrolled.</p>
+    ${[["Asked about lessons", f.inquiries], ["Booked a trial", f.booked], ["Came to the trial", f.came], ["Enrolled", f.enrolled]].map(([n, v]) => bar(n, f.inquiries ? 100 * v / f.inquiries : 0, v)).join("")}
+    <h3>Families to call</h3>${table(["Family", "Trial", "Time still held?"], u.map(t => [`<b>${esc(t.id)}</b>, ${esc(t.instrument)}`, `${nice(t.trial_date)}, ${t.days === 0 ? "today" : times(t.days, "day") + " ago"}`, t.held ? '<span class="hot">Yes, call today</span>' : "No"]))}
+    <h3>Does a quick trial help?</h3>${bar("Trial within a week", f.quick.rate, pc(f.quick.rate), f.quick.n + " families")}${bar("Trial after a week", f.slow.rate, pc(f.slow.rate), f.slow.n + " families")}<p>Share who enrolled. Families in a hurry may also be keener, so test this before changing the schedule.</p>
+    <h3>Which source brings students?</h3>${f.by.map(s => bar(s.source, s.rate, pc(s.rate), `${s.enrolled} of ${s.inquiries}`)).join("")}`;
+  },
+  times() {
+    const t = T.bestTimes(rowsOf("slots"), rowsOf("requests"), today()), top = t.filter(x => x.advice === "Open more");
+    return `<h2>${top.length ? "Families want more of " + esc(top[0].when.replace("Sat ", "Saturday ").replace("Sun ", "Sunday ").toLowerCase().replace(/^\w/, c => c.toUpperCase())) + " times" : "No time stands out yet"}</h2><p>Counting bookings alone rewards the times you already offer most. This also counts how often an offered time was taken, and how often families asked for a time you didn't have.</p>
+    <table class="stack"><thead><tr><th>Time</th><th>Offered</th><th>Booked</th><th>Taken</th><th>Asked for, not available</th><th>Suggestion</th></tr></thead><tbody>${t.map(x => `<tr><td><b>${esc(x.when)}</b></td><td data-l="Offered">${x.offered}</td><td data-l="Booked">${x.booked}</td><td data-l="Taken">${pc(x.fill)}</td><td data-l="Asked for, not available">${x.asked}</td><td data-l="Suggestion">${x.advice === "Open more" ? `<span class="hot">${x.advice}</span>` : x.advice}</td></tr>`).join("")}</tbody></table>
+    <p style="margin-top:14px">Teacher hours and room space still decide what's possible.</p>`;
+  },
+  makeups() {
+    const m = T.matchMakeups(rowsOf("needs"), rowsOf("openings"), today());
+    return `<h2>${times(m.matches.length, "make-up lesson")} can be booked now</h2><p>This checks every family against every opening, starting with the lessons that expire soonest.${m.matches.length > m.simple ? ` Going in order of request would place only ${m.simple}.` : ""}</p>
+    ${table(["Student", "Opening", "Teacher", "Must be used by"], m.matches.map(x => [`<b>${esc(x.need.student)}</b>, ${esc(x.need.instrument)}`, `${T.weekday(x.opening.date)} ${nice(x.opening.date)}, ${clock(x.opening.time)}`, esc(x.opening.teacher) + (x.opening.teacher === x.need.teacher ? "" : " (different teacher)"), nice(x.need.expires)]))}
+    <p style="margin-top:14px">These are suggestions. The teacher and the office still approve each one.</p>
+    <h3>No opening fits yet</h3>${table(["Student", "Can come", "Must be used by"], m.unmatched.map(n => [`<b>${esc(n.student)}</b>, ${esc(n.instrument)}`, esc(n.can), nice(n.expires)]))}
+    ${m.overLimit.length ? `<h3>Already used two make-ups this year</h3><p>${m.overLimit.map(n => esc(n.student)).join(", ")}. A teacher may still approve one.</p>` : ""}`;
+  },
+  files() {
+    return `<h2>Use the school's own files</h2><p>Choose CSV files exported from a spreadsheet. They're read inside this page, never uploaded, and forgotten when you close it. Use student numbers instead of names, and get the school's approval first.</p>
+    <div class="files">${Object.entries(FILES).map(([k, [name, cols]]) => `<section><b>${name}</b><br><code>${cols}</code><br>${own[k] ? `<b>${own[k].length} rows loaded</b><br>` : ""}<input type="file" id="f-${k}" accept=".csv" data-file="${k}" aria-label="${name} file"></section>`).join("")}</div>
+    <button class="b" id="tpl">Download blank templates</button>${Object.keys(own).length ? '<button class="b" id="reset">Go back to the sample school</button>' : ""}<p id="msg" role="status" style="margin-top:14px"></p>
+    <h3>How to fill them in</h3><p>Write dates as 2026-12-18 and times as 16:30. Lesson status is attended, absent, cancelled or school closed. For make-ups, "can" looks like: Mon 15:00-18:00; Sat 09:00-12:00.</p>`;
+  } };
+const NAMES = { today: "Today", keep: "Keep students", trials: "Trial follow-up", times: "Best times", makeups: "Make-ups", files: "Use your own files" };
+function draw() {
+  $("state").textContent = Object.keys(own).length ? "Using your files. Nothing leaves this computer." : "Made-up sample school. No real students, families or teachers.";
+  $("nav").innerHTML = Object.entries(NAMES).map(([k, n]) => `<button role="tab" aria-selected="${k === tab}" data-go="${k}">${n}</button>`).join("");
+  const lacking = Object.keys(own).length ? NEEDS[tab].filter(k => !own[k]) : [];
+  $("main").innerHTML = lacking.length ? `<h2>This page needs more files</h2><p>Add: ${lacking.map(k => FILES[k][0]).join(", ")}.</p><button class="b" data-go="files">Add files</button>` : views[tab]();
+}
+document.addEventListener("click", e => {
+  const go = e.target.closest("[data-go]"); if (go) { tab = go.dataset.go; draw(); scrollTo(0, 0); return; }
+  if (e.target.id === "reset") { own = {}; draw(); }
+  if (e.target.id === "tpl") for (const [k, [, cols]] of Object.entries(FILES)) { const a = document.createElement("a"); a.href = "data:text/csv;charset=utf-8," + encodeURIComponent(cols + "\n"); a.download = k + ".csv"; a.click(); }
+});
+document.addEventListener("change", async e => {
+  const k = e.target.dataset.file; if (!k || !e.target.files[0]) return;
+  const rows = T.parseCSV(await e.target.files[0].text()), want = FILES[k][1].split(","), lack = want.filter(c => !(c in (rows[0] || {})));
+  const dates = want.filter(c => ["started", "ended", "date", "inquired", "trial_date", "enrolled", "opened", "booked", "expires"].includes(c));
+  const bad = rows.findIndex(r => dates.some(c => r[c] && !/^\d{4}-\d\d-\d\d$/.test(r[c])));
+  if (!rows.length) return $("msg").textContent = "That file has no rows.";
+  if (lack.length) return $("msg").textContent = `Missing columns: ${lack.join(", ")}. Nothing was changed.`;
+  if (bad >= 0) return $("msg").textContent = `Row ${bad + 2} has a date that isn't written like 2026-12-18. Nothing was changed.`;
+  own[k] = rows; draw(); $("msg").textContent = `${FILES[k][0]}: ${times(rows.length, "row")} loaded.`;
+});
+draw();
+}
+</script></body></html>

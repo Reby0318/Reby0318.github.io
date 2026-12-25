@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Quiet Music</title><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Measure a recording and see how loud it will sound on Spotify next to a pop song.">
+<style>
+:root{color-scheme:light;--bg:#1b1464;--ink:#fff;--dim:#cfcaf5;--hot:#ffd23f;--cool:#8f86ea}*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.45 "Schibsted Grotesk",-apple-system,"Segoe UI",sans-serif}main{max-width:940px;margin:auto;padding:36px 24px 44px}
+h1{font-size:clamp(30px,5vw,48px);line-height:1.08;letter-spacing:-.02em;margin:0 0 22px;max-width:19ch}p{margin:0}.r{display:grid;grid-template-columns:128px 1fr;gap:14px;align-items:center;margin:12px 0}.r i{display:block;height:58px;border-radius:0 8px 8px 0;background:var(--cool);width:0;transition:width 1.1s cubic-bezier(.2,.9,.2,1)}.r+.r i{background:var(--hot)}
+#say{font-size:23px;line-height:1.35;min-height:4.1em;margin:20px 0 14px;max-width:36ch}#say b{color:var(--hot)}.go{display:flex;flex-wrap:wrap;gap:10px}.go button,.go label{font:inherit;font-size:17px;min-height:50px;padding:0 20px;border-radius:8px;border:1px solid var(--cool);background:none;color:var(--ink);cursor:pointer;display:flex;align-items:center}.go [aria-pressed=true]{background:#fff;color:var(--bg)}.go label{background:var(--hot);color:#241a00;border-color:var(--hot);font-weight:600}input{position:absolute;opacity:0;width:1px;height:1px}label:focus-within,button:focus-visible{outline:3px solid #fff;outline-offset:2px}
+small{display:block;color:var(--dim);font-size:15px;margin-top:16px;max-width:75ch}@media(max-width:560px){.r{grid-template-columns:86px 1fr;font-size:16px}main{padding:26px 18px}#say{font-size:20px}}@media(prefers-reduced-motion:reduce){.r i{transition:none}}
+</style></head><body><main>
+<h1>How quiet will your music sound on Spotify?</h1>
+<div class="r"><span>Pop song</span><i id="pop"></i></div><div class="r"><span id="name">Your music</span><i id="mine"></i></div>
+<p id="say" role="status"></p>
+<div class="go"><label>Choose a recording<input type="file" id="file" accept="audio/*"></label><button data-e="0">Quiet orchestra</button><button data-e="1">Spotify's own example</button><button data-e="2">Loud pop</button></div>
+<small id="note"></small>
+</main><script src="loudness.js"></script><script>
+{
+const $ = id => document.getElementById(id), E = [["Orchestra", -23, -1], ["Example", -20, -5], ["Loud pop", -8, -.5]];
+const width = l => Math.max(4, 100 * 2 ** ((l + 14) / 10));
+function show(name, lufs, peak, real) {
+  const p = Loudness.play(lufs, peak), d = p.short.toFixed(1).replace(".0", "");
+  $("name").textContent = name; $("pop").style.width = "100%"; $("mine").style.width = width(p.level) + "%";
+  $("say").innerHTML = p.short >= .5 ? `It plays <b>${d} dB quieter</b> than the pop song before it, so it sounds about <b>${Math.round(width(p.level))}% as loud</b>. Spotify can't turn it up more: its loudest moment is already near the limit.` : p.gain < -.5 ? `Spotify turns it <b>down ${(-p.gain).toFixed(1).replace(".0", "")} dB</b>. Making it this loud gained nothing.` : `It plays <b>as loud as the pop song</b>. Nothing to fix.`;
+  $("note").textContent = `${real ? "Measured" : "Example numbers, not a real recording"}: loudness ${lufs.toFixed(1)} LUFS, loudest peak ${peak.toFixed(1)} dB. Bar length shows how loud it sounds, using the rule of thumb that 10 dB less sounds half as loud. Single tracks on Spotify's normal setting.${real ? " Your file stayed on this computer." : ""}`;
+}
+const press = b => document.querySelectorAll("[data-e]").forEach(x => x.setAttribute("aria-pressed", x === b));
+document.querySelectorAll("[data-e]").forEach(b => b.onclick = () => { press(b); show(...E[b.dataset.e]); });
+$("file").onchange = async e => {
+  const f = e.target.files[0]; if (!f) return; press(null); $("say").textContent = "Listening to your recording…"; $("note").textContent = ""; await new Promise(r => setTimeout(r, 60));
+  try { const a = await new OfflineAudioContext(2, 1, 48000).decodeAudioData(await f.arrayBuffer()), ch = Array.from({ length: Math.min(2, a.numberOfChannels) }, (_, i) => a.getChannelData(i)), l = Loudness.lufs(ch);
+    if (!isFinite(l)) { $("say").textContent = "That recording is silent or too short to measure. Try one longer than a second."; return; } show("Your music", l, Loudness.peak(ch), true);
+  } catch (x) { $("say").textContent = "That file couldn't be read. Try an MP3, M4A or WAV."; } e.target.value = "";
+};
+setTimeout(() => document.querySelector("[data-e]").click(), 150);
+}
+</script></body></html>

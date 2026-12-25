@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Rebecca Wu — Business decisions, tested with data</title>
-<meta name="description" content="Rebecca Wu is a classically trained musician and MBA candidate who tests business decisions against real data. Five case studies in business strategy, market analysis and data quality.">
+<meta name="description" content="Rebecca Wu is a classically trained musician and MBA candidate who tests business decisions against real data. Eight projects in business strategy, data, AI testing and operations, with charts you can try.">
 <meta property="og:title" content="Rebecca Wu — Business decisions, tested with data">
 <meta property="og:description" content="A classically trained musician and MBA candidate who tests business decisions against real data.">
 <meta property="og:type" content="website">
@@ -18,7 +18,7 @@
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:76px;-webkit-text-size-adjust:100%}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Schibsted Grotesk",-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
-.w{max-width:1080px;margin:0 auto;padding:0 28px}
+.w{max-width:1200px;margin:0 auto;padding:0 28px}
 a{color:var(--acc);text-underline-offset:3px}a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
 p{margin:0 0 16px;color:var(--ink2);max-width:66ch}strong{color:var(--ink);font-weight:600}
 h1,h2,h3{margin:0;color:var(--ink);line-height:1.15;letter-spacing:-.02em;text-wrap:balance}
@@ -53,6 +53,29 @@ footer{padding:30px 0 50px;color:var(--ink3);font-size:14.5px;border-top:1px sol
 .bar{fill:var(--acc)}.track{fill:var(--line)}
 .glance .tw{overflow-x:auto}.glance table{font-size:16px;margin:0}.glance th,.glance td{padding:12px 20px 12px 0;vertical-align:top}.glance td:not(:first-child){white-space:normal}.glance td:first-child{font-weight:600}
 @media(max-width:560px){.glance thead{display:none}.glance tr{display:block;padding:12px 0;border-bottom:1px solid var(--line)}.glance td{display:block;border:0;padding:2px 0}}
+
+.hero{background:#0c3b31;color:#f3fbf7;padding:64px 0 56px}.hero .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:48px;align-items:center}.hero h1{color:#fff;font-size:clamp(36px,4.6vw,60px)}.hero p{color:#cfe6dc;font-size:18.5px}
+.hero .b{border-color:#4d7a6d;color:#fff}.hero .b:hover{border-color:#fff;color:#fff}.hero .b.p{background:#ff9166;border-color:#ff9166;color:#1c0d06}.hero a:focus-visible,.hero button:focus-visible,figure :focus-visible{outline-color:#ff9166}
+canvas{display:block;width:100%;height:380px;touch-action:pan-y}.stage #say{font-size:19px;line-height:1.4;color:#fff;min-height:3.9em;margin:10px 0 14px}#say b{color:#ff9166}#say a{color:#fff}
+.pick{display:flex;flex-wrap:wrap;gap:8px}.pick button,.tabs button,.chips button{font:inherit;font-size:15px;min-height:40px;padding:0 14px;border-radius:20px;border:1px solid #4d7a6d;background:none;color:#e6f5ee;cursor:pointer}.pick button:hover,.tabs button:hover{border-color:#fff}.pick [aria-pressed=true],.tabs [aria-pressed=true]{background:#f3fbf7;color:#0c3b31;border-color:#f3fbf7}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:-8px 0 18px}.chips button{border-color:var(--line);color:var(--ink)}.chips [aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:var(--bg)}
+.case,.sec{border-top:0}.case:nth-of-type(odd){background:var(--soft)}.sec{border-top:1px solid var(--line)}.glance{border-top:0}
+.case .top{max-width:none;display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:48px;align-items:end}.case .top>div{max-width:760px}.big{margin:0;font-size:16px;line-height:1.4}.big b{display:block;color:var(--acc);font-size:clamp(46px,5.4vw,68px);line-height:1;letter-spacing:-.04em;margin-bottom:8px;white-space:nowrap}
+.g{grid-template-columns:minmax(0,.8fr) minmax(0,1.25fr)}.how{margin-top:18px}.how p{margin-top:8px}
+figure{background:#0c3b31;color:#f3fbf7;padding:26px 26px 20px;border-radius:14px;--acc:#d3efe2;--ink:#fff;--ink2:#cfe6dc;--ink3:#a9cabd;--line:#2a5a4d;--soft:#0c3b31;--acc-soft:#3f7565}figcaption b{font-size:20px;color:#fff}figure details{color:var(--ink2)}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}.plot{position:relative}.plot svg{overflow:visible}.plot text{fill:#cfe6dc;font-size:14px}.plot .v{fill:#fff;font-weight:700;font-size:15px}.plot .gl{stroke:#2a5a4d}.plot .m{fill:#d3efe2}.plot .h{fill:#ff9166}.plot .hl{stroke:#ff9166;stroke-width:3;fill:none;stroke-linejoin:round}.plot .rf{stroke:#a9cabd;stroke-dasharray:6 4;stroke-width:1.5}.plot [data-tip]{cursor:pointer}.plot [data-tip]:hover .m,.plot .m[data-tip]:hover{fill:#fff}
+.out{font-size:17px;color:#fff;margin:12px 0 4px;min-height:3em}.out b{color:#ff9166}.sl{display:grid;gap:4px;margin-top:8px}.sl label{display:grid;grid-template-columns:minmax(0,190px) 1fr 62px;gap:14px;align-items:center;font-size:15px;color:#cfe6dc;min-height:44px}.sl output{color:#fff;font-weight:600;text-align:right}input[type=range]{width:100%;accent-color:#ff9166;height:32px;margin:0;cursor:pointer}
+iframe{display:block;width:100%;height:680px;border:1px solid var(--line);border-radius:14px;background:var(--bg)}.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;margin-top:28px}.three h3{font-size:16px;margin-bottom:5px;letter-spacing:0}
+#tip{position:fixed;z-index:9;display:none;max-width:260px;background:#fff;color:#14201c;padding:8px 12px;border-radius:8px;font-size:14.5px;line-height:1.35;box-shadow:0 6px 24px #0005;pointer-events:none}
+@media(max-width:900px){.hero .w,.case .top,.three{grid-template-columns:minmax(0,1fr);gap:24px}.g{grid-template-columns:minmax(0,1fr)}.g figure{order:-1}canvas{height:300px}}
+@media(max-width:560px){.hero{padding:40px 0}figure{padding:20px 14px 14px;margin-inline:-6px}.sl label{grid-template-columns:1fr 62px;gap:0 10px;padding-top:6px}.sl input{grid-column:1/-1;grid-row:2}iframe{height:600px}}
+
+.full{margin-top:20px;font-size:17px}.full>summary{font-weight:600;font-size:17px;min-height:44px;display:flex;align-items:center}.full>summary:before{content:"+";font-size:24px;width:24px;line-height:1}.full[open]>summary:before{content:"–"}.body{columns:2;column-gap:52px;padding-top:6px}.body h3{font-size:16px;margin:0 0 4px;letter-spacing:0;break-after:avoid}.body p{margin-bottom:18px;break-inside:avoid}
+.case .top{margin-bottom:26px}.case .lk{margin-top:10px}.hero h1{margin-bottom:18px}@media(max-width:820px){.body{columns:1}}
+
+.story{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px 36px;margin:28px 0 0}.story dt{font-weight:700;color:var(--acc);font-size:17px}.story dd{margin:2px 0 0;color:var(--ink);font-size:16.5px;line-height:1.5}.limit{margin:22px 0 0;font-size:15px;max-width:90ch}
+@media(max-width:900px){.story{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.story{grid-template-columns:minmax(0,1fr);gap:14px}}
+iframe.short{height:600px}@media(max-width:560px){iframe.short{height:870px}}
 </style>
 </head>
 <body>
@@ -62,10 +85,11 @@ footer{padding:30px 0 50px;color:var(--ink3);font-size:14.5px;border-top:1px sol
   <button id="theme" type="button">Dark</button>
 </div></header>
 
-<main class="w">
-<div class="hero">
+<main>
+<div class="hero"><div class="w">
+<div>
   <h1>I test business decisions against real data.</h1>
-  <p>I'm Ting-Yun (Rebecca) Wu, a classically trained musician, MBA candidate and music operations coordinator in the Bay Area. I take a business question, find open data, and check whether the usual answer holds up. Most of my cases come from music and streaming, the industry I know best.</p>
+  <p>I'm Ting-Yun (Rebecca) Wu, a classically trained musician, MBA candidate and music operations coordinator in the Bay Area. </p>
   <div class="act">
     <a class="b p" href="#work">See the work</a>
     <a class="b" href="assets/Rebecca-Wu-Resume.pdf">Résumé</a>
@@ -74,150 +98,107 @@ footer{padding:30px 0 50px;color:var(--ink3);font-size:14.5px;border-top:1px sol
     <a class="b" href="https://github.com/Reby0318">GitHub</a>
   </div>
 </div>
+<div class="stage" id="stage" hidden>
+  <canvas id="dots" role="img" aria-label="Dots that rearrange to show one result from each project"></canvas>
+  <p id="say"></p>
+  <div class="pick" id="pick"></div>
+</div>
+</div></div>
 
 <div id="work">
-<section class="sec glance">
-  <h2>Five projects at a glance</h2>
-  <div class="tw"><table><thead><tr><th>Business problem</th><th>Skills used</th><th>Relevant roles</th></tr></thead><tbody>
-  <tr><td><a href="#capstone">Which growth plan should Spotify back?</a></td><td>Financial modeling, simulation, SEC filings</td><td>Strategy, business analyst</td></tr>
-  <tr><td><a href="#signal">When is it safe to spend on a new release?</a></td><td>Data cleaning, prediction testing</td><td>Data or marketing analyst</td></tr>
-  <tr><td><a href="#repertoire">Is there room for imports in growing markets?</a></td><td>Market analysis, checking against a second source</td><td>Market insights, international strategy</td></tr>
-  <tr><td><a href="#missing-ids">Which records should a data cleanup fix first?</a></td><td>API data collection, data-quality audit</td><td>Data quality, catalog operations</td></tr>
-  <tr><td><a href="#who-gets-heard">Is a product line really changing?</a></td><td>Record matching, trend analysis</td><td>Product or content analyst</td></tr>
-  </tbody></table></div>
-</section>
+<article class="case" id="quiet-music"><div class="w">
+  <div class="top"><div><span>Quiet Music · audio signal processing for streaming</span>
+    <h2>Streaming apps can leave quiet music behind. This tool shows by how much.</h2></div><p class="big"><b data-n="9 dB">9 dB</b>quieter than pop, for a typical quiet orchestral master (example numbers)</p></div>
+  <iframe class="short" title="Quiet Music tool" src="projects/quiet-music/index.html" loading="lazy"></iframe>
+  <dl class="story"><div><dt>Why</dt><dd>Streaming apps play songs at one target loudness, but quiet recordings often can't reach it.</dd></div><div><dt>What</dt><dd>A one-screen tool that shows how loud a recording will sound next to a pop song.</dd></div><div><dt>How</dt><dd>It measures loudness and peak with the broadcast standard, then applies <a href="https://support.spotify.com/artists/article/loudness-normalization/">Spotify's published rule</a>.</dd></div><div><dt>Purpose</dt><dd>To let a label, orchestra or student check a recording before paying for mastering.</dd></div><div><dt>Insight</dt><dd>The loudest single moment, not the average, decides how far a quiet recording can be turned up.</dd></div><div><dt>Takeaway</dt><dd>Check loudness and peak together before release. Going louder than the target gains nothing.</dd></div></dl><p class="limit"><strong>Limit:</strong> This predicts playback level on single tracks. It doesn't show that quieter music loses listeners, which is the question I want to test next.</p>
+  <div class="lk"><a href="projects/quiet-music/index.html">Open it full size</a></div>
+</div></article>
 
-<article class="case" id="capstone">
-  <div class="top"><span>Turning Listeners into Profit · MBA capstone</span>
-    <h2>Spotify's next growth lever: a paid add‑on for superfans.</h2></div>
-  <div class="g">
-    <div>
-      <h3>The question</h3>
-      <p>Spotify became profitable by raising prices and cutting costs. What should it lead with from 2027 to 2031?</p>
-      <h3>What I did</h3>
-      <p>Built a five-year financial model from SEC filings and industry reports, and ran 10,000 simulations for each of four options.</p>
-      <h3>What I found</h3>
-      <p>On money alone, price rises and a superfan add-on nearly tie. I recommend the add-on because it scores better on listener trust, artist relationships and fit. It ranks first in <strong>97% of 20,000 random weightings</strong> of the criteria.</p>
-      <h3>What to do with it</h3>
-      <p>Pilot the add-on in the US and UK. It breaks even at 18% of planned adoption.</p>
-      <h3>What it can't show</h3>
-      <p>Adoption is an assumption, and the non-financial scores are my judgment. That's why the first step is a pilot.</p>
-    </div>
-    <figure>
+<article class="case" id="capstone"><div class="w">
+  <div class="top"><div><span>Turning Listeners into Profit · MBA capstone</span>
+    <h2>Spotify's next growth lever: a paid add‑on for superfans.</h2></div><p class="big"><b data-n="97%">97%</b>of 20,000 random weightings rank the add‑on first</p></div>
+  <figure data-c="plan">
       <figcaption><b>Value added over five years, by option</b>Dot: average result. Bar: 90% of simulations</figcaption>
       <svg viewBox="0 0 560 250" role="img" aria-label="Simulated five-year value of four options. Price rises average 1.47 billion euros and the superfan add-on 1.50 billion, with overlapping ranges."><line class="ref" x1="216.0" x2="216.0" y1="14" y2="216"/><text class="ax" x="216.0" y="236" text-anchor="middle">€0B</text><line class="grid" x1="280.0" x2="280.0" y1="14" y2="216"/><text class="ax" x="280.0" y="236" text-anchor="middle">€0.5B</text><line class="grid" x1="344.0" x2="344.0" y1="14" y2="216"/><text class="ax" x="344.0" y="236" text-anchor="middle">€1B</text><line class="grid" x1="408.0" x2="408.0" y1="14" y2="216"/><text class="ax" x="408.0" y="236" text-anchor="middle">€1.5B</text><line class="grid" x1="472.0" x2="472.0" y1="14" y2="216"/><text class="ax" x="472.0" y="236" text-anchor="middle">€2B</text><line class="grid" x1="536.0" x2="536.0" y1="14" y2="216"/><text class="ax" x="536.0" y="236" text-anchor="middle">€2.5B</text><g><title>Price rises: mean €1.47B, 90% of runs between €0.78B and €2.10B</title><rect class="hit" x="0" y="22" width="560" height="44"/><text class="lab" x="138" y="48" text-anchor="end">Price rises</text><line class="rng" x1="316.1" x2="484.2" y1="44" y2="44"/><circle class="dot" cx="403.9" cy="44" r="6"/></g><text class="val" x="403.9" y="31" text-anchor="middle">€1.47B</text><g><title>Superfan add-on: mean €1.50B, 90% of runs between €0.66B and €2.38B</title><rect class="hit" x="0" y="66" width="560" height="44"/><text class="lab" x="138" y="92" text-anchor="end">Superfan add-on</text><line class="rng" x1="300.6" x2="520.5" y1="88" y2="88"/><circle class="dot" cx="407.5" cy="88" r="6"/></g><text class="val" x="407.5" y="75" text-anchor="middle">€1.50B</text><g><title>New verticals: mean €0.07B, 90% of runs between €-0.21B and €0.40B</title><rect class="hit" x="0" y="110" width="560" height="44"/><text class="lab" x="138" y="136" text-anchor="end">New verticals</text><line class="rng" x1="189.4" x2="267.5" y1="132" y2="132"/><circle class="dot" cx="225.6" cy="132" r="6"/></g><g><title>Advertising: mean €-0.17B, 90% of runs between €-0.40B and €0.05B</title><rect class="hit" x="0" y="154" width="560" height="44"/><text class="lab" x="138" y="180" text-anchor="end">Advertising</text><line class="rng" x1="165.2" x2="222.9" y1="176" y2="176"/><circle class="dot" cx="194.2" cy="176" r="6"/></g></svg><details><summary>Show the numbers</summary><table><thead><tr><th>Option</th><th>Low (5%)</th><th>Mean</th><th>High (95%)</th></tr></thead><tbody><tr><td>Price rises</td><td>€0.78B</td><td>€1.47B</td><td>€2.10B</td></tr><tr><td>Superfan add-on</td><td>€0.66B</td><td>€1.50B</td><td>€2.38B</td></tr><tr><td>New verticals</td><td>−€0.21B</td><td>€0.07B</td><td>€0.40B</td></tr><tr><td>Advertising</td><td>−€0.40B</td><td>−€0.17B</td><td>€0.05B</td></tr></tbody></table></details>
     </figure>
-  </div>
+  <dl class="story"><div><dt>Why</dt><dd>Spotify became profitable by raising prices and cutting costs, and that can't go on forever.</dd></div><div><dt>What</dt><dd>A five-year growth plan that compares four options.</dd></div><div><dt>How</dt><dd>I built a financial model from SEC filings and ran 10,000 simulations for each option.</dd></div><div><dt>Purpose</dt><dd>To give leaders one clear choice for 2027 to 2031.</dd></div><div><dt>Insight</dt><dd>Price rises and a superfan add-on earn about the same, but the add-on scores better on trust and artist relationships.</dd></div><div><dt>Takeaway</dt><dd>Pilot the add-on in the US and UK. It breaks even at 18% of planned adoption.</dd></div></dl><p class="limit"><strong>Limit:</strong> Adoption is an assumption, and the non-financial scores are my judgment.</p>
   <div class="lk"><a href="https://github.com/Reby0318/spotify-growth-strategy-capstone/blob/master/report/Spotify_Growth_Strategy_Capstone.pdf">Full report</a><a href="https://github.com/Reby0318/spotify-growth-strategy-capstone">Model and data</a></div>
-</article>
+</div></article>
 
-<article class="case" id="signal">
-  <div class="top"><span>Signal vs. Noise · Billboard Hot 100, 1958–2026</span>
-    <h2>A big debut doesn't tell you which songs will last. Week eight does better.</h2></div>
-  <div class="g">
-    <div>
-      <h3>The question</h3>
-      <p>Labels and playlist teams judge a release in its first week. Does that week say anything about whether the song will last?</p>
-      <h3>What I did</h3>
-      <p>Cleaned 355,087 weekly chart entries, then followed the 947 Top 40 hits from 2018–2024 that lasted at least eight weeks.</p>
-      <h3>What I found</h3>
-      <p>Debut rank is no better than a coin flip at picking songs that reach 26 weeks. Rank at week eight is clearly better. Meanwhile, <strong>72.7% of 2024 hits peaked in their first week, up from 5.1% in 1995.</strong></p>
-      <h3>What to do with it</h3>
-      <p>Hold the big spending decision until week eight.</p>
-      <h3>What it can't show</h3>
-      <p>These are US chart ranks, not streams. The result hasn't yet been tested on later songs.</p>
-    </div>
-    <figure>
+<article class="case" id="signal"><div class="w">
+  <div class="top"><div><span>Signal vs. Noise · Billboard Hot 100, 1958–2026</span>
+    <h2>A big debut doesn't tell you which songs will last. Week eight does better.</h2></div><p class="big"><b data-n="72.7%">72.7%</b>of 2024 hits peaked in their first week</p></div>
+  <figure data-c="peak">
       <figcaption><b>How well chart rank picks out songs that reach 26 weeks</b>AUC score: 0.5 is a coin flip, 1.0 is perfect</figcaption>
       <svg viewBox="0 0 560 300" role="img" aria-label="How well chart rank picks out songs that reach 26 weeks: 0.47 at debut, rising to 0.70 at week 8. A coin flip scores 0.50."><line class="grid" x1="44" x2="536" y1="260.0" y2="260.0"/><text class="ax" x="36" y="264.0" text-anchor="end">0.4</text><line class="ref" x1="44" x2="536" y1="202.5" y2="202.5"/><text class="ax" x="36" y="206.5" text-anchor="end">0.5</text><line class="grid" x1="44" x2="536" y1="145.0" y2="145.0"/><text class="ax" x="36" y="149.0" text-anchor="end">0.6</text><line class="grid" x1="44" x2="536" y1="87.5" y2="87.5"/><text class="ax" x="36" y="91.5" text-anchor="end">0.7</text><line class="grid" x1="44" x2="536" y1="30.0" y2="30.0"/><text class="ax" x="36" y="34.0" text-anchor="end">0.8</text><text class="ax" x="536" y="219.5" text-anchor="end">Coin flip</text><polyline class="ln" points="50.0,219.8 117.4,196.8 252.3,150.8 387.1,110.5 522.0,87.5"/><g><title>Week 1: 0.47</title><circle class="hit" cx="50.0" cy="219.8" r="16"/><circle class="dot" cx="50.0" cy="219.8" r="5"/></g><text class="ax" x="50.0" y="286" text-anchor="middle">Debut</text><g><title>Week 2: 0.51</title><circle class="hit" cx="117.4" cy="196.8" r="16"/><circle class="dot" cx="117.4" cy="196.8" r="5"/></g><text class="ax" x="117.4" y="286" text-anchor="middle">Week 2</text><g><title>Week 4: 0.59</title><circle class="hit" cx="252.3" cy="150.8" r="16"/><circle class="dot" cx="252.3" cy="150.8" r="5"/></g><text class="ax" x="252.3" y="286" text-anchor="middle">Week 4</text><g><title>Week 6: 0.66</title><circle class="hit" cx="387.1" cy="110.5" r="16"/><circle class="dot" cx="387.1" cy="110.5" r="5"/></g><text class="ax" x="387.1" y="286" text-anchor="middle">Week 6</text><g><title>Week 8: 0.70</title><circle class="hit" cx="522.0" cy="87.5" r="16"/><circle class="dot" cx="522.0" cy="87.5" r="5"/></g><text class="ax" x="522.0" y="286" text-anchor="middle">Week 8</text><text class="val" x="50.0" y="243.8" text-anchor="middle">0.47</text><text class="val" x="522.0" y="74.5" text-anchor="middle">0.70</text></svg><details><summary>Show the numbers</summary><table><thead><tr><th>Chart week</th><th>AUC</th></tr></thead><tbody><tr><td>Debut</td><td>0.47</td></tr><tr><td>2</td><td>0.51</td></tr><tr><td>4</td><td>0.59</td></tr><tr><td>6</td><td>0.66</td></tr><tr><td>8</td><td>0.70</td></tr></tbody></table></details>
     </figure>
-  </div>
+  <dl class="story"><div><dt>Why</dt><dd>Labels often judge a release by its first week.</dd></div><div><dt>What</dt><dd>A test of when chart rank starts to show which songs will last.</dd></div><div><dt>How</dt><dd>I cleaned 355,087 chart entries and followed 947 Top 40 hits from 2018 to 2024.</dd></div><div><dt>Purpose</dt><dd>To help teams time their big spending.</dd></div><div><dt>Insight</dt><dd>Debut rank is no better than a coin flip, and rank at week eight is clearly better.</dd></div><div><dt>Takeaway</dt><dd>Hold the big spending decision until week eight.</dd></div></dl><p class="limit"><strong>Limit:</strong> These are US chart ranks, not streams, and the result isn't tested on later songs yet.</p>
   <div class="lk"><a href="https://reby0318.github.io/music-market-intelligence/">Project site</a><a href="https://github.com/Reby0318/music-market-intelligence/blob/main/paper/Signal-vs-Noise-Paper.md">Full paper</a><a href="https://github.com/Reby0318/music-market-intelligence">Code and data</a></div>
-</article>
+</div></article>
 
-<article class="case" id="repertoire">
-  <div class="top"><span>Global Repertoire Shift · Spotify charts in 72 markets, 2019–2026</span>
-    <h2>Global hits are losing ground to local music in every region I could test.</h2></div>
-  <div class="g">
-    <div>
-      <h3>The question</h3>
-      <p>The fastest-growing music markets are outside the US and Europe. Is there still room there for imported catalog?</p>
-      <h3>What I did</h3>
-      <p>Rebuilt seven years of daily charts from the Internet Archive: 886,825 chart positions. I inferred each song's home market from where it charts, then checked that against MusicBrainz.</p>
-      <h3>What I found</h3>
-      <p>Local music's share is rising in <strong>55 of 72 markets</strong>. In Latin America it went from 34.7% to 68.3% of charted streams.</p>
-      <h3>What to do with it</h3>
-      <p>Price the trend, not just today's share, and check whether one country already supplies most of a market's imports.</p>
-      <h3>What it can't show</h3>
-      <p>Charts cover only the top 200 songs. The home-market method matched MusicBrainz for 83% of the artists it could place, and for 61% of all artists checked.</p>
-    </div>
-    <figure>
+<article class="case" id="repertoire"><div class="w">
+  <div class="top"><div><span>Global Repertoire Shift · Spotify charts in 72 markets, 2019–2026</span>
+    <h2>Global hits are losing ground to local music in every region I could test.</h2></div><p class="big"><b data-n="55 of 72">55 of 72</b>markets are playing more local music</p></div>
+  <figure data-c="shift">
       <figcaption><b>Songs that travel widely are taking a smaller share</b>Share of charted streams going to songs that reached 16 or more markets that year, across 60 markets</figcaption>
       <div class="key"><span><i class="o"></i>2019</span><span><i></i>2026</span></div>
       <svg viewBox="0 0 560 310" role="img" aria-label="Share of charted streams going to songs that reached 16 or more markets fell in all six regions between 2019 and 2026."><line class="grid" x1="184.0" x2="184.0" y1="14" y2="276"/><text class="ax" x="184.0" y="296" text-anchor="middle">0%</text><line class="grid" x1="272.0" x2="272.0" y1="14" y2="276"/><text class="ax" x="272.0" y="296" text-anchor="middle">20%</text><line class="grid" x1="360.0" x2="360.0" y1="14" y2="276"/><text class="ax" x="360.0" y="296" text-anchor="middle">40%</text><line class="grid" x1="448.0" x2="448.0" y1="14" y2="276"/><text class="ax" x="448.0" y="296" text-anchor="middle">60%</text><line class="grid" x1="536.0" x2="536.0" y1="14" y2="276"/><text class="ax" x="536.0" y="296" text-anchor="middle">80%</text><g><title>Australasia: 71.3% in 2019, 54.1% in 2026</title><rect class="hit" x="0" y="16" width="560" height="40"/><text class="lab" x="170" y="40" text-anchor="end">Australasia</text><line class="ln" x1="428.0" x2="491.7" y1="36" y2="36"/><circle class="ring" cx="497.7" cy="36" r="5"/><circle class="dot" cx="422.0" cy="36" r="5.5"/></g><g><title>USA &amp; Canada: 60.1% in 2019, 47.4% in 2026</title><rect class="hit" x="0" y="58" width="560" height="40"/><text class="lab" x="170" y="82" text-anchor="end">USA &amp; Canada</text><line class="ln" x1="398.6" x2="442.4" y1="78" y2="78"/><circle class="ring" cx="448.4" cy="78" r="5"/><circle class="dot" cx="392.6" cy="78" r="5.5"/></g><g><title>Mid. East &amp; N. Africa: 47.7% in 2019, 15.3% in 2026</title><rect class="hit" x="0" y="100" width="560" height="40"/><text class="lab" x="170" y="124" text-anchor="end">Mid. East &amp; N. Africa</text><line class="ln" x1="257.3" x2="387.9" y1="120" y2="120"/><circle class="ring" cx="393.9" cy="120" r="5"/><circle class="dot" cx="251.3" cy="120" r="5.5"/></g><g><title>Latin America: 46.1% in 2019, 18.5% in 2026</title><rect class="hit" x="0" y="142" width="560" height="40"/><text class="lab" x="170" y="166" text-anchor="end">Latin America</text><line class="ln" x1="271.4" x2="380.8" y1="162" y2="162"/><circle class="ring" cx="386.8" cy="162" r="5"/><circle class="dot" cx="265.4" cy="162" r="5.5"/></g><g><title>Europe: 38.8% in 2019, 28.3% in 2026</title><rect class="hit" x="0" y="184" width="560" height="40"/><text class="lab" x="170" y="208" text-anchor="end">Europe</text><line class="ln" x1="314.5" x2="348.7" y1="204" y2="204"/><circle class="ring" cx="354.7" cy="204" r="5"/><circle class="dot" cx="308.5" cy="204" r="5.5"/></g><g><title>Asia: 35.5% in 2019, 7.7% in 2026</title><rect class="hit" x="0" y="226" width="560" height="40"/><text class="lab" x="170" y="250" text-anchor="end">Asia</text><line class="ln" x1="223.9" x2="334.2" y1="246" y2="246"/><circle class="ring" cx="340.2" cy="246" r="5"/><circle class="dot" cx="217.9" cy="246" r="5.5"/></g></svg><details><summary>Show the numbers</summary><table><thead><tr><th>Region</th><th>2019</th><th>2026</th></tr></thead><tbody><tr><td>Australasia</td><td>71.3%</td><td>54.1%</td></tr><tr><td>USA &amp; Canada</td><td>60.1%</td><td>47.4%</td></tr><tr><td>Mid. East &amp; N. Africa</td><td>47.7%</td><td>15.3%</td></tr><tr><td>Latin America</td><td>46.1%</td><td>18.5%</td></tr><tr><td>Europe</td><td>38.8%</td><td>28.3%</td></tr><tr><td>Asia</td><td>35.5%</td><td>7.7%</td></tr></tbody></table></details>
     </figure>
-  </div>
+  <dl class="story"><div><dt>Why</dt><dd>The fastest-growing music markets are outside the US and Europe.</dd></div><div><dt>What</dt><dd>A study of local and imported music on Spotify charts in 72 markets.</dd></div><div><dt>How</dt><dd>I rebuilt seven years of daily charts, inferred each song's home market and checked it against a second source.</dd></div><div><dt>Purpose</dt><dd>To show where imported catalog still has room.</dd></div><div><dt>Insight</dt><dd>Local music's share is rising in 55 of 72 markets, and in Latin America it went from 34.7% to 68.3%.</dd></div><div><dt>Takeaway</dt><dd>Price the trend, not just today's share.</dd></div></dl><p class="limit"><strong>Limit:</strong> Charts cover only the top 200 songs. The home-market method matched the second source for 61% of all artists checked, and 83% of those it could place.</p>
   <div class="lk"><a href="https://reby0318.github.io/global-repertoire-shift/">Project site</a><a href="https://github.com/Reby0318/global-repertoire-shift/blob/main/paper/Global-Repertoire-Shift.md">Full paper</a><a href="https://github.com/Reby0318/global-repertoire-shift">Code and data</a></div>
-</article>
+</div></article>
 
-<article class="case" id="missing-ids">
-  <div class="top"><span>Missing Song IDs · data-quality audit of MusicBrainz, December 2026</span>
-    <h2>In an open music database, only 5% of Chinese-language songs carry the code that helps pay writers.</h2></div>
-  <div class="g">
-    <div>
-      <h3>The question</h3>
-      <p>Royalty systems use ID codes to match a song to its writers. <a href="https://webthesis.biblio.polito.it/41935/1/tesi.pdf">A 2026 thesis</a> found $168.5 million in older US streaming royalties still undistributed. Where should a catalog team look for missing codes first?</p>
-      <h3>What I did</h3>
-      <p>Collected counts from a public API: 1.2 million songs in 12 languages, plus recordings by country and genre. Then I measured how many have a code.</p>
-      <h3>What I found</h3>
-      <p><strong>4.8% of songs with Chinese lyrics have a composition code, against 28.5% in English</strong> and 58.1% in Japanese.</p>
-      <h3>What to do with it</h3>
-      <p>Start a catalog audit with Chinese-language songs. Look up a small sample in the official registry before paying for a full cleanup.</p>
-      <h3>What it can't show</h3>
-      <p>Volunteers build this database, so a missing code there may exist elsewhere. It doesn't prove that a writer went unpaid.</p>
-    </div>
-    <figure>
+<article class="case" id="missing-ids"><div class="w">
+  <div class="top"><div><span>Missing Song IDs · data-quality audit of MusicBrainz, December 2026</span>
+    <h2>In an open music database, only 5% of Chinese-language songs carry the code that helps pay writers.</h2></div><p class="big"><b data-n="4.8%">4.8%</b>of Chinese-language songs have the code</p></div>
+  <figure data-c="ids">
       <figcaption><b>Songs that have a composition code (ISWC)</b>Share of songs in MusicBrainz, by language of the lyrics</figcaption>
       <svg viewBox="0 0 560 400" role="img" aria-label="Share of songs with a composition code by lyrics language, from Japanese at 58% to Finnish at 4%. English is 29% and Chinese 5%."><g><title>Japanese: 84,742 of 145,814 songs have a code</title><rect class="hit" x="0" y="8" width="560" height="32"/><text class="lab" x="108" y="29" text-anchor="end">Japanese</text><rect class="track" x="122" y="18" width="362.0" height="12" rx="4"/><rect class="bar" x="122" y="18" width="210.4" height="12" rx="4"/><text class="val" x="554" y="29" text-anchor="end">58%</text></g><g><title>French: 21,264 of 64,928 songs have a code</title><rect class="hit" x="0" y="40" width="560" height="32"/><text class="lab" x="108" y="61" text-anchor="end">French</text><rect class="track" x="122" y="50" width="362.0" height="12" rx="4"/><rect class="bar" x="122" y="50" width="118.6" height="12" rx="4"/><text class="val" x="554" y="61" text-anchor="end">33%</text></g><g><title>Portuguese: 3,611 of 12,493 songs have a code</title><rect class="hit" x="0" y="72" width="560" height="32"/><text class="lab" x="108" y="93" text-anchor="end">Portuguese</text><rect class="track" x="122" y="82" width="362.0" height="12" rx="4"/><rect class="bar" x="122" y="82" width="104.6" height="12" rx="4"/><text class="val" x="554" y="93" text-anchor="end">29%</text></g><g><title>English: 202,109 of 708,810 songs have a code</title><rect class="hit" x="0" y="104" width="560" height="32"/><text class="lab" x="108" y="125" text-anchor="end">English</text><rect class="track" x="122" y="114" width="362.0" height="12" rx="4"/><rect class="bar" x="122" y="114" width="103.2" height="12" rx="4"/><text class="val" x="554" y="125" text-anchor="end">29%</text></g><g><title>German: 19,911 of 74,968 songs have a code</title><rect class="hit" x="0" y="136" width="560" height="32"/><text class="lab" x="108" y="157" text-anchor="end">German</text><rect class="track" x="122" y="146" width="362.0" height="12" rx="4"/><rect class="bar" x="122" y="146" width="96.1" height="12" rx="4"/><text class="val" x="554" y="157" text-anchor="end">27%</text></g><g><title>Dutch: 8,478 of 33,592 songs have a code</title><rect class="hit" x="0" y="168" width="560" height="32"/><text class="lab" x="108" y="189" text-anchor="end">Dutch</text><rect class="track" x="122" y="178" width="362.0" height="12" rx="4"/><rect class="bar" x="122" y="178" width="91.4" height="12" rx="4"/><text class="val" x="554" y="189" text-anchor="end">25%</text></g><g><title>Korean: 2,835 of 11,264 songs have a code</title><rect class="hit" x="0" y="200" width="560" height="32"/><text class="lab" x="108" y="221" text-anchor="end">Korean</text><rect class="track" x="122" y="210" width="362.0" height="12" rx="4"/><rect class="bar" x="122" y="210" width="91.1" height="12" rx="4"/><text class="val" x="554" y="221" text-anchor="end">25%</text></g><g><title>Italian: 2,741 of 23,123 songs have a code</title><rect class="hit" x="0" y="232" width="560" height="32"/><text class="lab" x="108" y="253" text-anchor="end">Italian</text><rect class="track" x="122" y="242" width="362.0" height="12" rx="4"/><rect class="bar" x="122" y="242" width="42.9" height="12" rx="4"/><text class="val" x="554" y="253" text-anchor="end">12%</text></g><g><title>Swedish: 1,165 of 10,433 songs have a code</title><rect class="hit" x="0" y="264" width="560" height="32"/><text class="lab" x="108" y="285" text-anchor="end">Swedish</text><rect class="track" x="122" y="274" width="362.0" height="12" rx="4"/><rect class="bar" x="122" y="274" width="40.4" height="12" rx="4"/><text class="val" x="554" y="285" text-anchor="end">11%</text></g><g><title>Spanish: 6,252 of 62,421 songs have a code</title><rect class="hit" x="0" y="296" width="560" height="32"/><text class="lab" x="108" y="317" text-anchor="end">Spanish</text><rect class="track" x="122" y="306" width="362.0" height="12" rx="4"/><rect class="bar" x="122" y="306" width="36.3" height="12" rx="4"/><text class="val" x="554" y="317" text-anchor="end">10%</text></g><g><title>Chinese: 931 of 19,397 songs have a code</title><rect class="hit" x="0" y="328" width="560" height="32"/><text class="lab" x="108" y="349" text-anchor="end">Chinese</text><rect class="track" x="122" y="338" width="362.0" height="12" rx="4"/><rect class="bar" x="122" y="338" width="17.4" height="12" rx="4"/><text class="val" x="554" y="349" text-anchor="end">5%</text></g><g><title>Finnish: 634 of 16,965 songs have a code</title><rect class="hit" x="0" y="360" width="560" height="32"/><text class="lab" x="108" y="381" text-anchor="end">Finnish</text><rect class="track" x="122" y="370" width="362.0" height="12" rx="4"/><rect class="bar" x="122" y="370" width="13.5" height="12" rx="4"/><text class="val" x="554" y="381" text-anchor="end">4%</text></g></svg><details><summary>Show the numbers</summary><table><thead><tr><th>Language</th><th>With a code</th><th>Songs</th><th>Share</th></tr></thead><tbody><tr><td>Japanese</td><td>84,742</td><td>145,814</td><td>58.1%</td></tr><tr><td>French</td><td>21,264</td><td>64,928</td><td>32.8%</td></tr><tr><td>Portuguese</td><td>3,611</td><td>12,493</td><td>28.9%</td></tr><tr><td>English</td><td>202,109</td><td>708,810</td><td>28.5%</td></tr><tr><td>German</td><td>19,911</td><td>74,968</td><td>26.6%</td></tr><tr><td>Dutch</td><td>8,478</td><td>33,592</td><td>25.2%</td></tr><tr><td>Korean</td><td>2,835</td><td>11,264</td><td>25.2%</td></tr><tr><td>Italian</td><td>2,741</td><td>23,123</td><td>11.9%</td></tr><tr><td>Swedish</td><td>1,165</td><td>10,433</td><td>11.2%</td></tr><tr><td>Spanish</td><td>6,252</td><td>62,421</td><td>10.0%</td></tr><tr><td>Chinese</td><td>931</td><td>19,397</td><td>4.8%</td></tr><tr><td>Finnish</td><td>634</td><td>16,965</td><td>3.7%</td></tr></tbody></table></details>
     </figure>
-  </div>
+  <dl class="story"><div><dt>Why</dt><dd>Royalty systems use ID codes to match songs to writers, and <a href="https://webthesis.biblio.polito.it/41935/1/tesi.pdf">a 2026 thesis</a> found $168.5 million in older US streaming royalties still undistributed.</dd></div><div><dt>What</dt><dd>An audit of which songs lack those codes.</dd></div><div><dt>How</dt><dd>I counted codes for 1.2 million songs in 12 languages, using a public music database.</dd></div><div><dt>Purpose</dt><dd>To show a catalog team where to look first.</dd></div><div><dt>Insight</dt><dd>Only 4.8% of Chinese-language songs have the code, against 28.5% in English.</dd></div><div><dt>Takeaway</dt><dd>Start with Chinese-language songs, and check a small sample before paying for a full cleanup.</dd></div></dl><p class="limit"><strong>Limit:</strong> Volunteers build this database, so a code missing there may exist elsewhere. It doesn't prove a writer went unpaid.</p>
   <div class="lk"><a href="https://github.com/Reby0318/Reby0318.github.io/blob/main/projects/missing_ids.py">Code</a><a href="https://github.com/Reby0318/Reby0318.github.io/blob/main/projects/data/missing_ids.csv">Data</a></div>
-</article>
+</div></article>
 
-<article class="case" id="who-gets-heard">
-  <div class="top"><span>Who Gets Heard? · New York Philharmonic programs, 1842–2026</span>
-    <h2>One major orchestra now plays five times the share of music by women that it did in the 2010s.</h2></div>
-  <div class="g">
-    <div>
-      <h3>The question</h3>
-      <p><a href="https://www.arts.gov/sites/default/files/SPPA_Comprehensive_Report_FINAL.pdf">US attendance at classical concerts has fallen</a> since 2002. Is a leading orchestra really changing what it offers?</p>
-      <h3>What I did</h3>
-      <p>Matched the pieces on the orchestra's subscription programs to composer records in Wikidata, then reviewed the recent names that didn't match.</p>
-      <h3>What I found</h3>
-      <p><strong>Women wrote 9.9% of pieces in the 2020s, up from 1.9% in the 2010s.</strong> The rise starts in 2019–20, the season the orchestra launched <a href="https://www.npr.org/sections/deceptivecadence/2020/02/16/805727574/19th-amendment-19-women-ny-philharmonics-2020-program-celebrates-suffragettes">a project to commission 19 women</a>.</p>
-      <h3>What to do with it</h3>
-      <p>Track how many new works return in a later season. Repeat performances would show a lasting change better than premieres do.</p>
-      <h3>What it can't show</h3>
-      <p>This is one orchestra, and the timing doesn't prove the cause. About 4% of 2020s pieces couldn't be matched, so the full share could be anywhere from 9.5% to 13.9%.</p>
-    </div>
-    <figure>
+<article class="case" id="who-gets-heard"><div class="w">
+  <div class="top"><div><span>Who Gets Heard? · New York Philharmonic programs, 1842–2026</span>
+    <h2>One major orchestra now plays five times the share of music by women that it did in the 2010s.</h2></div><p class="big"><b data-n="9.9%">9.9%</b>of 2020s pieces were written by women</p></div>
+  <figure data-c="women">
       <figcaption><b>Pieces written by women</b>Share of pieces on subscription programs, by decade</figcaption>
       <svg viewBox="0 0 560 290" role="img" aria-label="Share of pieces written by women: under 1% in every decade from the 1900s to the 2000s, 1.9% in the 2010s and 9.9% in the 2020s."><line class="grid" x1="8" x2="552" y1="254.0" y2="254.0"/><g><title>1900s: 0 of 448 pieces (0.0%)</title><rect class="hit" x="8.0" y="20" width="41.8" height="234"/><rect class="bar" x="13.0" y="254.0" width="31.8" height="0.0" rx="3"/></g><text class="ax" x="28.9" y="278" text-anchor="middle">1900s</text><g><title>1910s: 5 of 2,125 pieces (0.2%)</title><rect class="hit" x="49.8" y="20" width="41.8" height="234"/><rect class="bar" x="54.8" y="249.0" width="31.8" height="5.0" rx="3"/></g><g><title>1920s: 1 of 2,020 pieces (0.0%)</title><rect class="hit" x="91.7" y="20" width="41.8" height="234"/><rect class="bar" x="96.7" y="252.9" width="31.8" height="1.1" rx="3"/></g><g><title>1930s: 2 of 2,004 pieces (0.1%)</title><rect class="hit" x="133.5" y="20" width="41.8" height="234"/><rect class="bar" x="138.5" y="251.9" width="31.8" height="2.1" rx="3"/></g><text class="ax" x="154.5" y="278" text-anchor="middle">1930s</text><g><title>1940s: 0 of 2,102 pieces (0.0%)</title><rect class="hit" x="175.4" y="20" width="41.8" height="234"/><rect class="bar" x="180.4" y="254.0" width="31.8" height="0.0" rx="3"/></g><g><title>1950s: 0 of 2,393 pieces (0.0%)</title><rect class="hit" x="217.2" y="20" width="41.8" height="234"/><rect class="bar" x="222.2" y="254.0" width="31.8" height="0.0" rx="3"/></g><g><title>1960s: 5 of 1,352 pieces (0.4%)</title><rect class="hit" x="259.1" y="20" width="41.8" height="234"/><rect class="bar" x="264.1" y="246.1" width="31.8" height="7.9" rx="3"/></g><text class="ax" x="280.0" y="278" text-anchor="middle">1960s</text><g><title>1970s: 4 of 1,305 pieces (0.3%)</title><rect class="hit" x="300.9" y="20" width="41.8" height="234"/><rect class="bar" x="305.9" y="247.4" width="31.8" height="6.6" rx="3"/></g><g><title>1980s: 7 of 1,557 pieces (0.4%)</title><rect class="hit" x="342.8" y="20" width="41.8" height="234"/><rect class="bar" x="347.8" y="244.4" width="31.8" height="9.6" rx="3"/></g><g><title>1990s: 10 of 1,408 pieces (0.7%)</title><rect class="hit" x="384.6" y="20" width="41.8" height="234"/><rect class="bar" x="389.6" y="238.8" width="31.8" height="15.2" rx="3"/></g><text class="ax" x="405.5" y="278" text-anchor="middle">1990s</text><g><title>2000s: 10 of 1,531 pieces (0.7%)</title><rect class="hit" x="426.5" y="20" width="41.8" height="234"/><rect class="bar" x="431.5" y="240.0" width="31.8" height="14.0" rx="3"/></g><g><title>2010s: 24 of 1,277 pieces (1.9%)</title><rect class="hit" x="468.3" y="20" width="41.8" height="234"/><rect class="bar" x="473.3" y="213.8" width="31.8" height="40.2" rx="3"/></g><text class="val" x="489.2" y="204.8" text-anchor="middle">1.9%</text><g><title>2020s: 89 of 896 pieces (9.9%)</title><rect class="hit" x="510.2" y="20" width="41.8" height="234"/><rect class="bar" x="515.2" y="41.4" width="31.8" height="212.6" rx="3"/></g><text class="ax" x="531.1" y="278" text-anchor="middle">2020s</text><text class="val" x="531.1" y="32.4" text-anchor="middle">9.9%</text></svg><details><summary>Show the numbers</summary><table><thead><tr><th>Decade</th><th>By women</th><th>Pieces matched</th><th>Share</th></tr></thead><tbody><tr><td>1900s</td><td>0</td><td>448</td><td>0.0%</td></tr><tr><td>1910s</td><td>5</td><td>2,125</td><td>0.2%</td></tr><tr><td>1920s</td><td>1</td><td>2,020</td><td>0.0%</td></tr><tr><td>1930s</td><td>2</td><td>2,004</td><td>0.1%</td></tr><tr><td>1940s</td><td>0</td><td>2,102</td><td>0.0%</td></tr><tr><td>1950s</td><td>0</td><td>2,393</td><td>0.0%</td></tr><tr><td>1960s</td><td>5</td><td>1,352</td><td>0.4%</td></tr><tr><td>1970s</td><td>4</td><td>1,305</td><td>0.3%</td></tr><tr><td>1980s</td><td>7</td><td>1,557</td><td>0.4%</td></tr><tr><td>1990s</td><td>10</td><td>1,408</td><td>0.7%</td></tr><tr><td>2000s</td><td>10</td><td>1,531</td><td>0.7%</td></tr><tr><td>2010s</td><td>24</td><td>1,277</td><td>1.9%</td></tr><tr><td>2020s</td><td>89</td><td>896</td><td>9.9%</td></tr></tbody></table></details>
     </figure>
-  </div>
+  <dl class="story"><div><dt>Why</dt><dd><a href="https://www.arts.gov/sites/default/files/SPPA_Comprehensive_Report_FINAL.pdf">US attendance at classical concerts has fallen</a> since 2002, and orchestras need new audiences.</dd></div><div><dt>What</dt><dd>A count of who wrote the music one major orchestra has played since 1842.</dd></div><div><dt>How</dt><dd>I matched every piece on its subscription programs to composer records.</dd></div><div><dt>Purpose</dt><dd>To check a promise of change against what was really performed.</dd></div><div><dt>Insight</dt><dd>Women wrote 9.9% of pieces in the 2020s, up from 1.9%. The rise starts in 2019–20, when the orchestra launched <a href="https://www.npr.org/sections/deceptivecadence/2020/02/16/805727574/19th-amendment-19-women-ny-philharmonics-2020-program-celebrates-suffragettes">a project to commission 19 women</a>.</dd></div><div><dt>Takeaway</dt><dd>Track which new works come back in a later season. That shows lasting change better than premieres do.</dd></div></dl><p class="limit"><strong>Limit:</strong> This is one orchestra, and the timing doesn't prove the cause. With unmatched pieces, the share could be 9.5% to 13.9%.</p>
   <div class="lk"><a href="https://github.com/Reby0318/Reby0318.github.io/blob/main/projects/who_gets_heard.py">Code</a><a href="https://github.com/Reby0318/Reby0318.github.io/blob/main/projects/data/who_gets_heard.csv">Data</a></div>
-</article>
+</div></article>
+
+<article class="case" id="complaints"><div class="w">
+  <div class="top"><div><span>Complaint Sorting · US consumer finance complaints, July 2026</span>
+    <h2>AI can sort customer complaints. The harder question is which ones a person should still read.</h2></div><p class="big"><b data-n="80%">80%</b>of the time, the AI chose the same team as the customer</p></div>
+  <figure data-c="check">
+      <figcaption><b>How often each sorter chose the customer's team</b>Share of 400 complaints</figcaption>
+      <table><tbody><tr><th>Simple word counter</th><td>62%</td></tr><tr><th>Claude Haiku 5.5</th><td>78%</td></tr><tr><th>Claude Sonnet 5.6</th><td>80%</td></tr></tbody></table>
+    </figure>
+  <dl class="story"><div><dt>Why</dt><dd>A complaint sent to the wrong team waits twice.</dd></div><div><dt>What</dt><dd>A test of whether AI can choose the right team.</dd></div><div><dt>How</dt><dd>I analyzed 672,036 complaints with SQL, then had two AI models and a simple program sort the same 400.</dd></div><div><dt>Purpose</dt><dd>To find when paying a person to check is worth it.</dd></div><div><dt>Insight</dt><dd>AI chose the same team as the customer 80% of the time, and 91% when it said it was sure.</dd></div><div><dt>Takeaway</dt><dd>Have a person read only the 1 in 5 complaints where the AI and the customer disagree.</dd></div></dl><p class="limit"><strong>Limit:</strong> This is agreement, not accuracy, and my own check of 60 complaints is still to come. The minutes are my assumptions.</p>
+  <div class="lk"><a href="projects/complaint-sorting/index.html">Full dashboard</a><a href="https://www.consumerfinance.gov/foia-requests/foia-electronic-reading-room/cfpb-consumer-complaint-database-narratives-archive/">Data source</a></div>
+</div></article>
+
+<article class="case" id="toolkit"><div class="w">
+  <div class="top"><div><span>Music School Toolkit · working tool with a made-up school</span>
+    <h2>Four everyday problems at a music school, on one page the office can use.</h2></div><p class="big"><b data-n="4">4</b>tools: keep students, follow up trials, open the right times, book make‑ups</p></div>
+  <iframe title="Music School Toolkit, live with a made-up school" src="projects/music-school-toolkit/index.html" loading="lazy"></iframe>
+  <dl class="story"><div><dt>Why</dt><dd>Students quit, trial families disappear and make-up lessons take many messages.</dd></div><div><dt>What</dt><dd>One page that shows a music school whom to call today.</dd></div><div><dt>How</dt><dd>It turns records a school already keeps into four short lists.</dd></div><div><dt>Purpose</dt><dd>To help a small office keep families without buying new software.</dd></div><div><dt>Insight</dt><dd>Counting bookings alone hides demand, because families can't book times that aren't offered.</dd></div><div><dt>Takeaway</dt><dd>Open the times families ask for, and call before the notice deadline.</dd></div></dl><p class="limit"><strong>Limit:</strong> Every student and number here is made up. It hasn't been tested at a real school yet.</p>
+  <div class="lk"><a href="projects/music-school-toolkit/index.html">Open it full size</a></div>
+</div></article>
 </div>
 
-<section class="sec">
+<section class="sec"><div class="w">
   <h2>Other work</h2>
   <div class="row"><h3><a href="https://github.com/Reby0318/music-strategy-kit">Music Strategy Kit</a></h3><p>An open-source Claude Code plugin for case studies of orchestras, schools and artists. Every fact needs a source, and anything it can't find is marked unverified.</p></div>
   <div class="row"><h3>Constella</h3><p>A 67-page product strategy for an AI wellness music app: positioning, unit economics and a 24-month roadmap.</p></div>
   <div class="row"><h3>MindShift</h3><p>A group project: pricing tiers, moderation model and expansion plan for a digital learning platform.</p></div>
   <div class="row"><h3><a href="https://hopscotchedmaps.github.io/">Hopscotched</a></h3><p>Free web tools that turn your flights, places and meals into maps. Made for fun, as was <a href="https://reby0318.github.io/passport-for-two/">Passport for Two</a>, an illustrated travel comic.</p></div>
-</section>
+</div></section>
 
-<section class="sec" id="experience">
+<section class="sec" id="experience"><div class="w">
   <h2>Experience</h2>
   <div class="row"><div class="m">Sep 2025 – present<br>Palo Alto, CA</div><div><h3>Senior Instructor and Operations Coordinator, New Mozart School of Music</h3><p>Analyze enrollment trends, plan outreach to Bay Area families, and run scheduling and events across instructors, staff and parents.</p></div></div>
   <div class="row"><div class="m">Aug 2025 – present<br>Remote</div><div><h3>Lead Social Media Manager and Board Member, Chamber Music Society of Utica</h3><p>Lead social strategy for an 85-year-old organization with 260+ recurring attendees, and adjust it using engagement trends.</p></div></div>
@@ -234,15 +215,159 @@ footer{padding:30px 0 50px;color:var(--ink3);font-size:14.5px;border-top:1px sol
 
   <h3 class="sub">Tools and languages</h3>
   <p>Excel, Python, Tableau, Google Analytics, GitHub and Claude. English and Mandarin.</p>
-</section>
+</div></section>
 
-<section class="sec" id="contact">
+<section class="sec" id="contact"><div class="w">
   <h2>Hiring for business analysis, data, product or strategy?</h2>
   <p>I'm based in San Jose, CA, and I'd like to hear what you're trying to find out.</p>
   <div class="act"><a class="b p" href="mailto:rebecca860318@gmail.com">Email me</a><a class="b" href="https://www.linkedin.com/in/tingyun-wu/">LinkedIn</a><a class="b" href="assets/Rebecca-Wu-Resume.pdf">Résumé</a></div>
-</section>
+</div></section>
 </main>
 <footer><div class="w">© 2026 Ting-Yun (Rebecca) Wu</div></footer>
+<div id="tip"></div>
+<script>const DATA={"peak":[[1959,0.0,253],[1960,0.0,269],[1961,0.0,303],[1962,0.0,285],[1963,0.0,289],[1964,0.0,300],[1965,0.0,326],[1966,0.0,327],[1967,0.0,328],[1968,0.0,276],[1969,0.0,279],[1970,0.0,244],[1971,0.0,250],[1972,0.0,256],[1973,0.0,235],[1974,0.0,251],[1975,0.0,258],[1976,0.0,222],[1977,0.5,219],[1978,0.0,232],[1979,0.0,236],[1980,0.0,221],[1981,0.0,208],[1982,0.0,230],[1983,0.0,219],[1984,0.0,222],[1985,0.0,214],[1986,0.0,219],[1987,0.0,210],[1988,0.0,211],[1989,0.0,213],[1990,0.0,215],[1991,0.0,203],[1992,0.0,176],[1993,0.0,151],[1994,0.0,147],[1995,5.1,138],[1996,6.0,134],[1997,4.9,142],[1998,10.5,162],[1999,1.2,168],[2000,0.6,157],[2001,1.2,160],[2002,0.0,160],[2003,2.5,160],[2004,1.8,163],[2005,5.6,160],[2006,4.5,156],[2007,7.9,164],[2008,20.9,177],[2009,22.9,179],[2010,33.5,197],[2011,31.0,174],[2012,21.9,137],[2013,16.5,158],[2014,15.8,152],[2015,18.3,131],[2016,27.9,154],[2017,26.6,143],[2018,53.9,219],[2019,40.8,174],[2020,63.5,252],[2021,58.3,235],[2022,69.6,260],[2023,69.9,256],[2024,72.7,256]],"auc":[[1,0.47],[2,0.51],[4,0.59],[6,0.66],[8,0.7]],"markets":[["Turkiye","Europe",85.8,97.8,"2019","2026",1.93],["Egypt","Middle East & North Africa",83.9,97.3,"2021","2026",3.63],["Greece","Europe",45.4,95.6,"2019","2026",7.46],["Japan","Asia",78.4,91.5,"2019","2026",1.37],["Nigeria","Sub-Saharan Africa",91.7,90.2,"2023","2026",0.02],["Brazil","Latin America",84.5,89.5,"2019","2026",1.27],["Vietnam","Asia",33.1,88.7,"2019","2026",7.3],["Morocco","Middle East & North Africa",71.0,88.3,"2021","2026",3.78],["Thailand","Asia",63.7,86.7,"2019","2026",2.66],["South Africa","Sub-Saharan Africa",37.3,84.9,"2021","2026",11.67],["Finland","Europe",52.9,83.3,"2019","2026",5.5],["Israel","Middle East & North Africa",47.2,82.6,"2019","2026",5.11],["Italy","Europe",73.6,80.7,"2019","2026",1.57],["Romania","Europe",14.1,79.0,"2019","2026",9.83],["France","Europe",73.9,76.9,"2019","2026",0.56],["India","Asia",56.4,75.6,"2019","2026",3.43],["Indonesia","Asia",47.4,75.4,"2019","2026",4.3],["Bulgaria","Europe",21.2,75.2,"2019","2026",8.41],["Poland","Europe",57.1,73.9,"2019","2026",1.17],["Hungary","Europe",16.6,73.7,"2019","2026",8.74],["Mexico","Latin America",19.7,73.2,"2019","2026",9.71],["Philippines","Asia",50.4,70.1,"2019","2026",3.9],["Pakistan","Asia",51.1,69.8,"2023","2026",6.66],["South Korea","Asia",48.2,69.2,"2021","2026",5.59],["Denmark","Europe",51.3,68.8,"2019","2026",3.28],["Kazakhstan","Asia",50.0,64.8,"2023","2026",5.58],["Belarus","Europe",61.9,63.0,"2023","2026",0.02],["Iceland","Europe",42.7,60.2,"2019","2026",3.6],["Taiwan","Asia",46.3,56.8,"2019","2026",-0.25],["Hong Kong","Asia",27.0,56.3,"2019","2026",2.64],["Estonia","Europe",20.9,54.6,"2019","2026",3.85],["Czechia","Europe",28.3,52.0,"2019","2026",2.38],["Dominican Republic","Latin America",12.1,48.8,"2019","2026",6.31],["Ukraine","Europe",44.5,48.8,"2021","2026",-0.04],["Sweden","Europe",57.2,47.7,"2019","2026",-0.78],["Norway","Europe",31.4,45.9,"2019","2026",1.67],["Saudi Arabia","Middle East & North Africa",30.1,45.8,"2021","2026",5.23],["Argentina","Latin America",23.9,45.0,"2019","2026",3.59],["Spain","Europe",26.2,42.5,"2019","2026",2.55],["Colombia","Latin America",11.9,40.0,"2019","2026",3.97],["Lithuania","Europe",5.3,39.7,"2019","2026",5.44],["Slovakia","Europe",16.8,38.2,"2019","2026",2.45],["Uruguay","Latin America",8.3,36.8,"2019","2026",4.78],["Netherlands","Europe",49.1,35.8,"2019","2026",-1.54],["Chile","Latin America",14.7,32.2,"2019","2026",4.83],["Portugal","Europe",39.4,30.4,"2019","2026",-0.36],["Germany","Europe",54.5,29.6,"2019","2026",-2.24],["Malaysia","Asia",13.2,29.5,"2019","2026",2.18],["Latvia","Europe",7.4,24.6,"2019","2026",2.64],["Ireland","Europe",19.5,17.8,"2019","2026",-0.15],["Panama","Latin America",7.0,16.4,"2019","2026",2.13],["United States","USA & Canada",17.8,14.8,"2019","2026",-0.94],["Venezuela","Latin America",3.4,14.0,"2023","2026",3.86],["New Zealand","Australasia",12.9,14.0,"2019","2026",-0.57],["Bolivia","Latin America",1.9,13.2,"2019","2026",1.49],["Paraguay","Latin America",2.7,11.4,"2019","2026",1.16],["Canada","USA & Canada",7.4,10.3,"2019","2026",0.91],["United Kingdom","Europe",21.3,9.3,"2019","2026",-2.01],["Austria","Europe",18.3,9.0,"2019","2026",-1.28],["Ecuador","Latin America",1.6,7.3,"2019","2026",1.32],["Peru","Latin America",6.5,7.2,"2019","2026",0.38],["United Arab Emirates","Middle East & North Africa",0.3,7.1,"2021","2026",1.65],["Luxembourg","Europe",11.1,6.3,"2019","2026",-0.64],["Belgium","Europe",6.2,5.4,"2019","2026",-0.12],["Nicaragua","Latin America",0.0,5.3,"2019","2026",1.04],["Guatemala","Latin America",0.9,4.7,"2019","2026",0.51],["Singapore","Asia",7.0,4.6,"2019","2026",-0.32],["Costa Rica","Latin America",3.0,4.2,"2019","2026",-0.07],["Australia","Australasia",8.1,3.5,"2019","2026",-0.77],["Switzerland","Europe",2.9,2.4,"2019","2026",-0.13],["Honduras","Latin America",0.1,1.0,"2019","2026",0.15],["El Salvador","Latin America",0.2,0.2,"2019","2026",0.03]],"ids":[["Lyrics language","English",202109,708810],["Lyrics language","Spanish",6252,62421],["Lyrics language","French",21264,64928],["Lyrics language","German",19911,74968],["Lyrics language","Italian",2741,23123],["Lyrics language","Portuguese",3611,12493],["Lyrics language","Dutch",8478,33592],["Lyrics language","Swedish",1165,10433],["Lyrics language","Finnish",634,16965],["Lyrics language","Japanese",84742,145814],["Lyrics language","Korean",2835,11264],["Lyrics language","Chinese",931,19397],["Release country","United States",1384099,7801194],["Release country","United Kingdom",860261,3868413],["Release country","Germany",775694,4047615],["Release country","France",576810,1916325],["Release country","Japan",1223887,3039096],["Release country","South Korea",294936,434156],["Release country","Taiwan",304178,393337],["Release country","China",111968,190023],["Release country","Brazil",324024,718802],["Release country","Mexico",318102,510141],["Release country","India",284068,389846],["Genre tag","Classical",85713,164271],["Genre tag","Jazz",52660,156964],["Genre tag","Pop",277754,510105],["Genre tag","Rock",367088,866720],["Genre tag","Hip hop",65312,138439],["Genre tag","Electronic",135658,352249]],"women":[["1900s",0,448],["1910s",5,2125],["1920s",1,2020],["1930s",2,2004],["1940s",0,2102],["1950s",0,2393],["1960s",5,1352],["1970s",4,1305],["1980s",7,1557],["1990s",10,1408],["2000s",10,1531],["2010s",24,1277],["2020s",89,896]],"seasons":[["2014-15",1,126],["2015-16",0,172],["2016-17",5,116],["2017-18",2,145],["2018-19",4,156],["2019-20",10,112],["2021-22",22,137],["2022-23",16,169],["2023-24",19,213],["2024-25",9,161],["2025-26",18,187],["2026-27",5,29]],"base":[[323.95500000000004,5.005800000000001],[344.95730000000003,5.1559740000000005],[364.7672265,5.310653220000001],[383.893099325,5.469972816600001],[402.104613427125,5.6340720010980005]]};
+{
+const $ = (q, r = document) => r.querySelector(q), calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const esc = v => String(v).replace(/[&<>"']/g, c => "&#" + c.charCodeAt(0) + ";"), ease = t => 1 - (1 - t) ** 3;
+const seen = (el, fn) => { const o = new IntersectionObserver(e => { if (e.some(x => x.isIntersecting)) { o.disconnect(); fn(); } }, { threshold: .25 }); o.observe(el); };
+const money = v => (v < 0 ? "−" : "") + "€" + Math.abs(v).toFixed(2) + "B";
+// Moves a list of numbers smoothly to new values, redrawing each frame.
+function mover(draw) {
+  let cur = [], run = 0;
+  const go = (to, ms = 900) => { const from = to.map((v, i) => cur[i] ?? 0), id = ++run, t0 = performance.now(); if (calm || !ms) { cur = to; return draw(cur, 1); }
+    const step = now => { if (id !== run) return; const t = Math.min(1, (now - t0) / ms), k = ease(t); cur = to.map((v, i) => from[i] + (v - from[i]) * k); draw(cur, t); if (t < 1) requestAnimationFrame(step); }; requestAnimationFrame(step); };
+  go.reset = () => { cur = []; }; go.again = () => { if (cur.length) { run++; draw(cur, 1); } }; return go;
+}
+const redraw = [];
+function panel(kind, head) {
+  const fig = $(`[data-c=${kind}]`); for (const n of [...fig.children]) if (!n.matches("figcaption,details")) n.remove();
+  const box = document.createElement("div"); $("figcaption", fig).after(box); box.innerHTML = head + '<div class="plot"></div>';
+  return { fig, box, plot: $(".plot", box), cap: (a, b) => { $("figcaption", fig).innerHTML = `<b>${esc(a)}</b>${esc(b)}`; }, w: () => $(".plot", box).clientWidth };
+}
+const tabs = list => `<div class="tabs">${list.map((t, i) => `<button type="button" aria-pressed="${!i}" data-i="${i}">${esc(t)}</button>`).join("")}</div>`;
+const onTab = (box, fn) => $(".tabs", box).addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; for (const x of $(".tabs", box).children) x.setAttribute("aria-pressed", x === b); fn(+b.dataset.i); });
+const svg = (w, h, inner, label) => `<svg viewBox="0 0 ${w} ${h}" style="height:${h}px" role="img" aria-label="${esc(label)}">${inner}</svg>`;
+const line = (x1, y1, x2, y2, c = "gl") => `<line class="${c}" x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}"/>`, text = (x, y, s, a = "start", c = "") => `<text class="${c}" x="${x}" y="${y}" text-anchor="${a}">${esc(s)}</text>`;
+function rowsChart(plot, w, rows, vals, unit = "%") { // rows: [name, tip, highlight]
+  const L = Math.min(170, w * .36), h = rows.length * 34 + 6, W = w - L - 54;
+  plot.innerHTML = svg(w, h, rows.map(([n, tip, hot], i) => { const y = i * 34 + 4; return `<g data-tip="${esc(tip)}"><rect x="0" y="${y}" width="${w}" height="34" fill="transparent"/>${text(L - 12, y + 21, n, "end")}<rect x="${L}" y="${y + 7}" width="${W}" height="18" rx="4" fill="#1c4d40"/><rect class="${hot ? "h" : "m"}" x="${L}" y="${y + 7}" width="${Math.max(0, vals[i] / 100 * W)}" height="18" rx="4"/>${text(w, y + 21, Math.round(vals[i]) + unit, "end", "v")}</g>`; }).join(""), rows.map(r => r[1]).join(". "));
+}
+function colsChart(plot, w, rows, vals, max, every) { // rows: [name, tip, highlight]
+  const h = 330, s = w / rows.length, Y = v => h - 34 - v / max * (h - 74);
+  plot.innerHTML = svg(w, h, line(0, h - 34, w, h - 34) + rows.map(([n, tip, hot], i) => `<g data-tip="${esc(tip)}"><rect x="${i * s}" y="0" width="${s}" height="${h - 34}" fill="transparent"/><rect class="${hot ? "h" : "m"}" x="${i * s + s * .14}" y="${Y(vals[i])}" width="${s * .72}" height="${Math.max(1.5, h - 34 - Y(vals[i]))}" rx="3"/>${hot ? text(i * s + s / 2, Y(vals[i]) - 9, vals[i].toFixed(1) + "%", "middle", "v") : ""}</g>${i % every === (rows.length - 1) % every ? text(i * s + s / 2, h - 12, n, i ? "middle" : "start") : ""}`).join(""), rows.map(r => r[1]).join(". "));
+}
+// 1. Spotify: the capstone's own model for the superfan add-on
+{
+  const share = [.35, .6, .75, .85, .9], attach = [.04, .08, .11, .13, .14], fixed = [180, 110, 110, 110, 110];
+  const value = (scale, price, cost) => DATA.base.reduce((sum, [subs, arpu], i) => { const a = subs * share[i] * attach[i] * scale; return sum + (a * price * 12 * (1 - cost) + a * .11 * arpu * 12 * .349 - fixed[i]) * .79 / 1.095 ** (i + 1); }, 0) / 1000;
+  window.addonValue = value;
+  const p = panel("plan", ""); p.cap("Test the plan yourself", "Value the superfan add-on adds over five years, using the capstone's own model");
+  p.plot.insertAdjacentHTML("afterend", `<p class="out" id="plan-out"></p><div class="sl"><label for="pa">Adoption, compared with plan<input type="range" id="pa" min="0" max="150" step="5" value="100"><output id="pa-o"></output></label><label for="pp">Price a month<input type="range" id="pp" min="3.99" max="5.99" step="0.5" value="4.99"><output id="pp-o"></output></label><label for="pc">Share of price spent on artists and delivery<input type="range" id="pc" min="55" max="72" step="1" value="60"><output id="pc-o"></output></label></div>`);
+  const go = mover(v => {
+    const w = p.w(), h = 270, X = a => 34 + a / 150 * (w - 46), Y = y => 14 + (4.6 - y) / 5.2 * (h - 44), at = v[16], pts = v.slice(0, 16), val = v[17];
+    p.plot.innerHTML = svg(w, h, [0, 1, 2, 3, 4].map(y => line(34, Y(y), w, Y(y), y ? "gl" : "rf") + text(0, Y(y) + 5, "€" + y + "B")).join("") + [0, 50, 100, 150].map(a => text(X(a), h - 6, a + "%", a === 150 ? "end" : a ? "middle" : "start")).join("") + `<path class="hl" d="M${pts.map((y, i) => X(i * 10) + " " + Y(y)).join("L")}"/>` + line(X(at), Y(0), X(at), Y(val), "rf") + `<circle cx="${X(at)}" cy="${Y(val)}" r="10" fill="#fff"/><circle class="h" cx="${X(at)}" cy="${Y(val)}" r="6"/>` + text(at > 110 ? X(at) - 16 : X(at) + 16, Y(val) + (at > 110 ? -10 : 18), money(val), at > 110 ? "end" : "start", "v"), `The add-on is worth ${money(val)} at ${Math.round(at)}% of planned adoption`);
+  });
+  const set = ms => {
+    const a = +$("#pa").value, pr = +$("#pp").value, c = $("#pc").value / 100, zero = -value(0, pr, c) / (value(1, pr, c) - value(0, pr, c)), v = value(a / 100, pr, c);
+    $("#pa-o").textContent = a + "%"; $("#pp-o").textContent = "€" + pr.toFixed(2); $("#pc-o").textContent = Math.round(c * 100) + "%";
+    $("#plan-out").innerHTML = `The add-on ${v < 0 ? "loses" : "adds"} <b>€${Math.abs(v).toFixed(2)}B</b> over five years. It breaks even at <b>${Math.round(zero * 100)}%</b> of planned adoption.`;
+    go([...Array(16).keys()].map(i => value(i / 10, pr, c)).concat(a, v), ms);
+  };
+  p.box.addEventListener("input", () => set(260)); set(0); go.reset(); seen(p.fig, () => set(1200)); redraw.push(go.again);
+}
+// 2. Billboard
+{
+  const p = panel("peak", tabs(["67 years of hits", "Which week to trust"])); let tab = 0;
+  const go = mover(v => {
+    const w = p.w(), h = 330;
+    if (!tab) { const d = DATA.peak, X = i => 36 + i / (d.length - 1) * (w - 52), Y = y => 16 + (80 - y) / 80 * (h - 52), z = d.length - 1;
+      p.plot.innerHTML = svg(w, h, [0, 20, 40, 60, 80].map(y => line(36, Y(y), w, Y(y)) + text(0, Y(y) + 5, y + "%")).join("") + `<path fill="#ff9166" opacity=".16" d="M${X(0)} ${Y(0)}L${v.map((y, i) => X(i) + " " + Y(y)).join("L")}L${X(z)} ${Y(0)}"/><path class="hl" d="M${v.map((y, i) => X(i) + " " + Y(y)).join("L")}"/>` + d.map(([yr, y, n], i) => ((yr % 20 === 0 && yr < 2015) || i === z ? text(X(i), h - 8, yr, i === z ? "end" : "middle") : "") + `<rect data-tip="${yr}: ${y}% of ${n} hits peaked in their first week" x="${X(i) - 5}" y="0" width="${Math.max(6, (w - 52) / z)}" height="${h - 34}" fill="transparent"/>`).join("") + `<circle cx="${X(z)}" cy="${Y(v[z])}" r="6" class="h"/>` + text(X(z) - 12, Y(v[z]) - 10, v[z].toFixed(1) + "%", "end", "v"), "Share of Top 40 hits that peaked in their first week, by year"); }
+    else { const d = DATA.auc, X = i => 52 + (d[i][0] - 1) / 7 * (w - 92), Y = y => 16 + (.8 - y) / .4 * (h - 52);
+      p.plot.innerHTML = svg(w, h, [.4, .5, .6, .7, .8].map(y => line(36, Y(y), w, Y(y), y === .5 ? "rf" : "gl") + text(0, Y(y) + 5, y.toFixed(1))).join("") + text(w, Y(.5) + 18, "Coin flip", "end") + `<path class="hl" d="M${d.map((_, i) => X(i) + " " + Y(v[i])).join("L")}"/>` + d.map(([k, y], i) => `<g data-tip="${k === 1 ? "Debut" : "Week " + k}: ${y.toFixed(2)}"><circle cx="${X(i)}" cy="${Y(v[i])}" r="20" fill="transparent"/><circle class="h" cx="${X(i)}" cy="${Y(v[i])}" r="7"/></g>` + text(X(i), h - 8, k === 1 ? "Debut" : "Wk " + k, "middle")).join("") + text(X(4), Y(v[4]) - 14, v[4].toFixed(2), "middle", "v"), "How well chart rank picks out lasting songs, by week"); }
+  });
+  const show = ms => { p.cap(...(tab ? ["How well chart rank picks out songs that last", "AUC score: 0.5 is a coin flip, 1.0 is perfect"] : ["Hits now peak the week they arrive", "Share of Top 40 hits that peaked in their first week, by debut year"])); go.reset(); go(tab ? DATA.auc.map(d => d[1]) : DATA.peak.map(d => d[1]), ms); };
+  onTab(p.box, i => { tab = i; show(900); }); show(0); seen(p.fig, () => show(1400)); redraw.push(go.again);
+}
+// 3. Local music in 72 markets
+{
+  const reg = [...new Set(DATA.markets.map(m => m[1]))].sort(), p = panel("shift", tabs(["All", ...reg.map(r => r.replace("Middle East & North Africa", "Mid. East & N. Africa"))])); let pick = 0;
+  p.cap("Watch 72 markets turn local", "Each dot is a country. Above the dashed line, local music's share has grown since the first year measured");
+  p.plot.insertAdjacentHTML("afterend", '<p class="out" id="shift-out"></p><div class="tabs" style="margin:0"><button type="button" id="replay">Play again</button></div>');
+  const go = mover(v => {
+    const w = p.w(), h = Math.min(430, w * .85), X = a => 40 + a / 100 * (w - 54), Y = a => 10 + (100 - a) / 100 * (h - 58);
+    p.plot.innerHTML = svg(w, h, [0, 25, 50, 75, 100].map(a => line(40, Y(a), w, Y(a)) + text(0, Y(a) + 5, a + "%") + (a ? text(X(a), h - 28, a + "%", a === 100 ? "end" : "middle") : "")).join("") + line(X(0), Y(0), X(100), Y(100), "rf") + text(X(50), h - 6, "Local share in the first year", "middle") + DATA.markets.map((m, i) => { const on = !pick || m[1] === reg[pick - 1], up = m[6] > 0; return `<circle ${on ? `data-tip="${esc(m[0])}: ${m[2]}% in ${m[4]}, ${m[3]}% in ${m[5]}"` : ""} class="${up ? "h" : "m"}" cx="${X(m[2])}" cy="${Y(v[i])}" r="${on ? 7 : 4}" opacity="${on ? .92 : .13}" stroke="#0c3b31" stroke-width="1.5"/>`; }).join(""), "Local music's share of charted streams in each market, first year against latest year");
+  });
+  const show = ms => { const l = DATA.markets.filter(m => !pick || m[1] === reg[pick - 1]), up = l.filter(m => m[6] > 0).length; $("#shift-out").innerHTML = `<b>${up} of ${l.length}</b> ${pick ? "markets here" : "markets"} show local music rising over the whole period (orange dots).`; if (ms) { go(DATA.markets.map(m => m[2]), 0); setTimeout(() => go(DATA.markets.map(m => m[3]), ms), calm ? 0 : 350); } else go(DATA.markets.map(m => m[3]), 0); };
+  onTab(p.box, i => { pick = i; show(1500); }); $("#replay").addEventListener("click", e => { e.stopPropagation(); show(1800); }); show(0); seen(p.fig, () => show(1900)); redraw.push(go.again);
+}
+// 4. Missing codes
+{
+  const G = ["Lyrics language", "Release country", "Genre tag"], p = panel("ids", tabs(["By language", "By country", "By genre"])); let rows = [];
+  const go = mover(v => rowsChart(p.plot, p.w(), rows, v));
+  const show = (g, ms) => { const l = DATA.ids.filter(r => r[0] === G[g]).sort((a, b) => b[2] / b[3] - a[2] / a[3]); rows = l.map(([, n, a, b]) => [n, `${n}: ${a.toLocaleString("en-US")} of ${b.toLocaleString("en-US")} have a code (${(100 * a / b).toFixed(1)}%)`, n === "Chinese" || n === "China"]);
+    p.cap(g ? "Recordings that have a recording code (ISRC)" : "Songs that have a composition code (ISWC)", ["Share of songs in MusicBrainz, by language of the lyrics", "Share of recordings in MusicBrainz, by release country", "Share of recordings in MusicBrainz, by genre"][g]); go.reset(); go(l.map(r => 100 * r[2] / r[3]), ms); };
+  onTab(p.box, i => show(i, 900)); show(0, 0); seen(p.fig, () => show(0, 1200)); redraw.push(go.again);
+}
+// 5. Women on the program
+{
+  const p = panel("women", tabs(["By decade", "Recent seasons"])); let rows = [], every = 3, max = 11;
+  const go = mover(v => colsChart(p.plot, p.w(), rows, v, max, every));
+  const show = (g, ms) => { const l = g ? DATA.seasons.filter(s => s[2] >= 60) : DATA.women; max = g ? 18 : 11; every = g ? (p.w() < 480 ? 5 : 2) : (p.w() < 480 ? 4 : 3); rows = l.map(([n, a, b], i) => [n, `${n}: ${a} of ${b.toLocaleString("en-US")} pieces (${(100 * a / b).toFixed(1)}%)`, g ? 100 * a / b === Math.max(...l.map(s => 100 * s[1] / s[2])) : i === l.length - 1]);
+    p.cap("Pieces written by women", g ? "Share of all pieces, by season. There was no 2020–21 season in the data" : "Share of pieces on subscription programs, by decade"); go.reset(); go(l.map(r => 100 * r[1] / r[2]), ms); };
+  onTab(p.box, i => show(i, 900)); show(0, 0); seen(p.fig, () => show(0, 1200)); redraw.push(go.again);
+}
+// 6. Complaints
+{
+  const p = panel("check", tabs(["What checking costs", "How often the AI agreed"])); let tab = 0;
+  p.plot.insertAdjacentHTML("afterend", `<div id="ck"><p class="out" id="ck-out"></p><div class="sl"><label for="cr">Minutes to read one<input type="range" id="cr" min="1" max="10" value="2"><output id="cr-o"></output></label><label for="cf">Minutes to fix a wrong one<input type="range" id="cf" min="5" max="60" step="5" value="15"><output id="cf-o"></output></label><label for="cw">Pay an hour<input type="range" id="cw" min="15" max="50" step="0.01" value="21.53"><output id="cw-o"></output></label></div></div>`);
+  const go = mover(v => {
+    if (tab) return rowsChart(p.plot, p.w(), [["Word counter", "Simple word counter: 248 of 400"], ["Haiku 5.5", "Claude Haiku 5.5: 314 of 400"], ["Sonnet 5.6", "Claude Sonnet 5.6: 320 of 400", 1], ["When it's sure", "Claude Sonnet 5.6 when it said it was sure: 233 of 256", 1]], v);
+    const w = p.w(), top = Math.max(...v, 1), W = w - 76;
+    p.plot.innerHTML = svg(w, 136, [["A person reads every complaint", "m"], ["Only when the AI and customer disagree", "h"]].map(([n, c], i) => { const y = i * 68; return text(0, y + 16, n) + `<rect class="${c}" x="0" y="${y + 26}" width="${Math.max(2, v[i] / top * W)}" height="26" rx="4"/>` + text(v[i] / top * W + 10, y + 45, "$" + Math.round(v[i]).toLocaleString("en-US"), "start", "v"); }).join(""), "Cost of checking 1,000 complaints");
+  });
+  const show = ms => { $("#ck").hidden = !!tab; p.cap(...(tab ? ["How often each sorter chose the customer's team", "Share of 400 complaints"] : ["What would checking cost your team?", "Staff cost for every 1,000 complaints"])); if (tab) { go.reset(); return go([62, 78.5, 80, 91], ms); }
+    const r = +$("#cr").value, f = +$("#cf").value, w = +$("#cw").value; $("#cr-o").textContent = r; $("#cf-o").textContent = f; $("#cw-o").textContent = "$" + w.toFixed(2); const need = Math.round(100 * r / f);
+    $("#ck-out").innerHTML = need >= 100 ? "Checking <b>never pays off</b> here: reading a complaint takes at least as long as fixing a mistake." : `Checking pays off if the customer chose wrong in more than <b>${need}%</b> of the complaints checked.`; go([1000 * r * w / 60, 200 * r * w / 60], ms); };
+  $("#ck").addEventListener("input", () => show(260)); onTab(p.box, i => { tab = i; go.reset(); show(900); }); show(0); go.reset(); seen(p.fig, () => show(1100)); redraw.push(go.again);
+}
+let last = innerWidth; addEventListener("resize", () => { if (innerWidth !== last) { last = innerWidth; redraw.forEach(f => f()); } });
+// Big numbers count up once
+for (const b of document.querySelectorAll("[data-n]")) { const full = b.dataset.n, m = full.match(/^[\d.]+/)[0], d = (m.split(".")[1] || "").length; if (!calm) seen(b, () => mover(v => { b.textContent = v[0].toFixed(d) + full.slice(m.length); })([+m], 1200)); }
+// Opening: dots that rearrange into one result per project
+{
+  const S = [
+    ["Spotify", "capstone", [["", 97, 100]], "Test 100 ways of weighing the criteria, and a superfan add-on ranks first in <b>97</b>."],
+    ["Billboard", "signal", [["1995", 5, 100], ["2024", 73, 100]], "Out of 100 hits, <b>73</b> now peak in their first week. In 1995 it was 5."],
+    ["Global charts", "repertoire", [["", 55, 72]], "Local music is gaining ground in <b>55 of 72</b> countries."],
+    ["Song codes", "missing-ids", [["Chinese", 5, 100], ["English", 29, 100], ["Japanese", 58, 100]], "Of every 100 Chinese-language songs, only <b>5</b> carry the code that helps pay writers."],
+    ["Orchestra", "who-gets-heard", [["2010s", 2, 100], ["2020s", 10, 100]], "Of every 100 pieces one orchestra plays, <b>10</b> are now by women. It was 2."],
+    ["Complaints", "complaints", [["Simple program", 62, 100], ["AI", 80, 100]], "AI sent <b>80 of 100</b> complaints to the team the customer chose."]];
+  $("#stage").hidden = false;
+  const cv = $("#dots"), cx = cv.getContext("2d"), dots = Array.from({ length: 300 }, () => ({ x: 0, y: 0, r: 0, c: 0, vx: 0, vy: 0, tx: 0, ty: 0, tr: 0, tc: 0 }));
+  let W, H, k = 0, labels = [], mouse = null, on = false, looping = false, auto = !calm, clock;
+  $("#pick").innerHTML = S.map((s, i) => `<button type="button" data-k="${i}">${s[0]}</button>`).join("") + (calm ? "" : '<button type="button" id="pause">Pause</button>');
+  const aim = () => {
+    const g = S[k][2], gap = 28, cols = g[0][2] === 72 ? 12 : 10, rows = g[0][2] / cols, s = Math.min((W - gap * (g.length - 1)) / g.length / cols, (H - 44) / rows), wide = s * cols, x0 = (W - wide * g.length - gap * (g.length - 1)) / 2, y0 = (H - 34 - s * rows) / 2 + 34; let n = 0; labels = [];
+    g.forEach(([name, hot, all], j) => { const gx = x0 + j * (wide + gap); if (name) labels.push([name, gx, y0 - 12]); for (let i = 0; i < all; i++, n++) Object.assign(dots[n], { tx: gx + (i % cols + .5) * s, ty: y0 + (Math.floor(i / cols) + .5) * s, tr: s * .38, tc: i < hot ? 1 : 0 }); });
+    for (; n < 300; n++) Object.assign(dots[n], { tx: W * ((n * 37 % 100) / 100), ty: H + 30, tr: 0, tc: 0 });
+  };
+  const paint = () => { cx.clearRect(0, 0, W, H); for (const d of dots) if (d.r > .3) { const c = d.c; cx.fillStyle = `rgb(${62 + 193 * c | 0},${116 + 29 * c | 0},${100 + 2 * c | 0})`; cx.beginPath(); cx.arc(d.x, d.y, d.r, 0, 7); cx.fill(); } cx.fillStyle = "#fff"; cx.font = '600 16px "Schibsted Grotesk",sans-serif'; for (const [t, x, y] of labels) cx.fillText(t, x, y); };
+  const loop = () => { let moving = false; for (const d of dots) { let ax = (d.tx - d.x) * .045, ay = (d.ty - d.y) * .045; if (mouse) { const dx = d.x - mouse[0], dy = d.y - mouse[1], q = Math.hypot(dx, dy) || 1; if (q < 64) { ax += dx / q * (64 - q) * .07; ay += dy / q * (64 - q) * .07; } } d.vx = (d.vx + ax) * .8; d.vy = (d.vy + ay) * .8; d.x += d.vx; d.y += d.vy; d.r += (d.tr - d.r) * .1; d.c += (d.tc - d.c) * .09; if (Math.abs(d.vx) + Math.abs(d.vy) + Math.abs(d.tr - d.r) + Math.abs(d.tc - d.c) > .02) moving = true; } paint(); if (moving && on) requestAnimationFrame(loop); else looping = false; };
+  const wake = () => { if (calm) { for (const d of dots) Object.assign(d, { x: d.tx, y: d.ty, r: d.tr, c: d.tc }); paint(); } else if (!looping && on) { looping = true; requestAnimationFrame(loop); } };
+  const size = () => { const r = Math.min(2, devicePixelRatio || 1); W = cv.clientWidth; H = cv.clientHeight; cv.width = W * r; cv.height = H * r; cx.setTransform(r, 0, 0, r, 0, 0); aim(); paint(); wake(); };
+  const show = i => { k = i; $("#say").innerHTML = S[k][3] + ` <a href="#${S[k][1]}">See how</a>`; for (const b of document.querySelectorAll("[data-k]")) b.setAttribute("aria-pressed", +b.dataset.k === k); aim(); wake(); };
+  const tick = () => { clearInterval(clock); if (auto) clock = setInterval(() => { if (on && !document.hidden) show((k + 1) % S.length); }, 5200); };
+  const play = v => { auto = v; if ($("#pause")) $("#pause").textContent = v ? "Pause" : "Play"; tick(); };
+  $("#pick").addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; if (b.id === "pause") return play(!auto); play(false); show(+b.dataset.k); });
+  cv.addEventListener("pointermove", e => { const r = cv.getBoundingClientRect(); mouse = [e.clientX - r.left, e.clientY - r.top]; wake(); }); for (const n of ["pointerleave", "pointerup", "pointercancel"]) cv.addEventListener(n, () => { mouse = null; wake(); });
+  const sized = new ResizeObserver(size), watch = new IntersectionObserver(e => { on = e[0].isIntersecting; wake(); });
+  W = cv.clientWidth; H = cv.clientHeight; aim(); for (const d of dots) Object.assign(d, { x: d.tx, y: d.ty, r: d.tr, c: d.tc }); show(0); sized.observe(cv); watch.observe(cv); tick();
+}
+// Tooltip for every chart: hover with a mouse, tap on a phone
+{ const tip = $("#tip"), at = e => { const t = e.target.closest?.("[data-tip]"); if (!t) { tip.style.display = "none"; return; } tip.textContent = t.dataset.tip; tip.style.display = "block"; tip.style.left = Math.max(8, Math.min(e.clientX + 14, innerWidth - tip.offsetWidth - 8)) + "px"; tip.style.top = Math.max(8, e.clientY - tip.offsetHeight - 14) + "px"; };
+  document.addEventListener("pointermove", at); document.addEventListener("pointerdown", at); addEventListener("scroll", () => { tip.style.display = "none"; }, { passive: true }); }
+}
+</script>
 <script>
 (function(){
   var r=document.documentElement,b=document.getElementById("theme"),m=window.matchMedia("(prefers-color-scheme: dark)");
