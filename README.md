@@ -24,5 +24,5 @@ from the project's own published results, plus a light/dark toggle. Hosted on Gi
   MBA capstone on Spotify's next growth lever, 2027–2031.
 - **[Missing Song IDs and Who Gets Heard?](projects/)** —
   a data-quality audit of song codes, and 180 years of one orchestra's programs.
-- **[Music Strategy Kit](https://github.com/Reby0318/music-strategy-kit)** —
-  Claude Code plugin for music-business case studies.
+- **[Claude Code plugins](https://github.com/Reby0318/music-strategy-kit)** —
+  five add-ons that turn these methods into reusable commands.
