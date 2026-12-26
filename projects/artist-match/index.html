@@ -58,7 +58,7 @@ details{margin-top:40px;border-top:2px solid var(--ink);padding-top:12px}summary
 
 <section>
 <h2>My decision: don't let it work alone yet</h2>
-<p>Before testing, I set a limit of 1 wrong link in 100. In the harder test, the computer made 1.3. I then repeated the whole test 20 times, and it stayed within the limit in only 10. For now it should suggest a match, and a person should approve it.</p>
+<p>Before testing, I set a limit of 1 wrong link in 100. In the harder test, the computer made 1.3. So I rebuilt the rule to link only when the data proves it is safe. In 100 new tests, the first rule kept the limit 44 times and the new one 92 times. But 61 times, the only choice it could prove safe was to link nothing.</p><p style="margin-top:14px">If the computer were wrong once in 200 links, proof would take about 2,000 checked links. So a person should approve matches for now, and those approvals become the proof.</p>
 </section>
 
 <section>
@@ -78,6 +78,9 @@ details{margin-top:40px;border-top:2px solid var(--ink);padding-top:12px}summary
 <li><b>Range:</b> the 1.3 in 100 could plausibly be 0.8 to 2.0.</li>
 <li><b>The answer key has mistakes too.</b> In 4 of the 16 wrong links, the computer's choice looked reasonable. For the band Novelbright, the key pointed to one member. I left the score unchanged.</li>
 <li><b>One correction:</b> after the first test I removed seven categories that had been counted as music by mistake, such as “model” and “record label”, then reran everything. The number of wrong links stayed at 16.</li>
+<li><b>Proof:</b> the new rule uses an exact test from <a href="https://arxiv.org/abs/2110.01052">Learn then Test</a>, with a 10% chance of being wrong. I wrote the plan before running it. The 100 tests reuse the same artists in different splits, so they overlap.</li>
+<li><b>When it breaks:</b> the line was set with half the artists missing. If three quarters are missing, the first rule keeps the limit 13 times in 100 and the new one 74.</li>
+<li><b>What others do:</b> <a href="https://research.atspotify.com/2023/11/which-witch-artist-name-disambiguation-and-catalog-curation-using-audio-and-metadata">Spotify</a> also compares how the music sounds, and sends hard cases to people. This test uses no audio.</li>
 <li><b>Model:</b> a small logistic regression written without a machine learning library. This isn't any streaming service's system.</li></ul></details>
 </main>
 <script>
