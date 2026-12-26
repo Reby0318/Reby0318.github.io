@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Rebecca Wu — Business decisions, tested with data</title>
-<meta name="description" content="Rebecca Wu is a classically trained musician and MBA candidate who tests business decisions against real data. Eight projects in business strategy, data, AI testing and operations, with charts you can try.">
+<meta name="description" content="Rebecca Wu is a classically trained musician and MBA candidate who tests business decisions against real data. Nine projects in business strategy, data, AI testing and operations, with charts you can try.">
 <meta property="og:title" content="Rebecca Wu — Business decisions, tested with data">
 <meta property="og:description" content="A classically trained musician and MBA candidate who tests business decisions against real data.">
 <meta property="og:type" content="website">
@@ -148,6 +148,17 @@ iframe.short{height:600px}@media(max-width:560px){iframe.short{height:870px}}
   <div class="lk"><a href="https://reby0318.github.io/global-repertoire-shift/">Project site</a><a href="https://github.com/Reby0318/global-repertoire-shift/blob/main/paper/Global-Repertoire-Shift.md">Full paper</a><a href="https://github.com/Reby0318/global-repertoire-shift">Code and data</a></div>
 </div></article>
 
+<article class="case" id="artist-match"><div class="w">
+  <div class="top"><div><span>Artist Match · music catalog data and AI testing</span>
+    <h2>Two artists, one name. When can a computer decide who gets the credit?</h2></div><p class="big"><b data-n="12%">12%</b>of links go to the wrong artist if you pick the most famous one and half the artists are missing</p></div>
+  <figure data-c="match">
+      <figcaption><b>Links that went to the wrong artist</b>Share of the links each rule made, when half the artists are missing from the database</figcaption>
+      <table><tbody><tr><th>Pick the most famous</th><td>11.8%</td></tr><tr><th>Link only if there is one match</th><td>6.4%</td></tr><tr><th>Model, with a person checking unsure ones</th><td>1.3%</td></tr></tbody></table>
+    </figure>
+  <dl class="story"><div><dt>Why</dt><dd>Artists who share a name can lose credit, listeners and possibly money.</dd></div><div><dt>What</dt><dd>A test of when a computer can link an artist alone, and when a person should check.</dd></div><div><dt>How</dt><dd>I matched 1,939 real charted artists by name, home country and fame, with their Spotify IDs as the answer key.</dd></div><div><dt>Purpose</dt><dd>To help a music catalog team decide what is safe to automate.</dd></div><div><dt>Insight</dt><dd>Picking the most famous match is wrong 4% of the time, but 12% when half the artists are missing.</dd></div><div><dt>Takeaway</dt><dd>Let the computer suggest and a person approve. The model missed the limit I set first: 1 wrong link in 100.</dd></div></dl><p class="limit"><strong>Limit:</strong> Over 20 repeats, the model stayed within its limit only 10 times. Only artists with a known Spotify ID could be scored, and the missing artists are simulated.</p>
+  <div class="lk"><a href="projects/artist-match/index.html">Play the guessing game</a><a href="https://github.com/Reby0318/Reby0318.github.io/tree/main/projects/artist-match">Code and data</a></div>
+</div></article>
+
 <article class="case" id="missing-ids"><div class="w">
   <div class="top"><div><span>Missing Song IDs · data-quality audit of MusicBrainz, December 2026</span>
     <h2>In an open music database, only 5% of Chinese-language songs carry the code that helps pay writers.</h2></div><p class="big"><b data-n="4.8%">4.8%</b>of Chinese-language songs have the code</p></div>
@@ -248,9 +259,9 @@ const tabs = list => `<div class="tabs">${list.map((t, i) => `<button type="butt
 const onTab = (box, fn) => $(".tabs", box).addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; for (const x of $(".tabs", box).children) x.setAttribute("aria-pressed", x === b); fn(+b.dataset.i); });
 const svg = (w, h, inner, label) => `<svg viewBox="0 0 ${w} ${h}" style="height:${h}px" role="img" aria-label="${esc(label)}">${inner}</svg>`;
 const line = (x1, y1, x2, y2, c = "gl") => `<line class="${c}" x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}"/>`, text = (x, y, s, a = "start", c = "") => `<text class="${c}" x="${x}" y="${y}" text-anchor="${a}">${esc(s)}</text>`;
-function rowsChart(plot, w, rows, vals, unit = "%") { // rows: [name, tip, highlight]
+function rowsChart(plot, w, rows, vals, unit = "%", d = 0) { // rows: [name, tip, highlight]
   const L = Math.min(170, w * .36), h = rows.length * 34 + 6, W = w - L - 54;
-  plot.innerHTML = svg(w, h, rows.map(([n, tip, hot], i) => { const y = i * 34 + 4; return `<g data-tip="${esc(tip)}"><rect x="0" y="${y}" width="${w}" height="34" fill="transparent"/>${text(L - 12, y + 21, n, "end")}<rect x="${L}" y="${y + 7}" width="${W}" height="18" rx="4" fill="#1c4d40"/><rect class="${hot ? "h" : "m"}" x="${L}" y="${y + 7}" width="${Math.max(0, vals[i] / 100 * W)}" height="18" rx="4"/>${text(w, y + 21, Math.round(vals[i]) + unit, "end", "v")}</g>`; }).join(""), rows.map(r => r[1]).join(". "));
+  plot.innerHTML = svg(w, h, rows.map(([n, tip, hot], i) => { const y = i * 34 + 4; return `<g data-tip="${esc(tip)}"><rect x="0" y="${y}" width="${w}" height="34" fill="transparent"/>${text(L - 12, y + 21, n, "end")}<rect x="${L}" y="${y + 7}" width="${W}" height="18" rx="4" fill="#1c4d40"/><rect class="${hot ? "h" : "m"}" x="${L}" y="${y + 7}" width="${Math.max(0, vals[i] / 100 * W)}" height="18" rx="4"/>${text(w, y + 21, vals[i].toFixed(d) + unit, "end", "v")}</g>`; }).join(""), rows.map(r => r[1]).join(". "));
 }
 function colsChart(plot, w, rows, vals, max, every) { // rows: [name, tip, highlight]
   const h = 330, s = w / rows.length, Y = v => h - 34 - v / max * (h - 74);
@@ -316,7 +327,22 @@ function colsChart(plot, w, rows, vals, max, every) { // rows: [name, tip, highl
     p.cap("Pieces written by women", g ? "Share of all pieces, by season. There was no 2020–21 season in the data" : "Share of pieces on subscription programs, by decade"); go.reset(); go(l.map(r => 100 * r[1] / r[2]), ms); };
   onTab(p.box, i => show(i, 900)); show(0, 0); seen(p.fig, () => show(0, 1200)); redraw.push(go.again);
 }
-// 6. Complaints
+// 6. Artist match
+{
+  const C = [[[30,3878,1686,143],[32,3878,1685,142],[34,3878,1682,139],[36,3878,1679,137],[38,3878,1676,134],[40,3878,1674,132],[42,3878,1672,130],[44,3878,1666,124],[46,3878,1662,121],[48,3878,1654,113],[50,3878,1647,107],[52,3878,1636,97],[54,3878,1625,88],[56,3878,1603,77],[58,3878,1598,75],[60,3878,1592,69],[62,3878,1585,66],[64,3878,1559,61],[66,3878,1530,53],[68,3878,1527,52],[70,3878,1504,50],[72,3878,1497,46],[74,3878,1470,42],[76,3878,1443,33],[78,3878,1425,28],[80,3878,1396,23],[82,3878,1379,20],[84,3878,1344,19],[86,3878,1324,19],[88,3878,1284,17],[90,3878,1252,15],[92,3878,1207,11],[94,3878,1124,7],[96,3878,1021,6],[98,3878,734,2]],[[30,1939,1566,23],[32,1939,1566,23],[34,1939,1566,23],[36,1939,1565,23],[38,1939,1565,23],[40,1939,1565,23],[42,1939,1565,23],[44,1939,1564,22],[46,1939,1562,21],[48,1939,1560,19],[50,1939,1558,18],[52,1939,1556,17],[54,1939,1553,16],[56,1939,1540,14],[58,1939,1537,14],[60,1939,1535,12],[62,1939,1530,11],[64,1939,1509,11],[66,1939,1487,10],[68,1939,1485,10],[70,1939,1464,10],[72,1939,1460,9],[74,1939,1436,8],[76,1939,1415,5],[78,1939,1401,4],[80,1939,1376,3],[82,1939,1362,3],[84,1939,1328,3],[86,1939,1308,3],[88,1939,1270,3],[90,1939,1240,3],[92,1939,1198,2],[94,1939,1118,1],[96,1939,1016,1],[98,1939,733,1]]], p = panel("match", tabs(["Move the line", "Compare simple rules"])); let tab = 0;
+  p.plot.insertAdjacentHTML("afterend", `<div id="am"><p class="out" id="am-out"></p><div class="sl"><label for="al">How sure must the computer be?<input type="range" id="al" min="0" max="${C[0].length - 1}" step="1" value="${C[0].findIndex(r => r[0] >= 90)}"><output id="al-o"></output></label></div><div class="tabs" id="am-w" style="margin:10px 0 0"><button type="button" aria-pressed="true" data-i="0">Half the artists are missing</button><button type="button" aria-pressed="false" data-i="1">Every artist is listed</button></div></div>`);
+  let world = 0;
+  const go = mover(v => {
+    if (tab) return rowsChart(p.plot, p.w(), [["Most famous", "Pick the most famous: 209 of 1,770 links were wrong", 1], ["Only one match", "Link only if there is one match: 101 of 1,568 links were wrong"], ["Model + person", "Model, with a person checking unsure ones: 16 of 1,259 links were wrong"]], v, "%", 1);
+    const w = p.w(), top = Math.max(...v, 1), W = w - 64;
+    p.plot.innerHTML = svg(w, 204, [["Linked correctly by the computer", "m"], ["Linked to the wrong artist", "h"], ["Sent to a person to check", "m"]].map(([n, c], i) => { const y = i * 68; return `<g data-tip="${n}: ${Math.round(v[i])} of every 1,000">` + text(0, y + 16, n) + `<rect class="${c}" x="0" y="${y + 26}" width="${Math.max(2, v[i] / 1000 * W)}" height="26" rx="4"${i === 2 ? ' opacity=".45"' : ""}/>` + text(Math.max(2, v[i] / 1000 * W) + 10, y + 45, v[i] < 9.95 ? v[i].toFixed(1) : Math.round(v[i]), "start", "v") + "</g>"; }).join(""), "What happens to every 1,000 artists");
+  });
+  const show = ms => { $("#am").hidden = !!tab; p.cap(...(tab ? ["Links that went to the wrong artist", "Share of the links each rule made, when half the artists are missing"] : ["When should a person check?", "What happens to every 1,000 artists. Below your line, a person checks"])); if (tab) { go.reset(); return go([11.8, 6.4, 1.3], ms); }
+    const [sure, n, auto, bad] = C[world][+$("#al").value], rate = auto ? 100 * bad / auto : 0; $("#al-o").textContent = sure + "%";
+    $("#am-out").innerHTML = `<b>${rate.toFixed(1)} in 100</b> of the computer's links are wrong. ${rate <= 1 ? "That is within the limit of 1." : "The limit is 1."}`; go([1000 * (auto - bad) / n, 1000 * bad / n, 1000 * (n - auto) / n], ms); };
+  $("#al").addEventListener("input", () => show(260)); onTab($("#am"), i => { world = i; show(700); }); p.box.querySelector(".tabs").addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; for (const x of b.parentNode.children) x.setAttribute("aria-pressed", x === b); tab = +b.dataset.i; go.reset(); show(900); }); show(0); go.reset(); seen(p.fig, () => show(1100)); redraw.push(go.again);
+}
+// 7. Complaints
 {
   const p = panel("check", tabs(["What checking costs", "How often the AI agreed"])); let tab = 0;
   p.plot.insertAdjacentHTML("afterend", `<div id="ck"><p class="out" id="ck-out"></p><div class="sl"><label for="cr">Minutes to read one<input type="range" id="cr" min="1" max="10" value="2"><output id="cr-o"></output></label><label for="cf">Minutes to fix a wrong one<input type="range" id="cf" min="5" max="60" step="5" value="15"><output id="cf-o"></output></label><label for="cw">Pay an hour<input type="range" id="cw" min="15" max="50" step="0.01" value="21.53"><output id="cw-o"></output></label></div></div>`);
@@ -339,6 +365,7 @@ for (const b of document.querySelectorAll("[data-n]")) { const full = b.dataset.
     ["Spotify", "capstone", [["", 97, 100]], "Test 100 ways of weighing the criteria, and a superfan add-on ranks first in <b>97</b>."],
     ["Billboard", "signal", [["1995", 5, 100], ["2024", 73, 100]], "Out of 100 hits, <b>73</b> now peak in their first week. In 1995 it was 5."],
     ["Global charts", "repertoire", [["", 55, 72]], "Local music is gaining ground in <b>55 of 72</b> countries."],
+    ["Artist names", "artist-match", [["Most famous", 12, 100], ["With a person", 1, 100]], "With half the artists missing, linking to the most famous one is wrong <b>12 of 100</b> times."],
     ["Song codes", "missing-ids", [["Chinese", 5, 100], ["English", 29, 100], ["Japanese", 58, 100]], "Of every 100 Chinese-language songs, only <b>5</b> carry the code that helps pay writers."],
     ["Orchestra", "who-gets-heard", [["2010s", 2, 100], ["2020s", 10, 100]], "Of every 100 pieces one orchestra plays, <b>10</b> are now by women. It was 2."],
     ["Complaints", "complaints", [["Simple program", 62, 100], ["AI", 80, 100]], "AI sent <b>80 of 100</b> complaints to the team the customer chose."]];

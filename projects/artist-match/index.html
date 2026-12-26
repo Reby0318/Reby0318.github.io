@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Artist Match</title>
+<meta name="claude:search" content="A music catalog project about artists who share a name. Play a short guessing game, then use a slider to decide when a computer can link an artist by itself and when a person should check. Covers entity matching, AI evaluation and human review.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;800&family=Permanent+Marker&display=swap">
+<style>
+:root{color-scheme:light;--wall:#FFF6E3;--ink:#1D2447;--soft:#565C7C;--tag:#E23D2E;--ok:#137A55;--sun:#FFC94A;--sky:#3D63DD;--card:#fff}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--wall);color:var(--ink);font:500 17px/1.5 'Bricolage Grotesque',system-ui,sans-serif}
+main{max-width:900px;margin:auto;padding:44px 20px 80px}
+h1,h2{font-weight:800;line-height:1.05;margin:0;letter-spacing:-.02em;text-wrap:balance}h1{font-size:clamp(38px,7vw,64px)}h2{font-size:30px;margin-bottom:10px}
+p{margin:0;max-width:62ch}.lead{margin:16px 0 34px;font-size:19px;color:var(--soft)}section{margin-top:64px}
+.clue{font-weight:800;font-size:20px;margin-bottom:16px}
+.tags{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.tag{font:inherit;color:inherit;text-align:center;padding:0 0 18px;border:0;border-radius:20px;background:var(--card);box-shadow:0 0 0 4px var(--tag),0 10px 0 4px rgba(29,36,71,.12);cursor:pointer;transition:transform .25s;overflow:hidden;display:flex;flex-direction:column}
+.tag:first-child{transform:rotate(-2deg)}.tag:last-child{transform:rotate(1.6deg)}.tag:not(:disabled):hover{transform:translateY(-6px)}
+.tag i{display:block;font-style:normal;background:var(--tag);color:#fff;font-weight:800;padding:10px 6px 12px;letter-spacing:.02em}
+.tag b{font:400 clamp(25px,5.6vw,44px)/1.1 'Permanent Marker',cursive;padding:24px 8px 12px;overflow-wrap:anywhere}
+.tag span{padding:0 14px;color:var(--soft);line-height:1.35}
+.tag.yes{box-shadow:0 0 0 6px var(--ok),0 10px 0 6px rgba(29,36,71,.12)}.tag.yes i{background:var(--ok)}.tag.no{opacity:.55}.tag:disabled{cursor:default}
+#said{min-height:84px;margin:24px 0 10px}
+.go{font:inherit;font-weight:800;border:0;border-radius:99px;background:var(--ink);color:#fff;padding:12px 24px;min-height:46px;cursor:pointer}.go[hidden]{display:none}
+:focus-visible{outline:3px solid var(--sky);outline-offset:5px}
+.two{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}.two button{font:inherit;min-height:44px;padding:8px 18px;border-radius:99px;border:2px solid var(--ink);background:none;color:var(--ink);cursor:pointer}.two button[aria-pressed=true]{background:var(--ink);color:#fff}
+label{font-weight:800;display:flex;justify-content:space-between;gap:12px}input{width:100%;height:36px;accent-color:var(--tag);margin:4px 0 20px}
+.bar{display:flex;height:68px;border-radius:16px;overflow:hidden;gap:3px;background:var(--wall)}.bar div{transition:width .45s cubic-bezier(.2,.8,.2,1)}
+.key{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:16px}.key b{display:block;font-size:34px;line-height:1;font-variant-numeric:tabular-nums}.key span{color:var(--soft);line-height:1.3;display:block;margin-top:5px}.key div{border-top:8px solid;padding-top:10px}
+#rule{margin-top:20px;font-weight:800;min-height:54px}
+.six{display:grid;grid-template-columns:110px 1fr;gap:12px 20px;margin:0}.six dt{font-weight:800;color:#C22D20}.six dd{margin:0}
+details{margin-top:40px;border-top:2px solid var(--ink);padding-top:12px}summary{font-weight:800;cursor:pointer;min-height:44px}li{margin:8px 0}a{color:#2748B3}
+@media(max-width:560px){.tags{gap:16px}.tag span{font-size:15px;padding:0 8px}.six{grid-template-columns:1fr;gap:2px}.six dd{margin-bottom:12px}.key b{font-size:28px}.key span{font-size:14px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+<h1>Artist Match</h1>
+<p class="lead">Music apps have to tell apart artists who share a name. Link the wrong one, and a stranger gets the credit. Can you do better than the computer?</p>
+<p class="clue" id="clue"></p>
+<div class="tags" id="tags"></div>
+<p id="said" role="status"></p>
+<button class="go" id="next" hidden>Next name</button>
+
+<section>
+<h2>When should a person check?</h2>
+<p>The computer gives each match a confidence score. Below your line, it asks a person.</p>
+<div class="two" id="world"><button data-w="listed">Every artist is in the database</button><button data-w="half missing">Half are missing</button></div>
+<label for="line"><span>How sure must it be?</span><span id="sure"></span></label>
+<input type="range" id="line" min="0" max="34" step="1">
+<div class="bar" aria-hidden="true"><div id="b1" style="background:var(--ok)"></div><div id="b2" style="background:var(--tag)"></div><div id="b3" style="background:var(--sun)"></div></div>
+<div class="key"><div style="border-color:var(--ok)"><b id="n1"></b><span>linked correctly by the computer</span></div><div style="border-color:var(--tag)"><b id="n2"></b><span>linked to the wrong artist</span></div><div style="border-color:var(--sun)"><b id="n3"></b><span>checked by a person</span></div></div>
+<p id="rule" role="status"></p>
+<p style="color:var(--soft)">Counts are for every 1,000 artists.</p>
+</section>
+
+<section>
+<h2>My decision: don't let it work alone yet</h2>
+<p>Before testing, I set a limit of 1 wrong link in 100. In the harder test, the computer made 1.3. I then repeated the whole test 20 times, and it stayed within the limit in only 10. For now it should suggest a match, and a person should approve it.</p>
+</section>
+
+<section>
+<h2>The project in six lines</h2>
+<dl class="six"><dt>Why</dt><dd>Artists who share a name can lose credit, listeners and possibly money.</dd>
+<dt>What</dt><dd>A test of when a computer can link an artist alone, and when a person should check.</dd>
+<dt>How</dt><dd>It matched 1,939 real charted artists by name, home country and fame. Their Spotify IDs were the answer key.</dd>
+<dt>Purpose</dt><dd>To help a music catalog team decide what is safe to automate.</dd>
+<dt>Insight</dt><dd>Picking the most famous match looks safe, with 4% wrong. When half the artists are missing, that jumps to 12%.</dd>
+<dt>Takeaway</dt><dd>Test automation on artists who aren't in the database, not only on the ones who are.</dd></dl>
+</section>
+
+<details><summary>Method and limits</summary>
+<ul><li><b>Data:</b> 18,557 artists from Spotify daily charts, 2019 to 2026. <a href="https://www.wikidata.org">Wikidata</a> lists a Spotify ID for 6,469 of them, and only those could be scored. The rest may be harder.</li>
+<li><b>Fair test:</b> the model learned from 3,234 artists, set its confidence line on 1,296 and was scored on 1,939 others. It never saw a Spotify ID.</li>
+<li><b>“Half are missing”</b> is a simulation. Each artist is tested twice, once with the right answer removed. The real share is unknown.</li>
+<li><b>Range:</b> the 1.3 in 100 could plausibly be 0.8 to 2.0.</li>
+<li><b>The answer key has mistakes too.</b> In 4 of the 16 wrong links, the computer's choice looked reasonable. For the band Novelbright, the key pointed to one member. I left the score unchanged.</li>
+<li><b>One correction:</b> after the first test I removed seven categories that had been counted as music by mistake, such as “model” and “record label”, then reran everything. The number of wrong links stayed at 16.</li>
+<li><b>Model:</b> a small logistic regression written without a machine learning library. This isn't any streaming service's system.</li></ul></details>
+</main>
+<script>
+{
+const $=i=>document.getElementById(i), DATA={"listed": [[0.3, 1939, 1566, 23], [0.32, 1939, 1566, 23], [0.34, 1939, 1566, 23], [0.36, 1939, 1565, 23], [0.38, 1939, 1565, 23], [0.4, 1939, 1565, 23], [0.42, 1939, 1565, 23], [0.44, 1939, 1564, 22], [0.46, 1939, 1562, 21], [0.48, 1939, 1560, 19], [0.5, 1939, 1558, 18], [0.52, 1939, 1556, 17], [0.54, 1939, 1553, 16], [0.56, 1939, 1540, 14], [0.58, 1939, 1537, 14], [0.6, 1939, 1535, 12], [0.62, 1939, 1530, 11], [0.64, 1939, 1509, 11], [0.66, 1939, 1487, 10], [0.68, 1939, 1485, 10], [0.7, 1939, 1464, 10], [0.72, 1939, 1460, 9], [0.74, 1939, 1436, 8], [0.76, 1939, 1415, 5], [0.78, 1939, 1401, 4], [0.8, 1939, 1376, 3], [0.82, 1939, 1362, 3], [0.84, 1939, 1328, 3], [0.86, 1939, 1308, 3], [0.88, 1939, 1270, 3], [0.9, 1939, 1240, 3], [0.92, 1939, 1198, 2], [0.94, 1939, 1118, 1], [0.96, 1939, 1016, 1], [0.98, 1939, 733, 1]], "half missing": [[0.3, 3878, 1686, 143], [0.32, 3878, 1685, 142], [0.34, 3878, 1682, 139], [0.36, 3878, 1679, 137], [0.38, 3878, 1676, 134], [0.4, 3878, 1674, 132], [0.42, 3878, 1672, 130], [0.44, 3878, 1666, 124], [0.46, 3878, 1662, 121], [0.48, 3878, 1654, 113], [0.5, 3878, 1647, 107], [0.52, 3878, 1636, 97], [0.54, 3878, 1625, 88], [0.56, 3878, 1603, 77], [0.58, 3878, 1598, 75], [0.6, 3878, 1592, 69], [0.62, 3878, 1585, 66], [0.64, 3878, 1559, 61], [0.66, 3878, 1530, 53], [0.68, 3878, 1527, 52], [0.7, 3878, 1504, 50], [0.72, 3878, 1497, 46], [0.74, 3878, 1470, 42], [0.76, 3878, 1443, 33], [0.78, 3878, 1425, 28], [0.8, 3878, 1396, 23], [0.82, 3878, 1379, 20], [0.84, 3878, 1344, 19], [0.86, 3878, 1324, 19], [0.88, 3878, 1284, 17], [0.9, 3878, 1252, 15], [0.92, 3878, 1207, 11], [0.94, 3878, 1124, 7], [0.96, 3878, 1021, 6], [0.98, 3878, 734, 2]]};
+const Q=[{n:'Oasis',c:'This Oasis charts from the United Kingdom.',o:[['British rock band, formed 1991',1],['English easy-listening group, 1980s',0]],s:'With the rock band removed from the database, the computer linked its songs to the 1980s group and was 94% sure.'},
+{n:'Pete Parkkonen',c:'This Pete Parkkonen charts from Finland.',o:[['Finnish drummer, born 1964',0],['Finnish singer, born 1990',1]],s:'Same name, same country. With the singer removed, the computer picked the drummer and was 98% sure.'},
+{n:'Kim Larsen',c:'This Kim Larsen charts from Denmark.',o:[['Danish neofolk project',0],['Danish singer and songwriter, 1945–2018',1]],s:'Both are Danish musicians. With the singer removed, the computer picked the neofolk project and was 97% sure.'}];
+let q=0, right=0;
+function ask(){ const x=Q[q]; $('clue').textContent=`${q+1} of ${Q.length}. ${x.c} Which one is it?`; $('said').textContent=''; $('next').hidden=true;
+  $('tags').innerHTML=x.o.map((o,i)=>`<button class="tag" data-i="${i}"><i>HELLO<br>my name is</i><b>${x.n}</b><span>${o[0]}</span></button>`).join(''); }
+$('tags').onclick=e=>{ const b=e.target.closest('.tag'); if(!b||b.disabled) return; const x=Q[q], ok=x.o[b.dataset.i][1]; right+=ok;
+  [...$('tags').children].forEach((t,i)=>{ t.disabled=true; t.classList.add(x.o[i][1]?'yes':'no'); });
+  $('said').textContent=(ok?'Right. ':'Not this one. ')+x.s+(q===Q.length-1?` You got ${right} of ${Q.length}.`:''); $('next').textContent=q===Q.length-1?'Play again':'Next name'; $('next').hidden=false; };
+$('next').onclick=()=>{ if(++q===Q.length){ q=0; right=0; } ask(); $('tags').firstChild.focus({preventScroll:true}); };
+let w='half missing';
+function draw(){ const [c,n,auto,wrong]=DATA[w][$('line').value], k=1000/n, bad=wrong*k, good=(auto-wrong)*k, ask=1000-good-bad, rate=auto?wrong/auto*100:0;
+  $('sure').textContent=Math.round(c*100)+'%'; $('b1').style.width=good/10+'%'; $('b2').style.width=bad/10+'%'; $('b3').style.width=ask/10+'%';
+  $('n1').textContent=Math.round(good); $('n2').textContent=bad&&bad<10?bad.toFixed(1):Math.round(bad); $('n3').textContent=Math.round(ask);
+  $('rule').textContent=`${rate.toFixed(1)} in 100 of its links are wrong. `+(rate<=1?'That is within the limit of 1.':'The limit is 1.');
+  document.querySelectorAll('#world button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.w===w)); }
+$('line').oninput=draw; $('world').onclick=e=>{ if(e.target.dataset.w){ w=e.target.dataset.w; draw(); } };
+$('line').value=DATA[w].findIndex(r=>r[0]>=.9); ask(); draw();
+}
+</script>
+</body>
+</html>
