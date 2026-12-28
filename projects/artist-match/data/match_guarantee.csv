@@ -1,0 +1,1501 @@
+split,rule,share_missing,confidence,share_alone,share_wrong
+200,"looks safe, old split",0,0.925,59.2,0.174
+200,"looks safe, old split",25,0.925,44.5,0.520
+200,"looks safe, old split",50,0.925,29.9,1.205
+200,"looks safe, old split",75,0.925,15.3,3.204
+200,"looks safe, old split",90,0.925,6.5,8.744
+200,"looks safe, new split",0,0.975,43.3,0.000
+200,"looks safe, new split",25,0.975,32.5,0.119
+200,"looks safe, new split",50,0.975,21.7,0.355
+200,"looks safe, new split",75,0.975,10.9,1.058
+200,"looks safe, new split",90,0.975,4.5,3.107
+200,proven safe,0,1.010,0.0,0
+200,proven safe,25,1.010,0.0,0
+200,proven safe,50,1.010,0.0,0
+200,proven safe,75,1.010,0.0,0
+200,proven safe,90,1.010,0.0,0
+201,"looks safe, old split",0,0.965,50.2,0.000
+201,"looks safe, old split",25,0.965,37.7,0.273
+201,"looks safe, old split",50,0.965,25.3,0.815
+201,"looks safe, old split",75,0.965,12.8,2.407
+201,"looks safe, old split",90,0.965,5.4,6.890
+201,"looks safe, new split",0,0.950,54.2,0.000
+201,"looks safe, new split",25,0.950,40.8,0.379
+201,"looks safe, new split",50,0.950,27.4,1.129
+201,"looks safe, new split",75,0.950,14.0,3.312
+201,"looks safe, new split",90,0.950,6.0,9.318
+201,proven safe,0,1.010,0.0,0
+201,proven safe,25,1.010,0.0,0
+201,proven safe,50,1.010,0.0,0
+201,proven safe,75,1.010,0.0,0
+201,proven safe,90,1.010,0.0,0
+202,"looks safe, old split",0,0.955,53.0,0.291
+202,"looks safe, old split",25,0.955,39.9,0.580
+202,"looks safe, old split",50,0.955,26.7,1.154
+202,"looks safe, old split",75,0.955,13.6,2.836
+202,"looks safe, old split",90,0.955,5.7,7.554
+202,"looks safe, new split",0,0.945,55.2,0.279
+202,"looks safe, new split",25,0.945,41.6,0.557
+202,"looks safe, new split",50,0.945,27.9,1.108
+202,"looks safe, new split",75,0.945,14.2,2.725
+202,"looks safe, new split",90,0.945,5.9,7.273
+202,proven safe,0,1.010,0.0,0
+202,proven safe,25,1.010,0.0,0
+202,proven safe,50,1.010,0.0,0
+202,proven safe,75,1.010,0.0,0
+202,proven safe,90,1.010,0.0,0
+203,"looks safe, old split",0,0.980,37.6,0.137
+203,"looks safe, old split",25,0.980,28.2,0.183
+203,"looks safe, old split",50,0.980,18.8,0.274
+203,"looks safe, old split",75,0.980,9.4,0.547
+203,"looks safe, old split",90,0.980,3.8,1.357
+203,"looks safe, new split",0,0.975,47.2,0.109
+203,"looks safe, new split",25,0.975,35.4,0.182
+203,"looks safe, new split",50,0.975,23.7,0.327
+203,"looks safe, new split",75,0.975,11.9,0.760
+203,"looks safe, new split",90,0.975,4.8,2.036
+203,proven safe,0,0.993,23.9,0.216
+203,proven safe,25,0.993,17.9,0.288
+203,proven safe,50,0.993,12.0,0.431
+203,proven safe,75,0.993,6.0,0.858
+203,proven safe,90,0.993,2.4,2.119
+204,"looks safe, old split",0,0.815,70.2,0.147
+204,"looks safe, old split",25,0.815,52.9,0.608
+204,"looks safe, old split",50,0.815,35.6,1.518
+204,"looks safe, old split",75,0.815,18.3,4.152
+204,"looks safe, old split",90,0.815,7.9,11.270
+204,"looks safe, new split",0,0.935,56.8,0.091
+204,"looks safe, new split",25,0.935,42.7,0.302
+204,"looks safe, new split",50,0.935,28.6,0.721
+204,"looks safe, new split",75,0.935,14.5,1.957
+204,"looks safe, new split",90,0.935,6.0,5.489
+204,proven safe,0,0.968,46.1,0.000
+204,proven safe,25,0.968,34.7,0.149
+204,proven safe,50,0.968,23.2,0.444
+204,proven safe,75,0.968,11.7,1.322
+204,proven safe,90,0.968,4.8,3.863
+205,"looks safe, old split",0,0.940,55.8,0.185
+205,"looks safe, old split",25,0.940,42.0,0.399
+205,"looks safe, old split",50,0.940,28.1,0.825
+205,"looks safe, old split",75,0.940,14.2,2.081
+205,"looks safe, old split",90,0.940,5.9,5.667
+205,"looks safe, new split",0,0.905,61.6,0.167
+205,"looks safe, new split",25,0.905,46.3,0.472
+205,"looks safe, new split",50,0.905,31.1,1.077
+205,"looks safe, new split",75,0.905,15.8,2.848
+205,"looks safe, new split",90,0.905,6.7,7.799
+205,proven safe,0,1.010,0.0,0
+205,proven safe,25,1.010,0.0,0
+205,proven safe,50,1.010,0.0,0
+205,proven safe,75,1.010,0.0,0
+205,proven safe,90,1.010,0.0,0
+206,"looks safe, old split",0,0.975,41.3,0.000
+206,"looks safe, old split",25,0.975,31.0,0.042
+206,"looks safe, old split",50,0.975,20.7,0.125
+206,"looks safe, old split",75,0.975,10.4,0.373
+206,"looks safe, old split",90,0.975,4.2,1.110
+206,"looks safe, new split",0,0.975,41.7,0.000
+206,"looks safe, new split",25,0.975,31.3,0.041
+206,"looks safe, new split",50,0.975,20.9,0.123
+206,"looks safe, new split",75,0.975,10.5,0.369
+206,"looks safe, new split",90,0.975,4.2,1.100
+206,proven safe,0,1.010,0.0,0
+206,proven safe,25,1.010,0.0,0
+206,proven safe,50,1.010,0.0,0
+206,proven safe,75,1.010,0.0,0
+206,proven safe,90,1.010,0.0,0
+207,"looks safe, old split",0,0.780,70.5,0.219
+207,"looks safe, old split",25,0.780,53.3,0.872
+207,"looks safe, old split",50,0.780,36.0,2.152
+207,"looks safe, old split",75,0.780,18.7,5.801
+207,"looks safe, old split",90,0.780,8.3,15.280
+207,"looks safe, new split",0,0.960,49.2,0.000
+207,"looks safe, new split",25,0.960,37.0,0.244
+207,"looks safe, new split",50,0.960,24.8,0.729
+207,"looks safe, new split",75,0.960,12.6,2.156
+207,"looks safe, new split",90,0.960,5.2,6.201
+207,proven safe,0,0.986,33.4,0.000
+207,proven safe,25,0.986,25.1,0.051
+207,proven safe,50,0.986,16.7,0.154
+207,proven safe,75,0.986,8.4,0.462
+207,proven safe,90,0.986,3.4,1.372
+208,"looks safe, old split",0,0.970,43.0,0.000
+208,"looks safe, old split",25,0.970,32.3,0.080
+208,"looks safe, old split",50,0.970,21.5,0.239
+208,"looks safe, old split",75,0.970,10.8,0.713
+208,"looks safe, old split",90,0.970,4.4,2.110
+208,"looks safe, new split",0,0.965,47.9,0.000
+208,"looks safe, new split",25,0.965,36.0,0.107
+208,"looks safe, new split",50,0.965,24.0,0.321
+208,"looks safe, new split",75,0.965,12.1,0.957
+208,"looks safe, new split",90,0.965,4.9,2.818
+208,proven safe,0,1.010,0.0,0
+208,proven safe,25,1.010,0.0,0
+208,proven safe,50,1.010,0.0,0
+208,proven safe,75,1.010,0.0,0
+208,proven safe,90,1.010,0.0,0
+209,"looks safe, old split",0,0.940,53.0,0.097
+209,"looks safe, old split",25,0.940,39.8,0.259
+209,"looks safe, old split",50,0.940,26.6,0.580
+209,"looks safe, old split",75,0.940,13.5,1.533
+209,"looks safe, old split",90,0.940,5.5,4.283
+209,"looks safe, new split",0,0.955,50.2,0.103
+209,"looks safe, new split",25,0.955,37.7,0.273
+209,"looks safe, new split",50,0.955,25.2,0.613
+209,"looks safe, new split",75,0.955,12.7,1.618
+209,"looks safe, new split",90,0.955,5.3,4.514
+209,proven safe,0,1.010,0.0,0
+209,proven safe,25,1.010,0.0,0
+209,proven safe,50,1.010,0.0,0
+209,proven safe,75,1.010,0.0,0
+209,proven safe,90,1.010,0.0,0
+210,"looks safe, old split",0,0.985,31.8,0.000
+210,"looks safe, old split",25,0.985,23.9,0.054
+210,"looks safe, old split",50,0.985,15.9,0.161
+210,"looks safe, old split",75,0.985,8.0,0.482
+210,"looks safe, old split",90,0.985,3.2,1.433
+210,"looks safe, new split",0,0.960,48.4,0.000
+210,"looks safe, new split",25,0.960,36.3,0.071
+210,"looks safe, new split",50,0.960,24.3,0.212
+210,"looks safe, new split",75,0.960,12.2,0.634
+210,"looks safe, new split",90,0.960,4.9,1.877
+210,proven safe,0,1.010,0.0,0
+210,proven safe,25,1.010,0.0,0
+210,proven safe,50,1.010,0.0,0
+210,proven safe,75,1.010,0.0,0
+210,proven safe,90,1.010,0.0,0
+211,"looks safe, old split",0,0.915,59.2,0.087
+211,"looks safe, old split",25,0.915,44.5,0.203
+211,"looks safe, old split",50,0.915,29.7,0.434
+211,"looks safe, old split",75,0.915,15.0,1.122
+211,"looks safe, old split",90,0.915,6.1,3.128
+211,"looks safe, new split",0,0.940,53.9,0.000
+211,"looks safe, new split",25,0.940,40.5,0.128
+211,"looks safe, new split",50,0.940,27.1,0.382
+211,"looks safe, new split",75,0.940,13.6,1.136
+211,"looks safe, new split",90,0.940,5.6,3.333
+211,proven safe,0,1.010,0.0,0
+211,proven safe,25,1.010,0.0,0
+211,proven safe,50,1.010,0.0,0
+211,proven safe,75,1.010,0.0,0
+211,proven safe,90,1.010,0.0,0
+212,"looks safe, old split",0,0.955,53.5,0.289
+212,"looks safe, old split",25,0.955,40.2,0.481
+212,"looks safe, old split",50,0.955,26.9,0.863
+212,"looks safe, old split",75,0.955,13.6,1.991
+212,"looks safe, old split",90,0.955,5.6,5.225
+212,"looks safe, new split",0,0.960,52.0,0.298
+212,"looks safe, new split",25,0.960,39.0,0.462
+212,"looks safe, new split",50,0.960,26.1,0.790
+212,"looks safe, new split",75,0.960,13.2,1.760
+212,"looks safe, new split",90,0.960,5.4,4.558
+212,proven safe,0,1.010,0.0,0
+212,proven safe,25,1.010,0.0,0
+212,proven safe,50,1.010,0.0,0
+212,proven safe,75,1.010,0.0,0
+212,proven safe,90,1.010,0.0,0
+213,"looks safe, old split",0,0.960,52.1,0.197
+213,"looks safe, old split",25,0.960,39.2,0.557
+213,"looks safe, old split",50,0.960,26.4,1.270
+213,"looks safe, old split",75,0.960,13.5,3.346
+213,"looks safe, old split",90,0.960,5.7,9.083
+213,"looks safe, new split",0,0.965,54.5,0.189
+213,"looks safe, new split",25,0.965,41.0,0.596
+213,"looks safe, new split",50,0.965,27.6,1.401
+213,"looks safe, new split",75,0.965,14.1,3.737
+213,"looks safe, new split",90,0.965,6.0,10.128
+213,proven safe,0,1.010,0.0,0
+213,proven safe,25,1.010,0.0,0
+213,proven safe,50,1.010,0.0,0
+213,proven safe,75,1.010,0.0,0
+213,proven safe,90,1.010,0.0,0
+214,"looks safe, old split",0,0.780,71.1,0.145
+214,"looks safe, old split",25,0.780,53.7,0.720
+214,"looks safe, old split",50,0.780,36.2,1.851
+214,"looks safe, old split",75,0.780,18.7,5.093
+214,"looks safe, old split",90,0.780,8.2,13.651
+214,"looks safe, new split",0,0.975,42.1,0.000
+214,"looks safe, new split",25,0.975,31.6,0.000
+214,"looks safe, new split",50,0.975,21.1,0.000
+214,"looks safe, new split",75,0.975,10.5,0.000
+214,"looks safe, new split",90,0.975,4.2,0.000
+214,proven safe,0,0.990,27.7,0.000
+214,proven safe,25,0.990,20.8,0.000
+214,proven safe,50,0.990,13.9,0.000
+214,proven safe,75,0.990,6.9,0.000
+214,proven safe,90,0.990,2.8,0.000
+215,"looks safe, old split",0,0.935,57.2,0.000
+215,"looks safe, old split",25,0.935,43.0,0.150
+215,"looks safe, old split",50,0.935,28.7,0.448
+215,"looks safe, old split",75,0.935,14.5,1.333
+215,"looks safe, old split",90,0.935,6.0,3.896
+215,"looks safe, new split",0,0.960,53.7,0.000
+215,"looks safe, new split",25,0.960,40.4,0.128
+215,"looks safe, new split",50,0.960,27.0,0.382
+215,"looks safe, new split",75,0.960,13.6,1.137
+215,"looks safe, new split",90,0.960,5.6,3.336
+215,proven safe,0,1.010,0.0,0
+215,proven safe,25,1.010,0.0,0
+215,proven safe,50,1.010,0.0,0
+215,proven safe,75,1.010,0.0,0
+215,proven safe,90,1.010,0.0,0
+216,"looks safe, old split",0,0.980,39.0,0.132
+216,"looks safe, old split",25,0.980,29.2,0.177
+216,"looks safe, old split",50,0.980,19.5,0.265
+216,"looks safe, old split",75,0.980,9.8,0.528
+216,"looks safe, old split",90,0.980,3.9,1.309
+216,"looks safe, new split",0,0.965,50.4,0.102
+216,"looks safe, new split",25,0.965,37.8,0.239
+216,"looks safe, new split",50,0.965,25.3,0.510
+216,"looks safe, new split",75,0.965,12.8,1.316
+216,"looks safe, new split",90,0.965,5.2,3.656
+216,proven safe,0,1.010,0.0,0
+216,proven safe,25,1.010,0.0,0
+216,proven safe,50,1.010,0.0,0
+216,proven safe,75,1.010,0.0,0
+216,proven safe,90,1.010,0.0,0
+217,"looks safe, old split",0,0.915,60.5,0.171
+217,"looks safe, old split",25,0.915,45.5,0.566
+217,"looks safe, old split",50,0.915,30.6,1.348
+217,"looks safe, old split",75,0.915,15.7,3.621
+217,"looks safe, old split",90,0.915,6.7,9.854
+217,"looks safe, new split",0,0.960,50.8,0.102
+217,"looks safe, new split",25,0.960,38.1,0.270
+217,"looks safe, new split",50,0.960,25.5,0.606
+217,"looks safe, new split",75,0.960,12.9,1.600
+217,"looks safe, new split",90,0.960,5.3,4.466
+217,proven safe,0,1.010,0.0,0
+217,proven safe,25,1.010,0.0,0
+217,proven safe,50,1.010,0.0,0
+217,proven safe,75,1.010,0.0,0
+217,proven safe,90,1.010,0.0,0
+218,"looks safe, old split",0,0.955,53.0,0.000
+218,"looks safe, old split",25,0.955,39.8,0.194
+218,"looks safe, old split",50,0.955,26.6,0.580
+218,"looks safe, old split",75,0.955,13.5,1.719
+218,"looks safe, old split",90,0.955,5.6,4.986
+218,"looks safe, new split",0,0.960,53.8,0.000
+218,"looks safe, new split",25,0.960,40.4,0.223
+218,"looks safe, new split",50,0.960,27.1,0.665
+218,"looks safe, new split",75,0.960,13.7,1.970
+218,"looks safe, new split",90,0.960,5.7,5.686
+218,proven safe,0,1.010,0.0,0
+218,proven safe,25,1.010,0.0,0
+218,proven safe,50,1.010,0.0,0
+218,proven safe,75,1.010,0.0,0
+218,proven safe,90,1.010,0.0,0
+219,"looks safe, old split",0,1.010,0.0,0
+219,"looks safe, old split",25,1.010,0.0,0
+219,"looks safe, old split",50,1.010,0.0,0
+219,"looks safe, old split",75,1.010,0.0,0
+219,"looks safe, old split",90,1.010,0.0,0
+219,"looks safe, new split",0,0.950,52.1,0.000
+219,"looks safe, new split",25,0.950,39.2,0.296
+219,"looks safe, new split",50,0.950,26.3,0.881
+219,"looks safe, new split",75,0.950,13.4,2.599
+219,"looks safe, new split",90,0.950,5.6,7.411
+219,proven safe,0,1.010,0.0,0
+219,proven safe,25,1.010,0.0,0
+219,proven safe,50,1.010,0.0,0
+219,proven safe,75,1.010,0.0,0
+219,proven safe,90,1.010,0.0,0
+220,"looks safe, old split",0,0.795,71.5,0.432
+220,"looks safe, old split",25,0.795,54.1,1.332
+220,"looks safe, old split",50,0.795,36.7,3.083
+220,"looks safe, old split",75,0.795,19.3,7.984
+220,"looks safe, old split",90,0.795,8.9,20.104
+220,"looks safe, new split",0,0.910,61.5,0.419
+220,"looks safe, new split",25,0.910,46.3,0.889
+220,"looks safe, new split",50,0.910,31.2,1.817
+220,"looks safe, new split",75,0.910,16.0,4.498
+220,"looks safe, new split",90,0.910,6.9,11.730
+220,proven safe,0,0.972,44.3,0.349
+220,proven safe,25,0.972,33.3,0.580
+220,proven safe,50,0.972,22.3,1.039
+220,proven safe,75,0.972,11.3,2.392
+220,proven safe,90,0.972,4.7,6.236
+221,"looks safe, old split",0,0.880,63.5,0.324
+221,"looks safe, old split",25,0.880,47.8,0.618
+221,"looks safe, old split",50,0.880,32.0,1.203
+221,"looks safe, old split",75,0.880,16.3,2.916
+221,"looks safe, old split",90,0.880,6.9,7.715
+221,"looks safe, new split",0,0.955,49.2,0.000
+221,"looks safe, new split",25,0.955,36.9,0.035
+221,"looks safe, new split",50,0.955,24.6,0.104
+221,"looks safe, new split",75,0.955,12.3,0.312
+221,"looks safe, new split",90,0.955,5.0,0.931
+221,proven safe,0,1.010,0.0,0
+221,proven safe,25,1.010,0.0,0
+221,proven safe,50,1.010,0.0,0
+221,proven safe,75,1.010,0.0,0
+221,proven safe,90,1.010,0.0,0
+222,"looks safe, old split",0,0.960,52.6,0.294
+222,"looks safe, old split",25,0.960,39.6,0.521
+222,"looks safe, old split",50,0.960,26.5,0.972
+222,"looks safe, old split",75,0.960,13.4,2.301
+222,"looks safe, old split",90,0.960,5.6,6.083
+222,"looks safe, new split",0,0.955,54.3,0.285
+222,"looks safe, new split",25,0.955,40.8,0.568
+222,"looks safe, new split",50,0.955,27.4,1.129
+222,"looks safe, new split",75,0.955,13.9,2.775
+222,"looks safe, new split",90,0.955,5.8,7.401
+222,proven safe,0,1.010,0.0,0
+222,proven safe,25,1.010,0.0,0
+222,proven safe,50,1.010,0.0,0
+222,proven safe,75,1.010,0.0,0
+222,proven safe,90,1.010,0.0,0
+223,"looks safe, old split",0,0.900,63.1,0.163
+223,"looks safe, old split",25,0.900,47.5,0.515
+223,"looks safe, old split",50,0.900,31.9,1.212
+223,"looks safe, old split",75,0.900,16.3,3.244
+223,"looks safe, old split",90,0.900,6.9,8.867
+223,"looks safe, new split",0,0.955,55.2,0.187
+223,"looks safe, new split",25,0.955,41.5,0.466
+223,"looks safe, new split",50,0.955,27.8,1.019
+223,"looks safe, new split",75,0.955,14.1,2.641
+223,"looks safe, new split",90,0.955,5.9,7.205
+223,proven safe,0,1.010,0.0,0
+223,proven safe,25,1.010,0.0,0
+223,proven safe,50,1.010,0.0,0
+223,proven safe,75,1.010,0.0,0
+223,proven safe,90,1.010,0.0,0
+224,"looks safe, old split",0,0.930,59.4,0.087
+224,"looks safe, old split",25,0.930,44.7,0.490
+224,"looks safe, old split",50,0.930,30.1,1.286
+224,"looks safe, old split",75,0.930,15.4,3.601
+224,"looks safe, old split",90,0.930,6.6,9.937
+224,"looks safe, new split",0,0.930,60.0,0.086
+224,"looks safe, new split",25,0.930,45.2,0.485
+224,"looks safe, new split",50,0.930,30.4,1.273
+224,"looks safe, new split",75,0.930,15.5,3.566
+224,"looks safe, new split",90,0.930,6.7,9.845
+224,proven safe,0,1.010,0.0,0
+224,proven safe,25,1.010,0.0,0
+224,proven safe,50,1.010,0.0,0
+224,proven safe,75,1.010,0.0,0
+224,proven safe,90,1.010,0.0,0
+225,"looks safe, old split",0,0.915,62.0,0.083
+225,"looks safe, old split",25,0.915,46.7,0.469
+225,"looks safe, old split",50,0.915,31.4,1.233
+225,"looks safe, old split",75,0.915,16.1,3.454
+225,"looks safe, old split",90,0.915,6.9,9.556
+225,"looks safe, new split",0,0.955,53.1,0.097
+225,"looks safe, new split",25,0.955,39.9,0.355
+225,"looks safe, new split",50,0.955,26.7,0.868
+225,"looks safe, new split",75,0.955,13.6,2.374
+225,"looks safe, new split",90,0.955,5.7,6.630
+225,proven safe,0,0.990,24.5,0.211
+225,proven safe,25,0.990,18.4,0.350
+225,proven safe,50,0.990,12.3,0.629
+225,proven safe,75,0.990,6.2,1.455
+225,proven safe,90,0.990,2.5,3.854
+226,"looks safe, old split",0,0.935,56.5,0.273
+226,"looks safe, old split",25,0.935,42.5,0.514
+226,"looks safe, old split",50,0.935,28.5,0.994
+226,"looks safe, old split",75,0.935,14.4,2.404
+226,"looks safe, old split",90,0.935,6.0,6.405
+226,"looks safe, new split",0,0.950,52.9,0.195
+226,"looks safe, new split",25,0.950,39.7,0.388
+226,"looks safe, new split",50,0.950,26.6,0.774
+226,"looks safe, new split",75,0.950,13.5,1.912
+226,"looks safe, new split",90,0.950,5.6,5.176
+226,proven safe,0,0.979,40.3,0.128
+226,proven safe,25,0.979,30.3,0.297
+226,proven safe,50,0.979,20.3,0.635
+226,proven safe,75,0.979,10.2,1.633
+226,proven safe,90,0.979,4.2,4.512
+227,"looks safe, old split",0,0.985,31.2,0.000
+227,"looks safe, old split",25,0.985,23.4,0.000
+227,"looks safe, old split",50,0.985,15.6,0.000
+227,"looks safe, old split",75,0.985,7.8,0.000
+227,"looks safe, old split",90,0.985,3.1,0.000
+227,"looks safe, new split",0,0.935,55.9,0.092
+227,"looks safe, new split",25,0.935,42.0,0.337
+227,"looks safe, new split",50,0.935,28.2,0.823
+227,"looks safe, new split",75,0.935,14.3,2.254
+227,"looks safe, new split",90,0.935,6.0,6.309
+227,proven safe,0,1.010,0.0,0
+227,proven safe,25,1.010,0.0,0
+227,proven safe,50,1.010,0.0,0
+227,proven safe,75,1.010,0.0,0
+227,proven safe,90,1.010,0.0,0
+228,"looks safe, old split",0,0.930,60.1,0.171
+228,"looks safe, old split",25,0.930,45.2,0.541
+228,"looks safe, old split",50,0.930,30.4,1.271
+228,"looks safe, old split",75,0.930,15.5,3.400
+228,"looks safe, old split",90,0.930,6.6,9.268
+228,"looks safe, new split",0,0.925,59.3,0.173
+228,"looks safe, new split",25,0.925,44.6,0.490
+228,"looks safe, new split",50,0.925,30.0,1.117
+228,"looks safe, new split",75,0.925,15.3,2.951
+228,"looks safe, new split",90,0.925,6.4,8.067
+228,proven safe,0,0.959,51.2,0.000
+228,proven safe,25,0.959,38.5,0.134
+228,proven safe,50,0.959,25.7,0.400
+228,proven safe,75,0.959,13.0,1.192
+228,proven safe,90,0.959,5.3,3.492
+229,"looks safe, old split",0,0.985,32.9,0.157
+229,"looks safe, old split",25,0.985,24.7,0.261
+229,"looks safe, old split",50,0.985,16.5,0.469
+229,"looks safe, old split",75,0.985,8.3,1.087
+229,"looks safe, old split",90,0.985,3.4,2.896
+229,"looks safe, new split",0,0.955,54.9,0.094
+229,"looks safe, new split",25,0.955,41.3,0.312
+229,"looks safe, new split",50,0.955,27.6,0.746
+229,"looks safe, new split",75,0.955,14.0,2.026
+229,"looks safe, new split",90,0.955,5.8,5.674
+229,proven safe,0,1.010,0.0,0
+229,proven safe,25,1.010,0.0,0
+229,proven safe,50,1.010,0.0,0
+229,proven safe,75,1.010,0.0,0
+229,proven safe,90,1.010,0.0,0
+230,"looks safe, old split",0,0.925,59.6,0.087
+230,"looks safe, old split",25,0.925,44.8,0.288
+230,"looks safe, old split",50,0.925,30.0,0.688
+230,"looks safe, old split",75,0.925,15.2,1.869
+230,"looks safe, old split",90,0.925,6.3,5.250
+230,"looks safe, new split",0,0.965,49.0,0.105
+230,"looks safe, new split",25,0.965,36.8,0.210
+230,"looks safe, new split",50,0.965,24.6,0.419
+230,"looks safe, new split",75,0.965,12.4,1.042
+230,"looks safe, new split",90,0.965,5.0,2.863
+230,proven safe,0,1.010,0.0,0
+230,proven safe,25,1.010,0.0,0
+230,proven safe,50,1.010,0.0,0
+230,proven safe,75,1.010,0.0,0
+230,proven safe,90,1.010,0.0,0
+231,"looks safe, old split",0,0.910,58.8,0.088
+231,"looks safe, old split",25,0.910,44.2,0.233
+231,"looks safe, old split",50,0.910,29.6,0.524
+231,"looks safe, old split",75,0.910,14.9,1.384
+231,"looks safe, old split",90,0.910,6.1,3.879
+231,"looks safe, new split",0,0.945,52.4,0.098
+231,"looks safe, new split",25,0.945,39.4,0.164
+231,"looks safe, new split",50,0.945,26.3,0.294
+231,"looks safe, new split",75,0.945,13.2,0.684
+231,"looks safe, new split",90,0.945,5.3,1.836
+231,proven safe,0,1.010,0.0,0
+231,proven safe,25,1.010,0.0,0
+231,proven safe,50,1.010,0.0,0
+231,proven safe,75,1.010,0.0,0
+231,proven safe,90,1.010,0.0,0
+232,"looks safe, old split",0,0.900,62.8,0.327
+232,"looks safe, old split",25,0.900,47.3,0.733
+232,"looks safe, old split",50,0.900,31.8,1.536
+232,"looks safe, old split",75,0.900,16.3,3.867
+232,"looks safe, old split",90,0.900,7.0,10.243
+232,"looks safe, new split",0,0.930,59.6,0.259
+232,"looks safe, new split",25,0.930,44.9,0.687
+232,"looks safe, new split",50,0.930,30.2,1.533
+232,"looks safe, new split",75,0.930,15.5,3.987
+232,"looks safe, new split",90,0.930,6.7,10.665
+232,proven safe,0,1.010,0.0,0
+232,proven safe,25,1.010,0.0,0
+232,proven safe,50,1.010,0.0,0
+232,proven safe,75,1.010,0.0,0
+232,proven safe,90,1.010,0.0,0
+233,"looks safe, old split",0,0.975,42.2,0.244
+233,"looks safe, old split",25,0.975,31.7,0.527
+233,"looks safe, old split",50,0.975,21.3,1.088
+233,"looks safe, old split",75,0.975,10.8,2.735
+233,"looks safe, old split",90,0.975,4.5,7.361
+233,"looks safe, new split",0,0.950,53.2,0.194
+233,"looks safe, new split",25,0.950,40.0,0.547
+233,"looks safe, new split",50,0.950,26.9,1.245
+233,"looks safe, new split",75,0.950,13.7,3.283
+233,"looks safe, new split",90,0.950,5.8,8.922
+233,proven safe,0,1.010,0.0,0
+233,proven safe,25,1.010,0.0,0
+233,proven safe,50,1.010,0.0,0
+233,proven safe,75,1.010,0.0,0
+233,proven safe,90,1.010,0.0,0
+234,"looks safe, old split",0,0.945,54.3,0.189
+234,"looks safe, old split",25,0.945,40.9,0.503
+234,"looks safe, old split",50,0.945,27.4,1.126
+234,"looks safe, old split",75,0.945,14.0,2.947
+234,"looks safe, old split",90,0.945,5.9,8.028
+234,"looks safe, new split",0,0.955,53.5,0.096
+234,"looks safe, new split",25,0.955,40.3,0.447
+234,"looks safe, new split",50,0.955,27.1,1.141
+234,"looks safe, new split",75,0.955,13.8,3.166
+234,"looks safe, new split",90,0.955,5.9,8.772
+234,proven safe,0,1.010,0.0,0
+234,proven safe,25,1.010,0.0,0
+234,proven safe,50,1.010,0.0,0
+234,proven safe,75,1.010,0.0,0
+234,proven safe,90,1.010,0.0,0
+235,"looks safe, old split",0,0.905,62.3,0.331
+235,"looks safe, old split",25,0.905,46.9,0.742
+235,"looks safe, old split",50,0.905,31.5,1.554
+235,"looks safe, old split",75,0.905,16.1,3.911
+235,"looks safe, old split",90,0.905,6.9,10.350
+235,"looks safe, new split",0,0.905,60.9,0.339
+235,"looks safe, new split",25,0.905,45.8,0.731
+235,"looks safe, new split",50,0.905,30.8,1.506
+235,"looks safe, new split",75,0.905,15.8,3.761
+235,"looks safe, new split",90,0.905,6.7,9.946
+235,proven safe,0,0.981,36.1,0.143
+235,proven safe,25,0.981,27.1,0.238
+235,proven safe,50,0.981,18.1,0.427
+235,proven safe,75,0.981,9.1,0.992
+235,proven safe,90,0.981,3.7,2.646
+236,"looks safe, old split",0,0.995,12.0,0.000
+236,"looks safe, old split",25,0.995,9.0,0.000
+236,"looks safe, old split",50,0.995,6.0,0.000
+236,"looks safe, old split",75,0.995,3.0,0.000
+236,"looks safe, old split",90,0.995,1.2,0.000
+236,"looks safe, new split",0,0.980,42.0,0.000
+236,"looks safe, new split",25,0.980,31.5,0.041
+236,"looks safe, new split",50,0.980,21.0,0.123
+236,"looks safe, new split",75,0.980,10.5,0.367
+236,"looks safe, new split",90,0.980,4.2,1.092
+236,proven safe,0,1.010,0.0,0
+236,proven safe,25,1.010,0.0,0
+236,proven safe,50,1.010,0.0,0
+236,proven safe,75,1.010,0.0,0
+236,proven safe,90,1.010,0.0,0
+237,"looks safe, old split",0,0.985,31.2,0.165
+237,"looks safe, old split",25,0.985,23.4,0.220
+237,"looks safe, old split",50,0.985,15.6,0.329
+237,"looks safe, old split",75,0.985,7.8,0.657
+237,"looks safe, old split",90,0.985,3.2,1.626
+237,"looks safe, new split",0,0.945,50.5,0.102
+237,"looks safe, new split",25,0.945,37.9,0.170
+237,"looks safe, new split",50,0.945,25.3,0.306
+237,"looks safe, new split",75,0.945,12.7,0.711
+237,"looks safe, new split",90,0.945,5.1,1.906
+237,proven safe,0,0.987,26.8,0.192
+237,proven safe,25,0.987,20.1,0.256
+237,proven safe,50,0.987,13.4,0.384
+237,proven safe,75,0.987,6.7,0.765
+237,proven safe,90,0.987,2.7,1.890
+238,"looks safe, old split",0,0.920,60.5,0.255
+238,"looks safe, old split",25,0.920,45.6,0.706
+238,"looks safe, old split",50,0.920,30.6,1.595
+238,"looks safe, old split",75,0.920,15.7,4.170
+238,"looks safe, old split",90,0.920,6.8,11.145
+238,"looks safe, new split",0,0.955,53.0,0.194
+238,"looks safe, new split",25,0.955,39.9,0.580
+238,"looks safe, new split",50,0.955,26.8,1.344
+238,"looks safe, new split",75,0.955,13.7,3.565
+238,"looks safe, new split",90,0.955,5.9,9.666
+238,proven safe,0,1.010,0.0,0
+238,proven safe,25,1.010,0.0,0
+238,proven safe,50,1.010,0.0,0
+238,proven safe,75,1.010,0.0,0
+238,proven safe,90,1.010,0.0,0
+239,"looks safe, old split",0,0.905,62.0,0.249
+239,"looks safe, old split",25,0.905,46.7,0.662
+239,"looks safe, old split",50,0.905,31.4,1.478
+239,"looks safe, old split",75,0.905,16.1,3.846
+239,"looks safe, old split",90,0.905,6.9,10.314
+239,"looks safe, new split",0,0.925,58.7,0.176
+239,"looks safe, new split",25,0.925,44.2,0.554
+239,"looks safe, new split",50,0.925,29.7,1.302
+239,"looks safe, new split",75,0.925,15.2,3.480
+239,"looks safe, new split",90,0.925,6.5,9.475
+239,proven safe,0,0.981,40.5,0.000
+239,proven safe,25,0.981,30.4,0.127
+239,proven safe,50,0.981,20.3,0.380
+239,proven safe,75,0.981,10.2,1.132
+239,proven safe,90,0.981,4.2,3.321
+240,"looks safe, old split",0,0.970,42.9,0.120
+240,"looks safe, old split",25,0.970,32.2,0.240
+240,"looks safe, old split",50,0.970,21.5,0.479
+240,"looks safe, old split",75,0.970,10.8,1.189
+240,"looks safe, old split",90,0.970,4.4,3.260
+240,"looks safe, new split",0,0.950,52.1,0.198
+240,"looks safe, new split",25,0.950,39.2,0.428
+240,"looks safe, new split",50,0.950,26.2,0.885
+240,"looks safe, new split",75,0.950,13.3,2.231
+240,"looks safe, new split",90,0.950,5.5,6.058
+240,proven safe,0,0.944,53.4,0.193
+240,proven safe,25,0.944,40.1,0.418
+240,proven safe,50,0.944,26.9,0.864
+240,proven safe,75,0.944,13.6,2.178
+240,proven safe,90,0.944,5.7,5.920
+241,"looks safe, old split",0,0.895,64.1,0.241
+241,"looks safe, old split",25,0.895,48.3,0.719
+241,"looks safe, old split",50,0.895,32.5,1.663
+241,"looks safe, old split",75,0.895,16.7,4.388
+241,"looks safe, old split",90,0.895,7.2,11.727
+241,"looks safe, new split",0,0.925,60.2,0.086
+241,"looks safe, new split",25,0.925,45.3,0.398
+241,"looks safe, new split",50,0.925,30.4,1.017
+241,"looks safe, new split",75,0.925,15.5,2.829
+241,"looks safe, new split",90,0.925,6.5,7.886
+241,proven safe,0,1.010,0.0,0
+241,proven safe,25,1.010,0.0,0
+241,proven safe,50,1.010,0.0,0
+241,proven safe,75,1.010,0.0,0
+241,proven safe,90,1.010,0.0,0
+242,"looks safe, old split",0,0.895,63.6,0.162
+242,"looks safe, old split",25,0.895,47.9,0.618
+242,"looks safe, old split",50,0.895,32.2,1.518
+242,"looks safe, old split",75,0.895,16.5,4.121
+242,"looks safe, old split",90,0.895,7.1,11.167
+242,"looks safe, new split",0,0.915,61.7,0.167
+242,"looks safe, new split",25,0.915,46.4,0.609
+242,"looks safe, new split",50,0.915,31.2,1.483
+242,"looks safe, new split",75,0.915,16.0,4.013
+242,"looks safe, new split",90,0.915,6.9,10.879
+242,proven safe,0,0.992,17.1,0.000
+242,proven safe,25,0.992,12.9,0.000
+242,proven safe,50,0.992,8.6,0.000
+242,proven safe,75,0.992,4.3,0.000
+242,proven safe,90,0.992,1.7,0.000
+243,"looks safe, old split",0,0.915,59.5,0.260
+243,"looks safe, old split",25,0.915,44.9,0.775
+243,"looks safe, old split",50,0.915,30.2,1.790
+243,"looks safe, old split",75,0.915,15.6,4.715
+243,"looks safe, old split",90,0.915,6.8,12.528
+243,"looks safe, new split",0,0.960,51.6,0.300
+243,"looks safe, new split",25,0.960,38.8,0.598
+243,"looks safe, new split",50,0.960,26.0,1.188
+243,"looks safe, new split",75,0.960,13.2,2.918
+243,"looks safe, new split",90,0.960,5.6,7.763
+243,proven safe,0,1.010,0.0,0
+243,proven safe,25,1.010,0.0,0
+243,proven safe,50,1.010,0.0,0
+243,proven safe,75,1.010,0.0,0
+243,proven safe,90,1.010,0.0,0
+244,"looks safe, old split",0,0.885,64.4,0.240
+244,"looks safe, old split",25,0.885,48.4,0.532
+244,"looks safe, old split",50,0.885,32.5,1.110
+244,"looks safe, old split",75,0.885,16.5,2.806
+244,"looks safe, old split",90,0.885,6.9,7.561
+244,"looks safe, new split",0,0.965,48.8,0.211
+244,"looks safe, new split",25,0.965,36.6,0.351
+244,"looks safe, new split",50,0.965,24.5,0.631
+244,"looks safe, new split",75,0.965,12.3,1.460
+244,"looks safe, new split",90,0.965,5.1,3.866
+244,proven safe,0,0.990,28.5,0.181
+244,proven safe,25,0.990,21.4,0.241
+244,proven safe,50,0.990,14.3,0.360
+244,proven safe,75,0.990,7.2,0.718
+244,proven safe,90,0.990,2.9,1.776
+245,"looks safe, old split",0,0.910,61.7,0.416
+245,"looks safe, old split",25,0.910,46.5,0.911
+245,"looks safe, old split",50,0.910,31.3,1.887
+245,"looks safe, old split",75,0.910,16.1,4.701
+245,"looks safe, old split",90,0.910,7.0,12.252
+245,"looks safe, new split",0,0.940,57.5,0.268
+245,"looks safe, new split",25,0.940,43.3,0.711
+245,"looks safe, new split",50,0.940,29.1,1.586
+245,"looks safe, new split",75,0.940,15.0,4.120
+245,"looks safe, new split",90,0.940,6.4,10.996
+245,proven safe,0,1.010,0.0,0
+245,proven safe,25,1.010,0.0,0
+245,proven safe,50,1.010,0.0,0
+245,proven safe,75,1.010,0.0,0
+245,proven safe,90,1.010,0.0,0
+246,"looks safe, old split",0,0.870,65.0,0.079
+246,"looks safe, old split",25,0.870,48.9,0.421
+246,"looks safe, old split",50,0.870,32.8,1.097
+246,"looks safe, old split",75,0.870,16.8,3.072
+246,"looks safe, old split",90,0.870,7.1,8.551
+246,"looks safe, new split",0,0.920,57.1,0.090
+246,"looks safe, new split",25,0.920,43.0,0.359
+246,"looks safe, new split",50,0.920,28.8,0.894
+246,"looks safe, new split",75,0.920,14.6,2.463
+246,"looks safe, new split",90,0.920,6.1,6.885
+246,proven safe,0,0.941,53.0,0.097
+246,proven safe,25,0.941,39.8,0.388
+246,proven safe,50,0.941,26.7,0.963
+246,proven safe,75,0.941,13.6,2.652
+246,proven safe,90,0.941,5.7,7.387
+247,"looks safe, old split",0,0.890,63.8,0.404
+247,"looks safe, old split",25,0.890,48.0,0.857
+247,"looks safe, old split",50,0.890,32.3,1.752
+247,"looks safe, old split",75,0.890,16.6,4.341
+247,"looks safe, old split",90,0.890,7.2,11.351
+247,"looks safe, new split",0,0.950,56.8,0.453
+247,"looks safe, new split",25,0.950,42.8,0.872
+247,"looks safe, new split",50,0.950,28.8,1.699
+247,"looks safe, new split",75,0.950,14.7,4.101
+247,"looks safe, new split",90,0.950,6.3,10.650
+247,proven safe,0,0.985,43.9,0.352
+247,proven safe,25,0.985,33.0,0.701
+247,proven safe,50,0.985,22.2,1.392
+247,proven safe,75,0.985,11.3,3.409
+247,proven safe,90,0.985,4.8,8.994
+248,"looks safe, old split",0,0.945,54.4,0.095
+248,"looks safe, old split",25,0.945,40.9,0.284
+248,"looks safe, old split",50,0.945,27.4,0.660
+248,"looks safe, old split",75,0.945,13.8,1.771
+248,"looks safe, old split",90,0.945,5.7,4.959
+248,"looks safe, new split",0,0.940,53.9,0.096
+248,"looks safe, new split",25,0.940,40.5,0.319
+248,"looks safe, new split",50,0.940,27.1,0.761
+248,"looks safe, new split",75,0.940,13.7,2.066
+248,"looks safe, new split",90,0.940,5.7,5.781
+248,proven safe,0,1.010,0.0,0
+248,proven safe,25,1.010,0.0,0
+248,proven safe,50,1.010,0.0,0
+248,proven safe,75,1.010,0.0,0
+248,proven safe,90,1.010,0.0,0
+249,"looks safe, old split",0,0.930,58.2,0.177
+249,"looks safe, old split",25,0.930,43.8,0.412
+249,"looks safe, old split",50,0.930,29.3,0.879
+249,"looks safe, old split",75,0.930,14.9,2.253
+249,"looks safe, old split",90,0.930,6.2,6.156
+249,"looks safe, new split",0,0.930,59.6,0.173
+249,"looks safe, new split",25,0.930,44.8,0.402
+249,"looks safe, new split",50,0.930,30.0,0.858
+249,"looks safe, new split",75,0.930,15.2,2.202
+249,"looks safe, new split",90,0.930,6.3,6.021
+249,proven safe,0,0.958,51.5,0.200
+249,proven safe,25,0.958,38.7,0.366
+249,proven safe,50,0.958,25.9,0.697
+249,proven safe,75,0.958,13.1,1.677
+249,proven safe,90,0.958,5.4,4.502
+250,"looks safe, old split",0,0.925,60.2,0.257
+250,"looks safe, old split",25,0.925,45.2,0.513
+250,"looks safe, old split",50,0.925,30.3,1.020
+250,"looks safe, old split",75,0.925,15.4,2.513
+250,"looks safe, old split",90,0.925,6.4,6.731
+250,"looks safe, new split",0,0.965,51.1,0.303
+250,"looks safe, new split",25,0.965,38.4,0.470
+250,"looks safe, new split",50,0.965,25.7,0.803
+250,"looks safe, new split",75,0.965,13.0,1.789
+250,"looks safe, new split",90,0.965,5.3,4.633
+250,proven safe,0,0.987,35.9,0.287
+250,proven safe,25,0.987,26.9,0.383
+250,proven safe,50,0.987,18.0,0.573
+250,proven safe,75,0.987,9.0,1.140
+250,proven safe,90,0.987,3.7,2.801
+251,"looks safe, old split",0,0.980,39.4,0.393
+251,"looks safe, old split",25,0.980,29.6,0.696
+251,"looks safe, old split",50,0.980,19.9,1.297
+251,"looks safe, old split",75,0.980,10.1,3.057
+251,"looks safe, old split",90,0.980,4.3,7.981
+251,"looks safe, new split",0,0.955,52.3,0.295
+251,"looks safe, new split",25,0.955,39.4,0.621
+251,"looks safe, new split",50,0.955,26.4,1.267
+251,"looks safe, new split",75,0.955,13.5,3.155
+251,"looks safe, new split",90,0.955,5.7,8.409
+251,proven safe,0,0.965,49.3,0.314
+251,proven safe,25,0.965,37.1,0.626
+251,proven safe,50,0.965,24.9,1.244
+251,proven safe,75,0.965,12.7,3.052
+251,proven safe,90,0.965,5.3,8.100
+252,"looks safe, old split",0,0.955,51.2,0.302
+252,"looks safe, old split",25,0.955,38.5,0.469
+252,"looks safe, old split",50,0.955,25.7,0.802
+252,"looks safe, old split",75,0.955,13.0,1.786
+252,"looks safe, old split",90,0.955,5.4,4.624
+252,"looks safe, new split",0,0.940,52.0,0.297
+252,"looks safe, new split",25,0.940,39.1,0.495
+252,"looks safe, new split",50,0.940,26.2,0.887
+252,"looks safe, new split",75,0.940,13.2,2.045
+252,"looks safe, new split",90,0.940,5.5,5.362
+252,proven safe,0,0.974,38.4,0.134
+252,proven safe,25,0.974,28.9,0.268
+252,proven safe,50,0.974,19.3,0.535
+252,proven safe,75,0.974,9.7,1.326
+252,proven safe,90,0.974,4.0,3.627
+253,"looks safe, old split",0,0.900,63.9,0.403
+253,"looks safe, old split",25,0.900,48.2,0.935
+253,"looks safe, old split",50,0.900,32.4,1.983
+253,"looks safe, old split",75,0.900,16.7,4.996
+253,"looks safe, old split",90,0.900,7.3,13.019
+253,"looks safe, new split",0,0.895,63.3,0.325
+253,"looks safe, new split",25,0.895,47.7,0.809
+253,"looks safe, new split",50,0.895,32.1,1.763
+253,"looks safe, new split",75,0.895,16.5,4.517
+253,"looks safe, new split",90,0.895,7.2,11.925
+253,proven safe,0,0.939,57.2,0.360
+253,proven safe,25,0.939,43.1,0.747
+253,proven safe,50,0.939,28.9,1.512
+253,proven safe,75,0.939,14.8,3.739
+253,proven safe,90,0.939,6.3,9.853
+254,"looks safe, old split",0,0.980,37.8,0.000
+254,"looks safe, old split",25,0.980,28.4,0.182
+254,"looks safe, old split",50,0.980,19.0,0.543
+254,"looks safe, old split",75,0.980,9.6,1.611
+254,"looks safe, old split",90,0.980,4.0,4.681
+254,"looks safe, new split",0,0.970,48.5,0.106
+254,"looks safe, new split",25,0.970,36.4,0.248
+254,"looks safe, new split",50,0.970,24.3,0.530
+254,"looks safe, new split",75,0.970,12.3,1.366
+254,"looks safe, new split",90,0.970,5.0,3.791
+254,proven safe,0,1.010,0.0,0
+254,proven safe,25,1.010,0.0,0
+254,proven safe,50,1.010,0.0,0
+254,proven safe,75,1.010,0.0,0
+254,proven safe,90,1.010,0.0,0
+255,"looks safe, old split",0,0.965,51.7,0.299
+255,"looks safe, old split",25,0.965,38.9,0.596
+255,"looks safe, old split",50,0.965,26.1,1.186
+255,"looks safe, old split",75,0.965,13.3,2.913
+255,"looks safe, old split",90,0.965,5.6,7.749
+255,"looks safe, new split",0,0.975,50.2,0.308
+255,"looks safe, new split",25,0.975,37.8,0.614
+255,"looks safe, new split",50,0.975,25.3,1.221
+255,"looks safe, new split",75,0.975,12.9,2.997
+255,"looks safe, new split",90,0.975,5.4,7.962
+255,proven safe,0,1.010,0.0,0
+255,proven safe,25,1.010,0.0,0
+255,proven safe,50,1.010,0.0,0
+255,proven safe,75,1.010,0.0,0
+255,proven safe,90,1.010,0.0,0
+256,"looks safe, old split",0,0.925,56.9,0.000
+256,"looks safe, old split",25,0.925,42.8,0.421
+256,"looks safe, old split",50,0.925,28.8,1.251
+256,"looks safe, old split",75,0.925,14.8,3.662
+256,"looks safe, old split",90,0.925,6.3,10.236
+256,"looks safe, new split",0,0.955,51.9,0.000
+256,"looks safe, new split",25,0.955,39.1,0.296
+256,"looks safe, new split",50,0.955,26.2,0.884
+256,"looks safe, new split",75,0.955,13.3,2.606
+256,"looks safe, new split",90,0.955,5.6,7.431
+256,proven safe,0,1.010,0.0,0
+256,proven safe,25,1.010,0.0,0
+256,proven safe,50,1.010,0.0,0
+256,proven safe,75,1.010,0.0,0
+256,proven safe,90,1.010,0.0,0
+257,"looks safe, old split",0,0.935,56.1,0.000
+257,"looks safe, old split",25,0.935,42.2,0.244
+257,"looks safe, old split",50,0.935,28.3,0.729
+257,"looks safe, old split",75,0.935,14.3,2.154
+257,"looks safe, old split",90,0.935,6.0,6.196
+257,"looks safe, new split",0,0.905,59.2,0.087
+257,"looks safe, new split",25,0.905,44.6,0.375
+257,"looks safe, new split",50,0.905,29.9,0.947
+257,"looks safe, new split",75,0.905,15.2,2.625
+257,"looks safe, new split",90,0.905,6.4,7.333
+257,proven safe,0,1.010,0.0,0
+257,proven safe,25,1.010,0.0,0
+257,proven safe,50,1.010,0.0,0
+257,proven safe,75,1.010,0.0,0
+257,proven safe,90,1.010,0.0,0
+258,"looks safe, old split",0,0.955,54.4,0.189
+258,"looks safe, old split",25,0.955,41.0,0.566
+258,"looks safe, old split",50,0.955,27.5,1.310
+258,"looks safe, old split",75,0.955,14.1,3.477
+258,"looks safe, old split",90,0.955,6.0,9.442
+258,"looks safe, new split",0,0.945,57.4,0.179
+258,"looks safe, new split",25,0.945,43.2,0.595
+258,"looks safe, new split",50,0.945,29.1,1.417
+258,"looks safe, new split",75,0.945,14.9,3.803
+258,"looks safe, new split",90,0.945,6.4,10.314
+258,proven safe,0,1.010,0.0,0
+258,proven safe,25,1.010,0.0,0
+258,proven safe,50,1.010,0.0,0
+258,proven safe,75,1.010,0.0,0
+258,proven safe,90,1.010,0.0,0
+259,"looks safe, old split",0,0.890,62.9,0.082
+259,"looks safe, old split",25,0.890,47.3,0.381
+259,"looks safe, old split",50,0.890,31.7,0.975
+259,"looks safe, old split",75,0.890,16.2,2.713
+259,"looks safe, old split",90,0.890,6.8,7.582
+259,"looks safe, new split",0,0.930,55.1,0.094
+259,"looks safe, new split",25,0.930,41.5,0.373
+259,"looks safe, new split",50,0.930,27.8,0.928
+259,"looks safe, new split",75,0.930,14.1,2.555
+259,"looks safe, new split",90,0.930,5.9,7.130
+259,proven safe,0,1.010,0.0,0
+259,proven safe,25,1.010,0.0,0
+259,proven safe,50,1.010,0.0,0
+259,proven safe,75,1.010,0.0,0
+259,proven safe,90,1.010,0.0,0
+260,"looks safe, old split",0,0.895,62.8,0.493
+260,"looks safe, old split",25,0.895,47.3,1.008
+260,"looks safe, old split",50,0.895,31.9,2.023
+260,"looks safe, old split",75,0.895,16.4,4.945
+260,"looks safe, old split",90,0.895,7.2,12.752
+260,"looks safe, new split",0,0.935,57.8,0.268
+260,"looks safe, new split",25,0.935,43.5,0.711
+260,"looks safe, new split",50,0.935,29.3,1.586
+260,"looks safe, new split",75,0.935,15.0,4.120
+260,"looks safe, new split",90,0.935,6.5,10.996
+260,proven safe,0,1.010,0.0,0
+260,proven safe,25,1.010,0.0,0
+260,proven safe,50,1.010,0.0,0
+260,proven safe,75,1.010,0.0,0
+260,proven safe,90,1.010,0.0,0
+261,"looks safe, old split",0,0.900,63.6,0.568
+261,"looks safe, old split",25,0.900,47.9,1.076
+261,"looks safe, old split",50,0.900,32.3,2.077
+261,"looks safe, old split",75,0.900,16.6,4.961
+261,"looks safe, old split",90,0.900,7.2,12.678
+261,"looks safe, new split",0,0.960,56.9,0.453
+261,"looks safe, new split",25,0.960,42.9,0.872
+261,"looks safe, new split",50,0.960,28.8,1.699
+261,"looks safe, new split",75,0.960,14.8,4.101
+261,"looks safe, new split",90,0.960,6.3,10.650
+261,proven safe,0,1.010,0.0,0
+261,proven safe,25,1.010,0.0,0
+261,proven safe,50,1.010,0.0,0
+261,proven safe,75,1.010,0.0,0
+261,proven safe,90,1.010,0.0,0
+262,"looks safe, old split",0,0.895,62.7,0.246
+262,"looks safe, old split",25,0.895,47.2,0.627
+262,"looks safe, old split",50,0.895,31.7,1.380
+262,"looks safe, old split",75,0.895,16.2,3.571
+262,"looks safe, old split",90,0.895,6.9,9.598
+262,"looks safe, new split",0,0.905,60.7,0.254
+262,"looks safe, new split",25,0.905,45.7,0.620
+262,"looks safe, new split",50,0.905,30.7,1.342
+262,"looks safe, new split",75,0.905,15.7,3.448
+262,"looks safe, new split",90,0.905,6.7,9.259
+262,proven safe,0,0.946,52.6,0.294
+262,proven safe,25,0.946,39.5,0.586
+262,proven safe,50,0.946,26.5,1.165
+262,proven safe,75,0.946,13.5,2.863
+262,proven safe,90,0.946,5.7,7.623
+263,"looks safe, old split",0,0.925,60.0,0.086
+263,"looks safe, old split",25,0.925,45.2,0.427
+263,"looks safe, old split",50,0.925,30.3,1.104
+263,"looks safe, old split",75,0.925,15.5,3.078
+263,"looks safe, old split",90,0.925,6.6,8.556
+263,"looks safe, new split",0,0.955,54.5,0.095
+263,"looks safe, new split",25,0.955,41.0,0.408
+263,"looks safe, new split",50,0.955,27.5,1.030
+263,"looks safe, new split",75,0.955,14.0,2.849
+263,"looks safe, new split",90,0.955,5.9,7.927
+263,proven safe,0,1.010,0.0,0
+263,proven safe,25,1.010,0.0,0
+263,proven safe,50,1.010,0.0,0
+263,proven safe,75,1.010,0.0,0
+263,proven safe,90,1.010,0.0,0
+264,"looks safe, old split",0,0.870,64.4,0.080
+264,"looks safe, old split",25,0.870,48.5,0.425
+264,"looks safe, old split",50,0.870,32.6,1.107
+264,"looks safe, old split",75,0.870,16.6,3.098
+264,"looks safe, old split",90,0.870,7.0,8.619
+264,"looks safe, new split",0,0.940,53.8,0.000
+264,"looks safe, new split",25,0.940,40.5,0.223
+264,"looks safe, new split",50,0.940,27.1,0.665
+264,"looks safe, new split",75,0.940,13.7,1.968
+264,"looks safe, new split",90,0.940,5.7,5.681
+264,proven safe,0,1.010,0.0,0
+264,proven safe,25,1.010,0.0,0
+264,proven safe,50,1.010,0.0,0
+264,proven safe,75,1.010,0.0,0
+264,proven safe,90,1.010,0.0,0
+265,"looks safe, old split",0,0.945,54.2,0.190
+265,"looks safe, old split",25,0.945,40.8,0.505
+265,"looks safe, old split",50,0.945,27.4,1.130
+265,"looks safe, old split",75,0.945,13.9,2.957
+265,"looks safe, old split",90,0.945,5.9,8.056
+265,"looks safe, new split",0,0.910,62.0,0.249
+265,"looks safe, new split",25,0.910,46.7,0.744
+265,"looks safe, new split",50,0.910,31.5,1.720
+265,"looks safe, new split",75,0.910,16.2,4.535
+265,"looks safe, new split",90,0.910,7.0,12.088
+265,proven safe,0,0.957,52.0,0.198
+265,proven safe,25,0.957,39.1,0.494
+265,proven safe,50,0.957,26.2,1.081
+265,proven safe,75,0.957,13.4,2.799
+265,proven safe,90,0.957,5.6,7.615
+266,"looks safe, old split",0,0.955,50.6,0.102
+266,"looks safe, old split",25,0.955,38.0,0.305
+266,"looks safe, old split",50,0.955,25.5,0.709
+266,"looks safe, old split",75,0.955,12.9,1.900
+266,"looks safe, old split",90,0.955,5.3,5.309
+266,"looks safe, new split",0,0.915,57.2,0.180
+266,"looks safe, new split",25,0.915,43.0,0.539
+266,"looks safe, new split",50,0.915,28.9,1.249
+266,"looks safe, new split",75,0.915,14.8,3.319
+266,"looks safe, new split",90,0.915,6.3,9.039
+266,proven safe,0,1.010,0.0,0
+266,proven safe,25,1.010,0.0,0
+266,proven safe,50,1.010,0.0,0
+266,proven safe,75,1.010,0.0,0
+266,proven safe,90,1.010,0.0,0
+267,"looks safe, old split",0,0.885,64.2,0.321
+267,"looks safe, old split",25,0.885,48.5,0.904
+267,"looks safe, old split",50,0.885,32.7,2.050
+267,"looks safe, old split",75,0.885,16.9,5.335
+267,"looks safe, old split",90,0.885,7.4,13.989
+267,"looks safe, new split",0,0.980,45.5,0.113
+267,"looks safe, new split",25,0.980,34.2,0.414
+267,"looks safe, new split",50,0.980,23.0,1.010
+267,"looks safe, new split",75,0.980,11.7,2.756
+267,"looks safe, new split",90,0.980,4.9,7.644
+267,proven safe,0,1.010,0.0,0
+267,proven safe,25,1.010,0.0,0
+267,proven safe,50,1.010,0.0,0
+267,proven safe,75,1.010,0.0,0
+267,proven safe,90,1.010,0.0,0
+268,"looks safe, old split",0,0.955,53.8,0.191
+268,"looks safe, old split",25,0.955,40.5,0.540
+268,"looks safe, old split",50,0.955,27.2,1.231
+268,"looks safe, old split",75,0.955,13.9,3.247
+268,"looks safe, old split",90,0.955,5.9,8.829
+268,"looks safe, new split",0,0.940,57.1,0.180
+268,"looks safe, new split",25,0.940,43.0,0.599
+268,"looks safe, new split",50,0.940,28.9,1.425
+268,"looks safe, new split",75,0.940,14.8,3.823
+268,"looks safe, new split",90,0.940,6.4,10.364
+268,proven safe,0,1.010,0.0,0
+268,proven safe,25,1.010,0.0,0
+268,proven safe,50,1.010,0.0,0
+268,proven safe,75,1.010,0.0,0
+268,proven safe,90,1.010,0.0,0
+269,"looks safe, old split",0,0.900,61.3,0.168
+269,"looks safe, old split",25,0.900,46.1,0.503
+269,"looks safe, old split",50,0.900,31.0,1.166
+269,"looks safe, old split",75,0.900,15.8,3.102
+269,"looks safe, old split",90,0.900,6.7,8.481
+269,"looks safe, new split",0,0.910,60.1,0.172
+269,"looks safe, new split",25,0.910,45.2,0.428
+269,"looks safe, new split",50,0.910,30.3,0.937
+269,"looks safe, new split",75,0.910,15.4,2.433
+269,"looks safe, new split",90,0.910,6.4,6.661
+269,proven safe,0,0.955,50.3,0.103
+269,proven safe,25,0.955,37.8,0.273
+269,proven safe,50,0.955,25.3,0.612
+269,proven safe,75,0.955,12.8,1.616
+269,proven safe,90,0.955,5.3,4.510
+270,"looks safe, old split",0,0.930,56.1,0.092
+270,"looks safe, old split",25,0.930,42.2,0.398
+270,"looks safe, old split",50,0.930,28.3,1.004
+270,"looks safe, old split",75,0.930,14.4,2.778
+270,"looks safe, old split",90,0.930,6.1,7.738
+270,"looks safe, new split",0,0.950,48.0,0.108
+270,"looks safe, new split",25,0.950,36.1,0.393
+270,"looks safe, new split",50,0.950,24.2,0.959
+270,"looks safe, new split",75,0.950,12.3,2.621
+270,"looks safe, new split",90,0.950,5.2,7.285
+270,proven safe,0,0.982,34.0,0.000
+270,proven safe,25,0.982,25.5,0.000
+270,proven safe,50,0.982,17.0,0.000
+270,proven safe,75,0.982,8.5,0.000
+270,proven safe,90,0.982,3.4,0.000
+271,"looks safe, old split",0,0.920,61.5,0.251
+271,"looks safe, old split",25,0.920,46.3,0.529
+271,"looks safe, old split",50,0.920,31.0,1.081
+271,"looks safe, old split",75,0.920,15.8,2.698
+271,"looks safe, old split",90,0.920,6.6,7.249
+271,"looks safe, new split",0,0.965,51.3,0.201
+271,"looks safe, new split",25,0.965,38.5,0.435
+271,"looks safe, new split",50,0.965,25.8,0.899
+271,"looks safe, new split",75,0.965,13.1,2.266
+271,"looks safe, new split",90,0.965,5.5,6.149
+271,proven safe,0,0.990,33.0,0.156
+271,proven safe,25,0.990,24.8,0.312
+271,proven safe,50,0.990,16.6,0.622
+271,proven safe,75,0.990,8.4,1.541
+271,proven safe,90,0.990,3.4,4.198
+272,"looks safe, old split",0,0.920,62.9,0.164
+272,"looks safe, old split",25,0.920,47.4,0.517
+272,"looks safe, old split",50,0.920,31.8,1.217
+272,"looks safe, old split",75,0.920,16.2,3.257
+272,"looks safe, old split",90,0.920,6.9,8.901
+272,"looks safe, new split",0,0.960,53.3,0.097
+272,"looks safe, new split",25,0.960,40.1,0.290
+272,"looks safe, new split",50,0.960,26.8,0.673
+272,"looks safe, new split",75,0.960,13.6,1.806
+272,"looks safe, new split",90,0.960,5.6,5.055
+272,proven safe,0,1.010,0.0,0
+272,proven safe,25,1.010,0.0,0
+272,proven safe,50,1.010,0.0,0
+272,proven safe,75,1.010,0.0,0
+272,proven safe,90,1.010,0.0,0
+273,"looks safe, old split",0,0.990,25.6,0.000
+273,"looks safe, old split",25,0.990,19.2,0.067
+273,"looks safe, old split",50,0.990,12.8,0.200
+273,"looks safe, old split",75,0.990,6.4,0.599
+273,"looks safe, old split",90,0.990,2.6,1.775
+273,"looks safe, new split",0,0.955,51.9,0.099
+273,"looks safe, new split",25,0.955,39.0,0.363
+273,"looks safe, new split",50,0.955,26.1,0.887
+273,"looks safe, new split",75,0.955,13.3,2.425
+273,"looks safe, new split",90,0.955,5.6,6.766
+273,proven safe,0,1.010,0.0,0
+273,proven safe,25,1.010,0.0,0
+273,proven safe,50,1.010,0.0,0
+273,proven safe,75,1.010,0.0,0
+273,proven safe,90,1.010,0.0,0
+274,"looks safe, old split",0,0.905,62.1,0.083
+274,"looks safe, old split",25,0.905,46.8,0.523
+274,"looks safe, old split",50,0.905,31.5,1.392
+274,"looks safe, old split",75,0.905,16.1,3.911
+274,"looks safe, old split",90,0.905,7.0,10.749
+274,"looks safe, new split",0,0.955,55.7,0.092
+274,"looks safe, new split",25,0.955,42.0,0.491
+274,"looks safe, new split",50,0.955,28.2,1.279
+274,"looks safe, new split",75,0.955,14.4,3.568
+274,"looks safe, new split",90,0.955,6.2,9.842
+274,proven safe,0,1.010,0.0,0
+274,proven safe,25,1.010,0.0,0
+274,proven safe,50,1.010,0.0,0
+274,proven safe,75,1.010,0.0,0
+274,proven safe,90,1.010,0.0,0
+275,"looks safe, old split",0,0.940,57.5,0.179
+275,"looks safe, old split",25,0.940,43.3,0.564
+275,"looks safe, old split",50,0.940,29.1,1.326
+275,"looks safe, old split",75,0.940,14.9,3.544
+275,"looks safe, old split",90,0.940,6.4,9.636
+275,"looks safe, new split",0,0.960,53.9,0.191
+275,"looks safe, new split",25,0.960,40.6,0.539
+275,"looks safe, new split",50,0.960,27.2,1.228
+275,"looks safe, new split",75,0.960,13.9,3.238
+275,"looks safe, new split",90,0.960,5.9,8.806
+275,proven safe,0,1.010,0.0,0
+275,proven safe,25,1.010,0.0,0
+275,proven safe,50,1.010,0.0,0
+275,proven safe,75,1.010,0.0,0
+275,proven safe,90,1.010,0.0,0
+276,"looks safe, old split",0,0.955,52.0,0.099
+276,"looks safe, old split",25,0.955,39.0,0.231
+276,"looks safe, old split",50,0.955,26.1,0.494
+276,"looks safe, old split",75,0.955,13.1,1.275
+276,"looks safe, old split",90,0.955,5.4,3.544
+276,"looks safe, new split",0,0.965,50.5,0.102
+276,"looks safe, new split",25,0.965,37.9,0.238
+276,"looks safe, new split",50,0.965,25.3,0.509
+276,"looks safe, new split",75,0.965,12.8,1.312
+276,"looks safe, new split",90,0.965,5.2,3.645
+276,proven safe,0,0.994,20.2,0.000
+276,proven safe,25,0.994,15.1,0.000
+276,proven safe,50,0.994,10.1,0.000
+276,proven safe,75,0.994,5.0,0.000
+276,proven safe,90,0.994,2.0,0.000
+277,"looks safe, old split",0,0.960,53.2,0.194
+277,"looks safe, old split",25,0.960,40.0,0.419
+277,"looks safe, old split",50,0.960,26.8,0.866
+277,"looks safe, old split",75,0.960,13.6,2.184
+277,"looks safe, old split",90,0.960,5.6,5.936
+277,"looks safe, new split",0,0.955,53.9,0.191
+277,"looks safe, new split",25,0.955,40.5,0.477
+277,"looks safe, new split",50,0.955,27.2,1.043
+277,"looks safe, new split",75,0.955,13.8,2.703
+277,"looks safe, new split",90,0.955,5.8,7.365
+277,proven safe,0,1.010,0.0,0
+277,proven safe,25,1.010,0.0,0
+277,proven safe,50,1.010,0.0,0
+277,proven safe,75,1.010,0.0,0
+277,proven safe,90,1.010,0.0,0
+278,"looks safe, old split",0,0.950,52.7,0.000
+278,"looks safe, old split",25,0.950,39.6,0.098
+278,"looks safe, old split",50,0.950,26.4,0.292
+278,"looks safe, old split",75,0.950,13.3,0.871
+278,"looks safe, old split",90,0.950,5.4,2.569
+278,"looks safe, new split",0,0.955,52.5,0.000
+278,"looks safe, new split",25,0.955,39.4,0.098
+278,"looks safe, new split",50,0.955,26.3,0.293
+278,"looks safe, new split",75,0.955,13.2,0.875
+278,"looks safe, new split",90,0.955,5.4,2.579
+278,proven safe,0,0.992,20.9,0.000
+278,proven safe,25,0.992,15.7,0.000
+278,proven safe,50,0.992,10.5,0.000
+278,proven safe,75,0.992,5.2,0.000
+278,proven safe,90,0.992,2.1,0.000
+279,"looks safe, old split",0,0.920,61.7,0.251
+279,"looks safe, old split",25,0.920,46.4,0.555
+279,"looks safe, old split",50,0.920,31.1,1.159
+279,"looks safe, old split",75,0.920,15.9,2.927
+279,"looks safe, old split",90,0.920,6.7,7.870
+279,"looks safe, new split",0,0.955,54.0,0.191
+279,"looks safe, new split",25,0.955,40.6,0.413
+279,"looks safe, new split",50,0.955,27.2,0.853
+279,"looks safe, new split",75,0.955,13.8,2.152
+279,"looks safe, new split",90,0.955,5.7,5.851
+279,proven safe,0,1.010,0.0,0
+279,proven safe,25,1.010,0.0,0
+279,proven safe,50,1.010,0.0,0
+279,proven safe,75,1.010,0.0,0
+279,proven safe,90,1.010,0.0,0
+280,"looks safe, old split",0,0.980,37.5,0.137
+280,"looks safe, old split",25,0.980,28.2,0.365
+280,"looks safe, old split",50,0.980,18.9,0.817
+280,"looks safe, old split",75,0.980,9.6,2.151
+280,"looks safe, old split",90,0.980,4.0,5.943
+280,"looks safe, new split",0,0.930,57.1,0.271
+280,"looks safe, new split",25,0.930,43.0,0.659
+280,"looks safe, new split",50,0.930,28.9,1.426
+280,"looks safe, new split",75,0.930,14.8,3.659
+280,"looks safe, new split",90,0.930,6.3,9.788
+280,proven safe,0,0.987,25.3,0.204
+280,proven safe,25,0.987,19.0,0.339
+280,proven safe,50,0.987,12.7,0.609
+280,proven safe,75,0.987,6.4,1.408
+280,proven safe,90,0.987,2.6,3.733
+281,"looks safe, old split",0,0.915,59.6,0.259
+281,"looks safe, old split",25,0.915,44.9,0.659
+281,"looks safe, old split",50,0.915,30.2,1.451
+281,"looks safe, old split",75,0.915,15.4,3.750
+281,"looks safe, old split",90,0.915,6.6,10.047
+281,"looks safe, new split",0,0.900,59.1,0.261
+281,"looks safe, new split",25,0.900,44.5,0.636
+281,"looks safe, new split",50,0.900,29.9,1.378
+281,"looks safe, new split",75,0.900,15.3,3.538
+281,"looks safe, new split",90,0.900,6.5,9.486
+281,proven safe,0,0.971,40.5,0.254
+281,proven safe,25,0.971,30.4,0.423
+281,proven safe,50,0.971,20.4,0.759
+281,proven safe,75,0.971,10.3,1.752
+281,proven safe,90,0.971,4.2,4.617
+282,"looks safe, old split",0,0.960,51.6,0.100
+282,"looks safe, old split",25,0.960,38.8,0.166
+282,"looks safe, old split",50,0.960,25.9,0.299
+282,"looks safe, old split",75,0.960,13.0,0.694
+282,"looks safe, old split",90,0.960,5.3,1.863
+282,"looks safe, new split",0,0.935,56.8,0.091
+282,"looks safe, new split",25,0.935,42.7,0.211
+282,"looks safe, new split",50,0.935,28.5,0.452
+282,"looks safe, new split",75,0.935,14.4,1.167
+282,"looks safe, new split",90,0.935,5.9,3.251
+282,proven safe,0,1.010,0.0,0
+282,proven safe,25,1.010,0.0,0
+282,proven safe,50,1.010,0.0,0
+282,proven safe,75,1.010,0.0,0
+282,proven safe,90,1.010,0.0,0
+283,"looks safe, old split",0,0.975,42.3,0.000
+283,"looks safe, old split",25,0.975,31.7,0.081
+283,"looks safe, old split",50,0.975,21.2,0.243
+283,"looks safe, old split",75,0.975,10.6,0.726
+283,"looks safe, old split",90,0.975,4.3,2.145
+283,"looks safe, new split",0,0.960,52.2,0.099
+283,"looks safe, new split",25,0.960,39.3,0.295
+283,"looks safe, new split",50,0.960,26.3,0.686
+283,"looks safe, new split",75,0.960,13.3,1.839
+283,"looks safe, new split",90,0.960,5.5,5.145
+283,proven safe,0,1.010,0.0,0
+283,proven safe,25,1.010,0.0,0
+283,proven safe,50,1.010,0.0,0
+283,proven safe,75,1.010,0.0,0
+283,proven safe,90,1.010,0.0,0
+284,"looks safe, old split",0,0.890,63.2,0.489
+284,"looks safe, old split",25,0.890,47.6,0.947
+284,"looks safe, old split",50,0.890,32.0,1.850
+284,"looks safe, old split",75,0.890,16.5,4.464
+284,"looks safe, old split",90,0.890,7.1,11.530
+284,"looks safe, new split",0,0.900,62.0,0.499
+284,"looks safe, new split",25,0.900,46.7,0.939
+284,"looks safe, new split",50,0.900,31.4,1.806
+284,"looks safe, new split",75,0.900,16.1,4.320
+284,"looks safe, new split",90,0.900,6.9,11.144
+284,proven safe,0,1.010,0.0,0
+284,proven safe,25,1.010,0.0,0
+284,proven safe,50,1.010,0.0,0
+284,proven safe,75,1.010,0.0,0
+284,proven safe,90,1.010,0.0,0
+285,"looks safe, old split",0,0.820,69.5,0.445
+285,"looks safe, old split",25,0.820,52.4,1.009
+285,"looks safe, old split",50,0.820,35.3,2.117
+285,"looks safe, old split",75,0.820,18.3,5.297
+285,"looks safe, old split",90,0.820,8.0,13.707
+285,"looks safe, new split",0,0.925,59.1,0.349
+285,"looks safe, new split",25,0.925,44.5,0.638
+285,"looks safe, new split",50,0.925,29.8,1.211
+285,"looks safe, new split",75,0.925,15.2,2.891
+285,"looks safe, new split",90,0.925,6.4,7.605
+285,proven safe,0,0.971,44.4,0.465
+285,proven safe,25,0.971,33.4,0.734
+285,proven safe,50,0.971,22.4,1.269
+285,proven safe,75,0.971,11.4,2.838
+285,proven safe,90,0.971,4.8,7.259
+286,"looks safe, old split",0,0.955,51.9,0.199
+286,"looks safe, old split",25,0.955,39.0,0.331
+286,"looks safe, old split",50,0.955,26.1,0.593
+286,"looks safe, old split",75,0.955,13.1,1.374
+286,"looks safe, old split",90,0.955,5.4,3.643
+286,"looks safe, new split",0,0.950,53.7,0.192
+286,"looks safe, new split",25,0.950,40.3,0.352
+286,"looks safe, new split",50,0.950,27.0,0.669
+286,"looks safe, new split",75,0.950,13.6,1.610
+286,"looks safe, new split",90,0.950,5.6,4.328
+286,proven safe,0,0.983,37.0,0.139
+286,proven safe,25,0.983,27.7,0.232
+286,proven safe,50,0.983,18.5,0.417
+286,proven safe,75,0.983,9.3,0.968
+286,proven safe,90,0.983,3.8,2.585
+287,"looks safe, old split",0,0.950,53.3,0.000
+287,"looks safe, old split",25,0.950,40.0,0.128
+287,"looks safe, old split",50,0.950,26.8,0.384
+287,"looks safe, old split",75,0.950,13.5,1.144
+287,"looks safe, old split",90,0.950,5.5,3.355
+287,"looks safe, new split",0,0.940,55.6,0.000
+287,"looks safe, new split",25,0.940,41.8,0.185
+287,"looks safe, new split",50,0.940,28.0,0.551
+287,"looks safe, new split",75,0.940,14.1,1.636
+287,"looks safe, new split",90,0.940,5.8,4.754
+287,proven safe,0,0.971,44.2,0.000
+287,proven safe,25,0.971,33.2,0.116
+287,proven safe,50,0.971,22.2,0.348
+287,proven safe,75,0.971,11.2,1.037
+287,proven safe,90,0.971,4.6,3.047
+288,"looks safe, old split",0,0.915,60.8,0.424
+288,"looks safe, old split",25,0.915,45.9,1.012
+288,"looks safe, old split",50,0.915,30.9,2.167
+288,"looks safe, old split",75,0.915,16.0,5.475
+288,"looks safe, old split",90,0.915,7.1,14.181
+288,"looks safe, new split",0,0.915,60.7,0.424
+288,"looks safe, new split",25,0.915,45.8,1.013
+288,"looks safe, new split",50,0.915,30.9,2.168
+288,"looks safe, new split",75,0.915,16.0,5.479
+288,"looks safe, new split",90,0.915,7.0,14.192
+288,proven safe,0,0.985,35.6,0.145
+288,proven safe,25,0.985,26.7,0.289
+288,proven safe,50,0.985,17.9,0.577
+288,proven safe,75,0.985,9.0,1.431
+288,proven safe,90,0.985,3.7,3.905
+289,"looks safe, old split",0,0.950,51.7,0.000
+289,"looks safe, old split",25,0.950,38.8,0.166
+289,"looks safe, old split",50,0.950,26.0,0.498
+289,"looks safe, old split",75,0.950,13.1,1.478
+289,"looks safe, old split",90,0.950,5.4,4.306
+289,"looks safe, new split",0,0.950,51.9,0.000
+289,"looks safe, new split",25,0.950,39.0,0.166
+289,"looks safe, new split",50,0.950,26.1,0.495
+289,"looks safe, new split",75,0.950,13.2,1.471
+289,"looks safe, new split",90,0.950,5.4,4.286
+289,proven safe,0,1.010,0.0,0
+289,proven safe,25,1.010,0.0,0
+289,proven safe,50,1.010,0.0,0
+289,proven safe,75,1.010,0.0,0
+289,proven safe,90,1.010,0.0,0
+290,"looks safe, old split",0,0.955,50.8,0.101
+290,"looks safe, old split",25,0.955,38.2,0.236
+290,"looks safe, old split",50,0.955,25.5,0.505
+290,"looks safe, old split",75,0.955,12.9,1.301
+290,"looks safe, old split",90,0.955,5.3,3.617
+290,"looks safe, new split",0,0.950,52.4,0.098
+290,"looks safe, new split",25,0.950,39.4,0.262
+290,"looks safe, new split",50,0.950,26.3,0.587
+290,"looks safe, new split",75,0.950,13.3,1.549
+290,"looks safe, new split",90,0.950,5.5,4.327
+290,proven safe,0,1.010,0.0,0
+290,proven safe,25,1.010,0.0,0
+290,proven safe,50,1.010,0.0,0
+290,proven safe,75,1.010,0.0,0
+290,proven safe,90,1.010,0.0,0
+291,"looks safe, old split",0,0.895,63.6,0.081
+291,"looks safe, old split",25,0.895,47.8,0.405
+291,"looks safe, old split",50,0.895,32.1,1.045
+291,"looks safe, old split",75,0.895,16.4,2.918
+291,"looks safe, old split",90,0.895,6.9,8.134
+291,"looks safe, new split",0,0.955,52.4,0.098
+291,"looks safe, new split",25,0.955,39.4,0.197
+291,"looks safe, new split",50,0.955,26.3,0.393
+291,"looks safe, new split",75,0.955,13.2,0.976
+291,"looks safe, new split",90,0.955,5.4,2.685
+291,proven safe,0,0.983,37.0,0.000
+291,proven safe,25,0.983,27.8,0.046
+291,proven safe,50,0.983,18.6,0.139
+291,proven safe,75,0.983,9.3,0.416
+291,proven safe,90,0.983,3.8,1.238
+292,"looks safe, old split",0,0.925,59.0,0.175
+292,"looks safe, old split",25,0.925,44.4,0.493
+292,"looks safe, old split",50,0.925,29.8,1.124
+292,"looks safe, old split",75,0.925,15.2,2.969
+292,"looks safe, old split",90,0.925,6.4,8.112
+292,"looks safe, new split",0,0.935,55.2,0.093
+292,"looks safe, new split",25,0.935,41.5,0.279
+292,"looks safe, new split",50,0.935,27.8,0.648
+292,"looks safe, new split",75,0.935,14.0,1.740
+292,"looks safe, new split",90,0.935,5.8,4.876
+292,proven safe,0,1.010,0.0,0
+292,proven safe,25,1.010,0.0,0
+292,proven safe,50,1.010,0.0,0
+292,proven safe,75,1.010,0.0,0
+292,proven safe,90,1.010,0.0,0
+293,"looks safe, old split",0,0.965,50.7,0.000
+293,"looks safe, old split",25,0.965,38.1,0.135
+293,"looks safe, old split",50,0.965,25.4,0.404
+293,"looks safe, old split",75,0.965,12.8,1.204
+293,"looks safe, old split",90,0.965,5.3,3.526
+293,"looks safe, new split",0,0.985,34.9,0.000
+293,"looks safe, new split",25,0.985,26.2,0.049
+293,"looks safe, new split",50,0.985,17.5,0.147
+293,"looks safe, new split",75,0.985,8.8,0.440
+293,"looks safe, new split",90,0.985,3.5,1.308
+293,proven safe,0,1.010,0.0,0
+293,proven safe,25,1.010,0.0,0
+293,proven safe,50,1.010,0.0,0
+293,proven safe,75,1.010,0.0,0
+293,proven safe,90,1.010,0.0,0
+294,"looks safe, old split",0,0.945,53.0,0.195
+294,"looks safe, old split",25,0.945,39.8,0.389
+294,"looks safe, old split",50,0.945,26.6,0.774
+294,"looks safe, old split",75,0.945,13.5,1.914
+294,"looks safe, old split",90,0.945,5.6,5.180
+294,"looks safe, new split",0,0.950,52.0,0.198
+294,"looks safe, new split",25,0.950,39.1,0.363
+294,"looks safe, new split",50,0.950,26.1,0.690
+294,"looks safe, new split",75,0.950,13.2,1.660
+294,"looks safe, new split",90,0.950,5.4,4.459
+294,proven safe,0,0.978,41.1,0.125
+294,proven safe,25,0.978,30.9,0.209
+294,proven safe,50,0.978,20.6,0.375
+294,proven safe,75,0.978,10.4,0.872
+294,proven safe,90,0.978,4.2,2.331
+295,"looks safe, old split",0,0.920,60.7,0.254
+295,"looks safe, old split",25,0.920,45.7,0.648
+295,"looks safe, old split",50,0.920,30.7,1.425
+295,"looks safe, old split",75,0.920,15.7,3.686
+295,"looks safe, old split",90,0.920,6.7,9.885
+295,"looks safe, new split",0,0.975,49.3,0.105
+295,"looks safe, new split",25,0.975,37.0,0.348
+295,"looks safe, new split",50,0.975,24.8,0.831
+295,"looks safe, new split",75,0.975,12.6,2.252
+295,"looks safe, new split",90,0.975,5.2,6.281
+295,proven safe,0,1.010,0.0,0
+295,proven safe,25,1.010,0.0,0
+295,proven safe,50,1.010,0.0,0
+295,proven safe,75,1.010,0.0,0
+295,proven safe,90,1.010,0.0,0
+296,"looks safe, old split",0,0.915,59.8,0.086
+296,"looks safe, old split",25,0.915,45.0,0.343
+296,"looks safe, old split",50,0.915,30.1,0.854
+296,"looks safe, old split",75,0.915,15.3,2.355
+296,"looks safe, old split",90,0.915,6.4,6.597
+296,"looks safe, new split",0,0.975,40.6,0.000
+296,"looks safe, new split",25,0.975,30.4,0.085
+296,"looks safe, new split",50,0.975,20.3,0.253
+296,"looks safe, new split",75,0.975,10.2,0.756
+296,"looks safe, new split",90,0.975,4.1,2.233
+296,proven safe,0,1.010,0.0,0
+296,proven safe,25,1.010,0.0,0
+296,proven safe,50,1.010,0.0,0
+296,proven safe,75,1.010,0.0,0
+296,proven safe,90,1.010,0.0,0
+297,"looks safe, old split",0,0.895,63.0,0.327
+297,"looks safe, old split",25,0.895,47.5,0.759
+297,"looks safe, old split",50,0.895,31.9,1.613
+297,"looks safe, old split",75,0.895,16.4,4.088
+297,"looks safe, old split",90,0.895,7.0,10.819
+297,"looks safe, new split",0,0.920,60.3,0.342
+297,"looks safe, new split",25,0.920,45.4,0.737
+297,"looks safe, new split",50,0.920,30.5,1.519
+297,"looks safe, new split",75,0.920,15.6,3.792
+297,"looks safe, new split",90,0.920,6.7,10.023
+297,proven safe,0,0.968,48.1,0.107
+297,proven safe,25,0.968,36.1,0.285
+297,proven safe,50,0.968,24.2,0.639
+297,proven safe,75,0.968,12.2,1.686
+297,proven safe,90,0.968,5.0,4.699
+298,"looks safe, old split",0,0.925,58.7,0.263
+298,"looks safe, old split",25,0.925,44.2,0.640
+298,"looks safe, old split",50,0.925,29.7,1.386
+298,"looks safe, old split",75,0.925,15.2,3.559
+298,"looks safe, old split",90,0.925,6.5,9.539
+298,"looks safe, new split",0,0.845,67.8,0.303
+298,"looks safe, new split",25,0.845,51.2,0.905
+298,"looks safe, new split",50,0.845,34.5,2.086
+298,"looks safe, new split",75,0.845,17.9,5.468
+298,"looks safe, new split",90,0.845,7.9,14.342
+298,proven safe,0,0.945,54.4,0.284
+298,proven safe,25,0.945,40.9,0.566
+298,proven safe,50,0.945,27.4,1.125
+298,proven safe,75,0.945,14.0,2.765
+298,proven safe,90,0.945,5.9,7.375
+299,"looks safe, old split",0,0.960,50.2,0.308
+299,"looks safe, old split",25,0.960,37.7,0.513
+299,"looks safe, old split",50,0.960,25.2,0.919
+299,"looks safe, old split",75,0.960,12.8,2.119
+299,"looks safe, old split",90,0.960,5.3,5.550
+299,"looks safe, new split",0,0.955,50.1,0.309
+299,"looks safe, new split",25,0.955,37.6,0.514
+299,"looks safe, new split",50,0.955,25.2,0.921
+299,"looks safe, new split",75,0.955,12.8,2.123
+299,"looks safe, new split",90,0.955,5.3,5.561
+299,proven safe,0,0.974,44.6,0.231
+299,proven safe,25,0.974,33.5,0.462
+299,proven safe,50,0.974,22.4,0.920
+299,proven safe,75,0.974,11.4,2.268
+299,proven safe,90,0.974,4.7,6.100
