@@ -75,12 +75,12 @@ details{margin-top:40px;border-top:2px solid var(--ink);padding-top:12px}summary
 <ul><li><b>Data:</b> 18,557 artists from Spotify daily charts, 2019 to 2026. <a href="https://www.wikidata.org">Wikidata</a> lists a Spotify ID for 6,469 of them, and only those could be scored. The rest may be harder.</li>
 <li><b>Fair test:</b> the model learned from 3,234 artists, set its confidence line on 1,296 and was scored on 1,939 others. It never saw a Spotify ID.</li>
 <li><b>“Half are missing”</b> is a simulation. Each artist is tested twice, once with the right answer removed. The real share is unknown.</li>
-<li><b>Range:</b> the 1.3 in 100 could plausibly be 0.8 to 2.0.</li>
+<li><b>Range:</b> the 1.3 in 100 could plausibly be 0.8 to 2.1.</li>
 <li><b>The answer key has mistakes too.</b> In 4 of the 16 wrong links, the computer's choice looked reasonable. For the band Novelbright, the key pointed to one member. I left the score unchanged.</li>
 <li><b>One correction:</b> after the first test I removed seven categories that had been counted as music by mistake, such as “model” and “record label”, then reran everything. The number of wrong links stayed at 16.</li>
 <li><b>Proof:</b> the new rule uses an exact test from <a href="https://arxiv.org/abs/2110.01052">Learn then Test</a>, with a 10% chance of being wrong. I wrote the plan before running it. The 100 tests reuse the same artists in different splits, so they overlap.</li>
 <li><b>When it breaks:</b> the line was set with half the artists missing. If three quarters are missing, the first rule keeps the limit 13 times in 100 and the new one 74.</li>
-<li><b>What others do:</b> <a href="https://research.atspotify.com/2023/11/which-witch-artist-name-disambiguation-and-catalog-curation-using-audio-and-metadata">Spotify</a> also compares how the music sounds, and sends hard cases to people. This test uses no audio.</li>
+<li><b>What others do:</b> <a href="https://research.atspotify.com/2023/11/which-witch-artist-name-disambiguation-and-catalog-curation-using-audio-and-metadata">Spotify researchers</a> (2023) tested using how the music sounds as well as the metadata, with experts checking hard cases. This test uses no audio.</li>
 <li><b>Model:</b> a small logistic regression written without a machine learning library. This isn't any streaming service's system.</li></ul></details>
 </main>
 <script>

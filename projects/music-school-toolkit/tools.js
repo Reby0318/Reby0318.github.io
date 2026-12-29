@@ -9,7 +9,7 @@ var Tools = (function () {
   const median = a => { if (!a.length) return null; const s = [...a].sort((x, y) => x - y), m = s.length >> 1; return s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2; };
   const group = (rows, key) => rows.reduce((m, r) => { const k = key(r); (m[k] = m[k] || []).push(r); return m; }, {});
 
-  // The school's published rules, from newmozartschool.com.
+  // The sample school's rules, based on one real school's published policy.
   const RULES = { trialHoldHours: 48, makeupsPerYear: 2, noticeDays: 30, noticeBy: 7 };
   // Warning signs and their weights. These are starting guesses: the look-back test shows whether they work on real records.
   const SIGNS = [

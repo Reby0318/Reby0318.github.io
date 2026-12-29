@@ -34,12 +34,12 @@ const views = {
     const fee = r.reduce((a, s) => a + (+s.monthly_fee || 0), 0), box = (go, n, words) => `<button data-go="${go}"><strong>${n}</strong><span>${words}</span></button>`;
     return `<h2>What needs attention today</h2><p>Four lists the office can act on. Choose one to see who and why.</p>
     <div class="k">${box("keep", r.length, `${r.length === 1 ? "student" : "students"} to check in with. They pay $${fee.toLocaleString()} a month.`)}${box("trials", f.length, `${f.length === 1 ? "family" : "families"} to call after a trial lesson`)}${box("makeups", m.matches.length, `${m.matches.length === 1 ? "make-up" : "make-ups"} that can be booked now`)}${box("times", b.length, `${b.length === 1 ? "time" : "times"} families want more of`)}</div>
-    <h3>Call first</h3>${table(["Who", "Why", "What to do"], [...f.filter(t => t.held).map(t => [`<b>${esc(t.id)}</b>`, `Trial ${t.days === 0 ? "today" : times(t.days, "day") + " ago"}. The time is still held.`, "Call before the 48-hour hold ends"]), ...r.slice(0, 5).map(s => [`<b>${esc(s.id)}</b>, ${esc(s.instrument)}`, esc(s.why.join(". ")), "Ask the teacher, then call the family"])])}
+    <h3>Call first</h3>${table(["Who", "Why", "What to do"], [...f.filter(t => t.held).map(t => [`<b>${esc(t.id)}</b>`, `Trial ${t.days === 0 ? "today" : times(t.days, "day") + " ago"}. The time is still held.`, "Call before the school's 48-hour hold ends"]), ...r.slice(0, 5).map(s => [`<b>${esc(s.id)}</b>, ${esc(s.instrument)}`, esc(s.why.join(". ")), "Ask the teacher, then call the family"])])}
     <button class="b" onclick="print()">Print this page</button>`;
   },
   keep() {
     const r = risk(), b = T.lookBack(rowsOf("students"), rowsOf("lessons"), today()), k = T.stay(rowsOf("students"), today());
-    return `<h2>${times(r.length, "student")} may be about to leave</h2><p>Families must give notice by the 7th, so a call before then has the best chance to help. This list is a reason to be kind and curious, never a judgment of a student or teacher.</p>
+    return `<h2>${times(r.length, "student")} may be about to leave</h2><p>Under this school's rules, families must give notice by the 7th, so a call before then has the best chance to help. This list is a reason to be kind and curious, never a judgment of a student or teacher.</p>
     ${table(["Student", "Warning signs", "Last came", "Monthly fee"], r.map(s => [`<b>${esc(s.id)}</b>, ${esc(s.instrument)}`, esc(s.why.join(". ")), nice(s.last), "$" + esc(s.monthly_fee)]))}
     <h3>Can you trust this list?</h3><p>The page goes back month by month, uses only what was known then, and checks who left within 60 days.</p>
     ${bar("Students on the list who left", b.rateFlagged, pc(b.rateFlagged))}${bar("Other students who left", b.rateQuiet, pc(b.rateQuiet))}${bar("Leavers the list caught", b.caught, pc(b.caught))}
@@ -66,7 +66,7 @@ const views = {
     ${table(["Student", "Opening", "Teacher", "Must be used by"], m.matches.map(x => [`<b>${esc(x.need.student)}</b>, ${esc(x.need.instrument)}`, `${T.weekday(x.opening.date)} ${nice(x.opening.date)}, ${clock(x.opening.time)}`, esc(x.opening.teacher) + (x.opening.teacher === x.need.teacher ? "" : " (different teacher)"), nice(x.need.expires)]))}
     <p style="margin-top:14px">These are suggestions. The teacher and the office still approve each one.</p>
     <h3>No opening fits yet</h3>${table(["Student", "Can come", "Must be used by"], m.unmatched.map(n => [`<b>${esc(n.student)}</b>, ${esc(n.instrument)}`, esc(n.can), nice(n.expires)]))}
-    ${m.overLimit.length ? `<h3>Already used two make-ups this year</h3><p>${m.overLimit.map(n => esc(n.student)).join(", ")}. A teacher may still approve one.</p>` : ""}`;
+    ${m.overLimit.length ? `<h3>Already used the school's two make-ups this year</h3><p>${m.overLimit.map(n => esc(n.student)).join(", ")}. A teacher may still approve one.</p>` : ""}`;
   },
   files() {
     return `<h2>Use the school's own files</h2><p>Choose CSV files exported from a spreadsheet. They're read inside this page, never uploaded, and forgotten when you close it. Use student numbers instead of names, and get the school's approval first.</p>

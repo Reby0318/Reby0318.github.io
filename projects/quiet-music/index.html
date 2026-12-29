@@ -18,8 +18,8 @@ const width = l => Math.max(4, 100 * 2 ** ((l + 14) / 10));
 function show(name, lufs, peak, real) {
   const p = Loudness.play(lufs, peak), d = p.short.toFixed(1).replace(".0", "");
   $("name").textContent = name; $("pop").style.width = "100%"; $("mine").style.width = width(p.level) + "%";
-  $("say").innerHTML = p.short >= .5 ? `It plays <b>${d} dB quieter</b> than the pop song before it, so it sounds about <b>${Math.round(width(p.level))}% as loud</b>. Spotify can't turn it up more: its loudest moment is already near the limit.` : p.gain < -.5 ? `Spotify turns it <b>down ${(-p.gain).toFixed(1).replace(".0", "")} dB</b>. Making it this loud gained nothing.` : `It plays <b>as loud as the pop song</b>. Nothing to fix.`;
-  $("note").textContent = `${real ? "Measured" : "Example numbers, not a real recording"}: loudness ${lufs.toFixed(1)} LUFS, loudest peak ${peak.toFixed(1)} dB. Bar length shows how loud it sounds, using the rule of thumb that 10 dB less sounds half as loud. Single tracks on Spotify's normal setting.${real ? " Your file stayed on this computer." : ""}`;
+  $("say").innerHTML = p.short >= .5 ? `It plays <b>${d} dB quieter</b> than the pop song before it, so it sounds about <b>${Math.round(width(p.level))}% as loud</b>. Spotify can't turn it up more: its highest peak is already near the limit.` : p.gain < -.5 ? `Spotify turns it <b>down ${(-p.gain).toFixed(1).replace(".0", "")} dB</b>. Making it this loud gained nothing.` : `It plays <b>as loud as the pop song</b>. Nothing to fix.`;
+  $("note").textContent = `${real ? "Measured" : "Example numbers, not a real recording"}: loudness ${lufs.toFixed(1)} LUFS, loudest peak ${peak.toFixed(1)} dB. Bar length shows how loud it sounds, using the rule of thumb that 10 dB less sounds half as loud. Single tracks on Spotify's Normal setting; the Loud setting, album playback and the web player differ.${real ? " Your file stayed on this computer." : ""}`;
 }
 const press = b => document.querySelectorAll("[data-e]").forEach(x => x.setAttribute("aria-pressed", x === b));
 document.querySelectorAll("[data-e]").forEach(b => b.onclick = () => { press(b); show(...E[b.dataset.e]); });

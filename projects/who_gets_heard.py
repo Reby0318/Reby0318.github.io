@@ -8,7 +8,7 @@ import collections, csv, json, pathlib, re, sys, time, urllib.error, urllib.pars
 HERE = pathlib.Path(__file__).parent / "data"
 RAW, PEOPLE = HERE / "raw/nyphil.json", HERE / "composers.csv"
 SOURCE = "https://raw.githubusercontent.com/nyphilarchive/PerformanceHistory/main/Programs/json/complete.json"
-AGENT = {"User-Agent": "MusicDataStudy/0.1"}
+AGENT = {"User-Agent": "MusicDataStudy/0.1 ( https://github.com/Reby0318 )"}
 
 
 # The archive leaves out most accents. These spellings are the ones Wikidata knows.

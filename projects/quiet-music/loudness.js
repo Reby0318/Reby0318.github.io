@@ -1,4 +1,5 @@
-// Measures loudness (ITU-R BS.1770: K-weighting and gating) and true peak, then applies Spotify's published playback rule.
+// Measures loudness (ITU-R BS.1770-6: K-weighting and gating) and true peak, then applies Spotify's published playback rule.
+// True peak uses 4x oversampling with its own interpolation filter, not the ITU example filter, and has not yet been checked against EBU Tech 3341's test signals.
 const Loudness = {
   TARGET: -14, CEILING: -1,
   filter(x, b0, b1, b2, a1, a2) { const y = new Float32Array(x.length); let x1 = 0, x2 = 0, y1 = 0, y2 = 0; for (let i = 0; i < x.length; i++) { const v = b0 * x[i] + b1 * x1 + b2 * x2 - a1 * y1 - a2 * y2; x2 = x1; x1 = x[i]; y2 = y1; y1 = v; y[i] = v; } return y; },

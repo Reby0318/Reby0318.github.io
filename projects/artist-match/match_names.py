@@ -1,6 +1,6 @@
 """Artist Match. When can a computer link an artist to a database by itself, and when should a person check?
 
-Two artists can share a name. Link the wrong one and the credits, and possibly the money, go to a stranger.
+Two artists can share a name. Link the wrong one and the credits and listeners go to a stranger.
 A small model scores every possible match, plus "none of these". It learns from half the artists, picks its confidence rule
 on a fifth, and is scored once on the rest. Spotify IDs are the answer key; the model never sees them.
 Run: python3 projects/match_names.py (seconds, no installs). Add "repeat" to redo it on 20 other splits (about a minute). collect_names.py gathers the data.

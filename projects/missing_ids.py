@@ -20,7 +20,7 @@ def count(entity, query):
     for wait in (1.1, 2, 3, 4, 5, 6, 8, 10, 15, 20, 30):  # one request a second is the limit; wait longer when the server is busy
         time.sleep(wait)
         try:
-            request = urllib.request.Request(url, headers={"User-Agent": "MusicDataStudy/0.1"})
+            request = urllib.request.Request(url, headers={"User-Agent": "MusicDataStudy/0.1 ( https://github.com/Reby0318 )"})
             return json.load(urllib.request.urlopen(request, timeout=20))["count"]
         except (urllib.error.URLError, TimeoutError):
             continue
