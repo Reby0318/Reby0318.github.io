@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Rebecca Wu — Business decisions, tested with data</title>
-<meta name="description" content="Rebecca Wu is a classically trained musician and MBA candidate who tests business decisions against real data. Nine projects in business strategy, data, AI testing and operations, with charts you can try.">
+<meta name="description" content="Rebecca Wu is a classically trained musician and MBA candidate who tests business decisions against real data. Ten projects in business strategy, data, AI testing and operations, with charts you can try.">
 <meta property="og:title" content="Rebecca Wu — Business decisions, tested with data">
 <meta property="og:description" content="A classically trained musician and MBA candidate who tests business decisions against real data.">
 <meta property="og:type" content="website">
@@ -147,6 +147,17 @@ iframe.short{height:600px}@media(max-width:560px){iframe.short{height:870px}}
     </figure>
   <dl class="story"><div><dt>Why</dt><dd>The fastest-growing music markets are outside the US and Europe.</dd></div><div><dt>What</dt><dd>A study of local and imported music on Spotify charts in 72 markets.</dd></div><div><dt>How</dt><dd>I rebuilt seven years of daily charts, inferred each song's home market and checked it against a second source.</dd></div><div><dt>Purpose</dt><dd>To show where imported catalog still has room.</dd></div><div><dt>Insight</dt><dd>Local music's share is rising in 55 of 72 markets, and in Latin America it went from 34.7% to 68.3%.</dd></div><div><dt>Takeaway</dt><dd>Price the trend, not just today's share.</dd></div></dl><p class="limit"><strong>Limit:</strong> Charts cover only the top 200 songs. The home-market method matched the second source for 61% of all artists checked, and 83% of those it could place.</p>
   <div class="lk"><a href="https://reby0318.github.io/global-repertoire-shift/">Project site</a><a href="https://github.com/Reby0318/global-repertoire-shift/blob/main/paper/Global-Repertoire-Shift.md">Full paper</a><a href="https://github.com/Reby0318/global-repertoire-shift">Code and data</a></div>
+</div></article>
+
+<article class="case" id="orchestra-reserves"><div class="w">
+  <div class="top"><div><span>Orchestra Reserves · IRS filings from US orchestras, 2018–2025</span>
+    <h2>The savings cushion orchestras built during the pandemic is shrinking.</h2></div><p class="big"><b data-n="4.8">4.8</b>months of bills the typical orchestra could pay in 2024 with no new money, down from 6.8 in 2022</p></div>
+  <figure data-c="reserves">
+      <figcaption><b>Months of spendable money</b>Typical (median) orchestra, the same 239 each year, all spending under $5 million</figcaption>
+      <svg viewBox="0 0 560 290" role="img" aria-label="Median months of spendable money: 2.6 in 2018, 2.5 in 2019, 6.8 in 2022, 5.5 in 2023, 4.8 in 2024. No data for 2020 and 2021."><line class="grid" x1="8" x2="552" y1="254" y2="254"/><g><title>2018: 2.6 months</title><rect class="hit" x="8.0" y="20" width="77.7" height="234"/><rect class="bar" x="19.0" y="181.2" width="55" height="72.8" rx="3"/></g><text class="ax" x="46.8" y="173.2" text-anchor="middle">2.6</text><text class="ax" x="46.8" y="278" text-anchor="middle">2018</text><g><title>2019: 2.5 months</title><rect class="hit" x="85.7" y="20" width="77.7" height="234"/><rect class="bar" x="96.7" y="184.0" width="55" height="70.0" rx="3"/></g><text class="ax" x="124.5" y="176.0" text-anchor="middle">2.5</text><text class="ax" x="124.5" y="278" text-anchor="middle">2019</text><text class="ax" x="202.2" y="244" text-anchor="middle">no data</text><text class="ax" x="202.2" y="278" text-anchor="middle">2020</text><text class="ax" x="279.9" y="244" text-anchor="middle">no data</text><text class="ax" x="279.9" y="278" text-anchor="middle">2021</text><g><title>2022: 6.8 months</title><rect class="hit" x="318.8" y="20" width="77.7" height="234"/><rect class="bar" x="329.8" y="63.6" width="55" height="190.4" rx="3"/></g><text class="ax" x="357.6" y="55.6" text-anchor="middle">6.8</text><text class="ax" x="357.6" y="278" text-anchor="middle">2022</text><g><title>2023: 5.5 months</title><rect class="hit" x="396.5" y="20" width="77.7" height="234"/><rect class="bar" x="407.5" y="100.0" width="55" height="154.0" rx="3"/></g><text class="ax" x="435.3" y="92.0" text-anchor="middle">5.5</text><text class="ax" x="435.3" y="278" text-anchor="middle">2023</text><g><title>2024: 4.8 months</title><rect class="hit" x="474.2" y="20" width="77.7" height="234"/><rect class="bar" x="485.2" y="119.6" width="55" height="134.4" rx="3"/></g><text class="ax" x="513.0" y="111.6" text-anchor="middle">4.8</text><text class="ax" x="513.0" y="278" text-anchor="middle">2024</text></svg>
+    </figure>
+  <dl class="story"><div><dt>Why</dt><dd>An orchestra can look wealthy and still run short, because much of its money is tied up in buildings or gifts with conditions.</dd></div><div><dt>What</dt><dd>A measure of how many months 366 US orchestras could pay their bills with no new money.</dd></div><div><dt>How</dt><dd>I used eight years of public IRS tax data, tried four ways of measuring, and simulated a fall in gifts.</dd></div><div><dt>Purpose</dt><dd>To give boards and funders one number to watch.</dd></div><div><dt>Insight</dt><dd>The typical cushion rose from 2.5 months in 2019 to 6.8 in 2022, then fell to 4.8. In 2024, 57% lost money.</dd></div><div><dt>Takeaway</dt><dd>Track spendable months, not total assets, and set a floor before money runs low.</dd></div></dl><p class="limit"><strong>Limit:</strong> This isn't a forecast. Orchestras that already closed are partly missing, and money kept in a separate foundation isn't counted. Counting only cash gives a lower figure.</p>
+  <div class="lk"><a href="https://reby0318.github.io/orchestra-reserves/">Live dashboard and calculator</a><a href="https://github.com/Reby0318/orchestra-reserves/blob/main/outputs/ORCHESTRA_RESERVES_REPORT.md">Report</a><a href="https://github.com/Reby0318/orchestra-reserves">Code and data</a></div>
 </div></article>
 
 <article class="case" id="artist-match"><div class="w">
@@ -365,6 +376,19 @@ function colsChart(plot, w, rows, vals, max, every) { // rows: [name, tip, highl
 let last = innerWidth; addEventListener("resize", () => { if (innerWidth !== last) { last = innerWidth; redraw.forEach(f => f()); } });
 // Big numbers count up once
 for (const b of document.querySelectorAll("[data-n]")) { const full = b.dataset.n, m = full.match(/^[\d.]+/)[0], d = (m.split(".")[1] || "").length; if (!calm) seen(b, () => mover(v => { b.textContent = v[0].toFixed(d) + full.slice(m.length); })([+m], 1200)); }
+// Orchestra reserves: the same orchestras each year. The IRS files have no usable 2020 or 2021
+{
+  const D = [["2018",2.6,107,53],["2019",2.5,110,54],["2022",6.8,65,23],["2023",5.5,160,32],["2024",4.8,137,37]], N = 239, years = ["2018", "2019", "2020", "2021", "2022", "2023", "2024"];
+  const p = panel("reserves", tabs(["Months of money", "Lost money"])); let g = 0;
+  const go = mover(v => {
+    const w = p.w(), h = 330, s = w / 7, max = g ? 80 : 8, Y = a => h - 34 - a / max * (h - 74);
+    p.plot.innerHTML = svg(w, h, line(0, h - 34, w, h - 34) + years.map((y, i) => { const j = D.findIndex(d => d[0] === y), x = i * s + s / 2; if (j < 0) return (y === "2020" ? text(x + s / 2, h - 46, "no data", "middle") : "") + text(x, h - 12, y, "middle");
+      const d = D[j], tip = g ? `${y}: ${d[2]} of ${N} orchestras lost money` : `${y}: ${d[1]} months. ${d[3]}% had under 3 months`;
+      return `<g data-tip="${esc(tip)}"><rect x="${i * s}" y="0" width="${s}" height="${h - 34}" fill="transparent"/><rect class="${j === 4 ? "h" : "m"}" x="${i * s + s * .14}" y="${Y(v[j])}" width="${s * .72}" height="${Math.max(1.5, h - 34 - Y(v[j]))}" rx="3"/>${text(x, Y(v[j]) - 9, g ? Math.round(v[j]) + "%" : v[j].toFixed(1), "middle", "v")}</g>` + text(x, h - 12, y, "middle"); }).join(""), D.map(d => g ? `${d[0]}: ${d[2]} of ${N} lost money` : `${d[0]}: ${d[1]} months`).join(". "));
+  });
+  const show = (i, ms) => { g = i; p.cap(g ? "Orchestras that spent more than they took in" : "Months of spendable money", (g ? "Share of the same " : "Typical (median) orchestra, the same ") + N + (g ? " orchestras, all spending under $5 million" : " each year, all spending under $5 million")); go.reset(); go(D.map(d => g ? 100 * d[2] / N : d[1]), ms); };
+  onTab(p.box, i => show(i, 900)); show(0, 0); seen(p.fig, () => show(g, 1200)); redraw.push(go.again);
+}
 // Opening: dots that rearrange into one result per project
 {
   const S = [
@@ -374,6 +398,7 @@ for (const b of document.querySelectorAll("[data-n]")) { const full = b.dataset.
     ["Artist names", "artist-match", [["Most famous", 12, 100], ["With a person", 1, 100]], "With half the artists missing, linking to the most famous one is wrong <b>12 of 100</b> times.", "one link out of 100", "went to the wrong artist"],
     ["Song codes", "missing-ids", [["Chinese", 5, 100], ["English", 29, 100], ["Japanese", 58, 100]], "Of every 100 Chinese-language songs, only <b>5</b> carry the code that helps pay writers.", "one song out of 100", "has the code"],
     ["Orchestra", "who-gets-heard", [["2010s", 2, 100], ["2020s", 10, 100]], "Of every 100 pieces one orchestra plays, <b>10</b> are now by women. It was 2.", "one piece of music out of 100", "written by a woman"],
+    ["Reserves", "orchestra-reserves", [["2022", 27, 100], ["2024", 57, 100]], "Of every 100 small and mid-size orchestras, <b>57</b> lost money in 2024. In 2022 it was 27.", "one orchestra out of 100", "lost money that year"],
     ["Complaints", "complaints", [["Simple program", 62, 100], ["AI", 80, 100]], "AI sent <b>80 of 100</b> complaints to the team the customer chose.", "one complaint out of 100", "matched the customer's choice"]];
   $("#stage").hidden = false;
   const cv = $("#dots"), cx = cv.getContext("2d"), dots = Array.from({ length: 300 }, () => ({ x: 0, y: 0, r: 0, c: 0, vx: 0, vy: 0, tx: 0, ty: 0, tr: 0, tc: 0 }));
