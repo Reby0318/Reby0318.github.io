@@ -398,15 +398,18 @@ for (const b of document.querySelectorAll("[data-n]")) { const full = b.dataset.
     ["Artist names", "artist-match", [["Most famous", 12, 100], ["With a person", 1, 100]], "With half the artists missing, linking to the most famous one is wrong <b>12 of 100</b> times.", "one link out of 100", "went to the wrong artist"],
     ["Song codes", "missing-ids", [["Chinese", 5, 100], ["English", 29, 100], ["Japanese", 58, 100]], "Of every 100 Chinese-language songs, only <b>5</b> carry the code that helps pay writers.", "one song out of 100", "has the code"],
     ["Orchestra", "who-gets-heard", [["2010s", 2, 100], ["2020s", 10, 100]], "Of every 100 pieces one orchestra plays, <b>10</b> are now by women. It was 2.", "one piece of music out of 100", "written by a woman"],
-    ["Reserves", "orchestra-reserves", [["2022", 27, 100], ["2024", 57, 100]], "Of every 100 small and mid-size orchestras, <b>57</b> lost money in 2024. In 2022 it was 27.", "one orchestra out of 100", "lost money that year"],
+    ["Reserves", "orchestra-reserves", [["2022", 27, 100], ["2024", 57, 100]], "Of every 100 small and mid-size orchestras, <b>57</b> lost money in 2024. In 2022 it was 27.", "one orchestra out of 100", "lost money that year", "seats"],
     ["Complaints", "complaints", [["Simple program", 62, 100], ["AI", 80, 100]], "AI sent <b>80 of 100</b> complaints to the team the consumer chose.", "one complaint out of 100", "matched the consumer's choice"]];
   $("#stage").hidden = false;
   const cv = $("#dots"), cx = cv.getContext("2d"), dots = Array.from({ length: 300 }, () => ({ x: 0, y: 0, r: 0, c: 0, vx: 0, vy: 0, tx: 0, ty: 0, tr: 0, tc: 0 }));
   let W, H, k = 0, labels = [], mouse = null, on = false, looping = false, auto = !calm, clock;
   $("#pick").innerHTML = S.map((s, i) => `<button type="button" data-k="${i}">${s[0]}</button>`).join("") + (calm ? "" : '<button type="button" id="pause">Pause</button>');
+  // Seats fanned around a conductor, ordered left to right, as [across, up] from -1 to 1
+  const seats = [10, 13, 15, 18, 21, 23].flatMap((n, r) => Array.from({ length: n }, (_, i) => { const a = Math.PI * (1 - i / (n - 1)), q = .42 + r * .105; return [q * Math.cos(a), q * Math.sin(a), a]; })).sort((a, b) => b[2] - a[2] || a[1] - b[1]);
   const aim = () => {
     const g = S[k][2], gap = 28, cols = g[0][2] === 72 ? 12 : 10, rows = g[0][2] / cols, s = Math.min((W - gap * (g.length - 1)) / g.length / cols, (H - 62) / rows), wide = s * cols, x0 = (W - wide * g.length - gap * (g.length - 1)) / 2, y0 = (H - 52 - s * rows) / 2 + 52; let n = 0; labels = [];
-    g.forEach(([name, hot, all], j) => { const gx = x0 + j * (wide + gap); labels.push([name, gx, y0 - 30, "#fff"], [`${hot} of ${all}`, gx, y0 - 10, "#ff9166"]); for (let i = 0; i < all; i++, n++) Object.assign(dots[n], { tx: gx + (i % cols + .5) * s, ty: y0 + (Math.floor(i / cols) + .5) * s, tr: s * .38, tc: i < hot ? 1 : 0 }); });
+    g.forEach(([name, hot, all], j) => { const gx = x0 + j * (wide + gap); labels.push([name, gx, y0 - 30, "#fff"], [`${hot} of ${all}`, gx, y0 - 10, "#ff9166"]); if (S[k][6]) { const R = wide / 2; labels[labels.length - 2][2] = H / 2 - R / 2 - 18; labels[labels.length - 1][2] = H / 2 - R / 2 + 2; for (let i = 0; i < all; i++, n++) Object.assign(dots[n], { tx: gx + R + seats[i][0] * (R - 8), ty: H / 2 + R / 2 + 22 - seats[i][1] * (R - 8), tr: R * .042, tc: i < hot ? 1 : 0 }); return; }
+      for (let i = 0; i < all; i++, n++) Object.assign(dots[n], { tx: gx + (i % cols + .5) * s, ty: y0 + (Math.floor(i / cols) + .5) * s, tr: s * .38, tc: i < hot ? 1 : 0 }); });
     for (; n < 300; n++) Object.assign(dots[n], { tx: W * ((n * 37 % 100) / 100), ty: H + 30, tr: 0, tc: 0 });
   };
   const paint = () => { cx.clearRect(0, 0, W, H); for (const d of dots) if (d.r > .3) { const c = d.c; cx.fillStyle = `rgb(${62 + 193 * c | 0},${116 + 29 * c | 0},${100 + 2 * c | 0})`; cx.beginPath(); cx.arc(d.x, d.y, d.r, 0, 7); cx.fill(); } cx.fillStyle = "#fff"; cx.font = '600 16px "Schibsted Grotesk",sans-serif'; for (const [t, x, y, c] of labels) { cx.fillStyle = c; cx.fillText(t, x, y); } };
